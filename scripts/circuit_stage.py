@@ -43,7 +43,7 @@ def compile_depth(depth, compiler):
     info = (raw / f"info-{depth}.log").read_text()
     counts = {}
     for label in ("Constraints", "Wires", "Public Inputs", "Outputs"):
-        match = re.search(r"#\s*" + label + r":\s*(\d+)", info, re.I)
+        match = re.search(r"#\s*(?:of\s+)?" + label + r":\s*(\d+)", info, re.I)
         if not match:
             raise ValueError(f"Cannot parse {label} from {raw}/info-{depth}.log")
         counts[label] = int(match[1])

@@ -18,3 +18,7 @@ env:
 .PHONY: circuit-test
 circuit-test:
 	PYTHONDONTWRITEBYTECODE=1 python3 scripts/circuit_stage.py
+
+.PHONY: prove
+prove:
+	PYTHONDONTWRITEBYTECODE=1 python3 scripts/proving_stage.py
