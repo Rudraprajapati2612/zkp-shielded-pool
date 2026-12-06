@@ -1,0 +1,2 @@
+node --input-type=module - /home/rudra2612/ZKP-Paper/zkp-shielded-pool/artifacts/build/contracts-2026-12-06T18-43-09.788898+00-00/settlement.json
+{"test":"fixed supply, transfer, event and balances","result":"passed"}
