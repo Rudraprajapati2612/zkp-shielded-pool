@@ -22,3 +22,7 @@ circuit-test:
 .PHONY: prove
 prove:
 	PYTHONDONTWRITEBYTECODE=1 python3 scripts/proving_stage.py
+
+.PHONY: contracts
+contracts:
+	PYTHONDONTWRITEBYTECODE=1 python3 scripts/contracts_stage.py
