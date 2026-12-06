@@ -1,0 +1,10 @@
+make install
+make[1]: Entering directory '/home/rudra2612/ZKP-Paper/zkp-shielded-pool/.cache/reproduce-benchmark-2026-12-06T18-54-07.012353+00-00'
+npm error code EAI_AGAIN
+npm error syscall getaddrinfo
+npm error errno EAI_AGAIN
+npm error request to https://registry.npmjs.org/chai failed, reason: getaddrinfo EAI_AGAIN registry.npmjs.org
+npm error A complete log of this run can be found in: /home/rudra2612/ZKP-Paper/zkp-shielded-pool/.cache/reproduce-benchmark-2026-12-06T18-54-07.012353+00-00/.cache/npm/_logs/2026-12-06T18_54_08_005Z-debug-0.log
+make[1]: *** [Makefile:7: install] Error 1
+make[1]: Leaving directory '/home/rudra2612/ZKP-Paper/zkp-shielded-pool/.cache/reproduce-benchmark-2026-12-06T18-54-07.012353+00-00'
+make: *** [Makefile:50: reproduce] Error 2

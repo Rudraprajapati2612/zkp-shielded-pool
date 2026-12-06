@@ -1,0 +1,9 @@
+{
+  "status": "incomplete",
+  "failures": [
+    {
+      "task": "backend measurements",
+      "reason": "Missing artifacts/MANIFEST.json from a successful Stage 3 run"
+    }
+  ]
+}
