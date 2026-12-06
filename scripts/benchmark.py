@@ -153,7 +153,24 @@ def backends():
 
 def check_pairs():
     rows=[json.loads(line) for line in samples.read_text().splitlines()]
+    # A successful process is insufficient if any planned iteration is missing,
+    # duplicated, or assigned to the wrong process mode.
+    from collections import defaultdict
+    iterations = defaultdict(list)
+    for r in rows:
+        metric = r["stage"]+"_ms"
+        if "iteration" in r and metric in r["metrics"]:
+            if r["warmup"] != (r["iteration"] < warmups):
+                raise ValueError("Unexpected warm-up flag")
+            iterations[r["backend"],r["depth"],r["operation"],r["stage"],r["mode"]].append(r["iteration"])
     for d in DEPTHS:
+        for backend in ("groth16","plonk"):
+            for op in ("transfer","withdrawal"):
+                for stage in ("witness","prove","verify"):
+                    for mode in ("cold","warm"):
+                        group = (backend,d,op,stage,mode)
+                        if sorted(iterations[group]) != list(range(warmups+trials)):
+                            raise ValueError(f"Missing or duplicate client iterations for {group}")
         for op in ("deposit","transfer","withdrawal"):
             selected=[r for r in rows if r["depth"]==d and r["mode"]=="chain" and r["operation"]==op]
             if len(selected)!=2 or {r["backend"] for r in selected}!={"groth16","plonk"}:
