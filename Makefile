@@ -26,3 +26,7 @@ prove:
 .PHONY: contracts
 contracts:
 	PYTHONDONTWRITEBYTECODE=1 python3 scripts/contracts_stage.py
+
+.PHONY: integration-test
+integration-test:
+	PYTHONDONTWRITEBYTECODE=1 python3 scripts/integration_stage.py
