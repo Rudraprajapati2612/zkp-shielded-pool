@@ -1,0 +1,16 @@
+{
+  "name": "zkp-shielded-pool",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@10.9.7",
+  "engines": {
+    "node": "22.22.2",
+    "npm": "10.9.7"
+  },
+  "devDependencies": {
+    "chai": "6.2.2",
+    "ethers": "6.16.0",
+    "hardhat": "3.4.3",
+    "mocha": "11.7.5"
+  }
+}

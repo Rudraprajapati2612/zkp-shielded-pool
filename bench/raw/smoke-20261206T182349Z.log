@@ -1,0 +1,14 @@
++ cd .cache/partial
++ npm ci --offline --ignore-scripts --logs-dir ../logs --no-audit
+npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+
+added 152 packages in 3s
+
+45 packages are looking for funding
+  run `npm fund` for details
++ node_modules/.bin/hardhat --version
+3.4.3
++ node_modules/.bin/mocha --version
+11.7.5
++ node --input-type=module -e 'import {expect} from "chai"; import {parseEther} from "ethers"; expect(parseEther("1")).to.equal(10n**18n); console.log("chai + ethers smoke passed")'
+chai + ethers smoke passed

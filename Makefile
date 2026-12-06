@@ -1,0 +1,16 @@
+SHELL := /bin/bash
+export npm_config_cache := $(CURDIR)/.cache/npm
+CIRCOM_TAG := v2.2.2
+
+.PHONY: install circom env
+install:
+	@if test -f package-lock.json; then npm ci; else npm install; fi
+
+circom:
+	mkdir -p .cache .tools
+	git clone --depth 1 --branch $(CIRCOM_TAG) https://github.com/iden3/circom.git .cache/circom
+	CARGO_HOME=$(CURDIR)/.cache/cargo cargo install --locked --path .cache/circom/circom --root $(CURDIR)/.tools
+	.tools/bin/circom --version
+
+env:
+	python3 scripts/environment.py

@@ -1,0 +1,4 @@
+npm error code EALLOWREMOTE
+npm error Fetching packages of type "remote" have been disabled
+npm error Refusing to fetch "https://registry.npmjs.org/chai/-/chai-6.2.2.tgz"
+npm error A complete log of this run can be found in: /home/rudra2612/ZKP-Paper/zkp-shielded-pool/.cache/logs/2026-12-06T18_22_49_672Z-debug-0.log
