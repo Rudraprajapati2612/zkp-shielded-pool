@@ -9,3 +9,5 @@ node_modules/
 *.pem
 *.key
 keystore/
+artifacts/build/
+__pycache__/

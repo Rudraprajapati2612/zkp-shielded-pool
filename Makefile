@@ -14,3 +14,7 @@ circom:
 
 env:
 	python3 scripts/environment.py
+
+.PHONY: circuit-test
+circuit-test:
+	PYTHONDONTWRITEBYTECODE=1 python3 scripts/circuit_stage.py

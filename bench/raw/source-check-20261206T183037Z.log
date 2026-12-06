@@ -1,0 +1,4 @@
++ node --experimental-strip-types --check scripts/fixture.ts
++ node --check test/transact.mjs
++ python3 -c 'import ast,pathlib; ast.parse(pathlib.Path("scripts/circuit_stage.py").read_text())'
++ git diff --check

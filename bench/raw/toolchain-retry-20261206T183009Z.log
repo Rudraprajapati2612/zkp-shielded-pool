@@ -1,0 +1,14 @@
++ npm_config_fetch_retries=0
++ make install
+npm error code EAI_AGAIN
+npm error syscall getaddrinfo
+npm error errno EAI_AGAIN
+npm error request to https://registry.npmjs.org/chai failed, reason: getaddrinfo EAI_AGAIN registry.npmjs.org
+npm error A complete log of this run can be found in: /home/rudra2612/ZKP-Paper/zkp-shielded-pool/.cache/npm/_logs/2026-12-06T18_30_09_423Z-debug-0.log
+make: *** [Makefile:7: install] Error 1
++ make circom
+mkdir -p .cache .tools
+git clone --depth 1 --branch v2.2.2 https://github.com/iden3/circom.git .cache/circom
+Cloning into '.cache/circom'...
+fatal: unable to access 'https://github.com/iden3/circom.git/': Could not resolve host: github.com
+make: *** [Makefile:11: circom] Error 128
