@@ -1,0 +1,4 @@
+{
+  "status": "failed",
+  "reason": "No matching passed Stage 2 run. Run make circuit-test with the pinned tools."
+}

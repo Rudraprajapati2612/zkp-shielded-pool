@@ -1,0 +1,18 @@
++ git rev-parse HEAD
+dd862a17b3b76539fd57b1af6452e0085b6fecd7
++ node --check test/proof-signals.mjs
++ python3 scripts/proving_stage.py --help
+usage: proving_stage.py [-h] [--build-run BUILD_RUN] [--local-ptau]
+
+Build paired snarkjs keys/proofs from one checked build; retain evidence per
+run.
+
+options:
+  -h, --help            show this help message and exit
+  --build-run BUILD_RUN
+                        Stage 2 run ID (default: latest passed)
+  --local-ptau          use a local DEV-ONLY transcript
++ node --input-type=module
+Order oracle accepted ordered canonical strings and rejected reversal, noncanonical encoding and truncation.
++ python3 -
+Public transcript checksum encodings validated.
