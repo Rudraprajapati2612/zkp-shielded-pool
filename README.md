@@ -37,3 +37,7 @@ Run `make integration-test` after the circuit and proving stages. The runner com
 The tests build Merkle levels independently and compare roots, history, frontier, indices, payout and escrow balances, nullifiers and event arguments. Each expected transaction revert is mined and checked for rollback, an empty receipt log and sender gas accounting. A non-conserving statement is checked at proof generation. Capacity tests fill the smallest tree through deposits. At maximum depth they exercise a real deposit and spend, then use a separate test-only constructor to initialize the final-slot boundary.
 
 The offline diagnostic exercises contract wiring using a test hash and an adapter that always returns false. Its raw log is separate from each backend's acceptance evidence. The diagnostic cannot establish Poseidon compatibility, proof binding or successful shielded settlement.
+
+## Benchmarks
+
+Use `make reproduce` for the local pipeline or `make bench` for measurements against existing proving artifacts. Each benchmark attempt gets a fresh raw directory. The analyzer writes [RESULTS.md](RESULTS.md) and run-specific tables and PDF figures. The [benchmark protocol](docs/BENCHMARK_PROTOCOL.md) defines cold and warm processes, units, state resets, timing boundaries and trace accounting.
