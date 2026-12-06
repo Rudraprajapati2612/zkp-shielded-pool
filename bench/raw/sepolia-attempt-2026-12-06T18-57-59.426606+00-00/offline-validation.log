@@ -1,0 +1,6 @@
++ git rev-parse HEAD
+87ec459514ded28d14067f15ff7b12dd88a9162a
++ node --check scripts/sepolia.mjs
++ node .cache/partial/sepolia-check/test/sepolia-journal.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-pool/.cache/partial/sepolia-check
+Local simulator passed chain restriction, signed submission, recovery, nonce and create-only record assertions.
++ python3 -c 'import json, pathlib, sys; status=json.loads((pathlib.Path(sys.argv[1])/"status.json").read_text()); assert status["mode"]=="preflight" and status["status"]=="incomplete"; assert not pathlib.Path("bench/raw/sepolia.json").exists()' bench/raw/sepolia-attempt-2026-12-06T18-57-59.426606+00-00/
