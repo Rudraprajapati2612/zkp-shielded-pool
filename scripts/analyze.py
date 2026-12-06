@@ -135,6 +135,17 @@ def main():
     else:
         lines.append("The incomplete run cannot establish a matched Groth16 versus PLONK comparison or depth sensitivity.")
     lines+=["","These measurements cannot establish production setup security or public-network fee distributions.",""]
+    sepolia = runs/"sepolia.json"
+    if sepolia.is_file():
+        observation = json.loads(sepolia.read_text())
+        if observation["status"] == "passed":
+            lines+=["## Sepolia run", "",
+                    f"Public testnet observation for local run `{observation['benchmark']}`. "
+                    "[Addresses and transaction receipts](bench/raw/sepolia.json).", "",
+                    "| Operation | Transaction | Receipt gas |", "|---|---|---:|"]
+            for item in observation["transactions"]:
+                lines.append(f"| {item['operation']} | `{item['hash']}` | {item['receipt']['gasUsed']} |")
+            lines.append("")
     (root/"RESULTS.md").write_text("\n".join(lines))
 
 

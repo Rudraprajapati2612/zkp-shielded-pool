@@ -56,3 +56,10 @@ reproduce:
 	$(MAKE) contracts
 	$(MAKE) integration-test
 	$(MAKE) bench
+
+.PHONY: sepolia-check sepolia
+sepolia-check:
+	PYTHONDONTWRITEBYTECODE=1 python3 scripts/sepolia_stage.py
+
+sepolia:
+	PYTHONDONTWRITEBYTECODE=1 python3 scripts/sepolia_stage.py --send

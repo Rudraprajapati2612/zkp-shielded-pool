@@ -41,3 +41,11 @@ The offline diagnostic exercises contract wiring using a test hash and an adapte
 ## Benchmarks
 
 Use `make reproduce` for the local pipeline or `make bench` for measurements against existing proving artifacts. Each benchmark attempt gets a fresh raw directory. The analyzer writes [RESULTS.md](RESULTS.md) and run-specific tables and PDF figures. The [benchmark protocol](docs/BENCHMARK_PROTOCOL.md) defines cold and warm processes, units, state resets, timing boundaries and trace accounting.
+
+## Optional Sepolia run
+
+`make sepolia-check` checks the local proving manifest, a passing integration run, a complete matched benchmark and artifact hashes. It runs offline. After local completion, `make sepolia` uses `SEPOLIA_RPC_URL` and `SEPOLIA_PRIVATE_KEY` from the environment and a signer funded with test ETH. The runner checks the RPC chain ID before signing. [Ethereum network identifiers](https://ethereum.org/developers/docs/apis/json-rpc/#net_version)
+
+The testnet observation uses the smallest experimental depth. It deploys shared Poseidon contracts and a verifier, adapter and pool for each backend. Each fresh pool receives a synthetic deposit, an internal transfer and a withdrawal of the full deposit to the submitting address. Pool-specific synthetic note secrets are derived in memory for repeatable recovery. Keep these development deployments for synthetic testnet use only.
+
+Each signed transaction's hash and public unsigned envelope are journaled before submission. Re-running the target reconciles that hash and receipt before advancing. An unresolved transaction or reverted receipt stops the run for inspection. Never use two different signers for the same journal. Completed observations are published once to `bench/raw/sepolia.json` and shown under **Sepolia run** in RESULTS.md. Etherscan source verification is optional and omitted here.
