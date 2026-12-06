@@ -52,7 +52,8 @@ for (const key of ['recipient', 'poolContext']) {
     copy[offset] ^= 1;
     const modified = join(dir, key + '.wtns');
     await writeFile(modified, copy);
-    assert.equal(await wtns.check(r1cs, modified), false);
+    // snarkjs 0.7.5 calls logger.warn when a constraint rejects the witness.
+    assert.equal(await wtns.check(r1cs, modified, console), false);
     ok('fixed witness changed ' + key);
 }
 
