@@ -1,0 +1,114 @@
+node --experimental-strip-types test/transact.mjs artifacts/build/circuit-2026-12-06T19-05-12.864293+00-00/8 8
+{"depth":8,"test":"transfer and public order","result":"pass"}
+{"depth":8,"test":"withdrawal and public order","result":"pass"}
+WITNESS CHECKING STARTED
+> Reading r1cs file
+> Reading witness file
+----------------------------
+  WITNESS CHECK
+  Curve:          bn128
+  Vars (wires):   11850
+  Outputs:        0
+  Public Inputs:  7
+  Private Inputs: 25
+  Labels:         11850
+  Constraints:    11837
+  Custom Gates:   false
+----------------------------
+> Checking witness correctness
+··· aborting checking process at constraint 42
+WITNESS IS NOT CORRECT
+WITNESS CHECKING FINISHED UNSUCCESSFULLY
+{"depth":8,"test":"fixed witness changed recipient","result":"pass"}
+WITNESS CHECKING STARTED
+> Reading r1cs file
+> Reading witness file
+----------------------------
+  WITNESS CHECK
+  Curve:          bn128
+  Vars (wires):   11850
+  Outputs:        0
+  Public Inputs:  7
+  Private Inputs: 25
+  Labels:         11850
+  Constraints:    11837
+  Custom Gates:   false
+----------------------------
+> Checking witness correctness
+··· aborting checking process at constraint 47
+WITNESS IS NOT CORRECT
+WITNESS CHECKING FINISHED UNSUCCESSFULLY
+{"depth":8,"test":"fixed witness changed poolContext","result":"pass"}
+{"depth":8,"test":"uint64 maximum","result":"pass"}
+ERROR:  4 Error in template Transact_218 line: 72
+
+{"depth":8,"test":"wrong sk","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:81) [DEP0137] DeprecationWarning: Closing a FileHandle object on garbage collection is deprecated. Please close FileHandle objects explicitly using FileHandle.prototype.close(). In the future, an error will be thrown if a file descriptor is closed during garbage collection.
+ERROR:  4 Error in template Transact_218 line: 84
+
+{"depth":8,"test":"wrong path","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Transact_218 line: 84
+
+{"depth":8,"test":"reversed branch","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Membership_215 line: 30
+Error in template Transact_218 line: 82
+
+{"depth":8,"test":"nonbit branch","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Transact_218 line: 84
+
+{"depth":8,"test":"wrong root","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Transact_218 line: 72
+
+{"depth":8,"test":"wrong nullifier","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Transact_218 line: 90
+
+{"depth":8,"test":"wrong first commitment","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Transact_218 line: 95
+
+{"depth":8,"test":"wrong second commitment","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Transact_218 line: 105
+
+{"depth":8,"test":"nonconservation with consistent hashes","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Transact_218 line: 113
+
+{"depth":8,"test":"missing withdrawal recipient","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Transact_218 line: 113
+
+{"depth":8,"test":"unexpected transfer recipient","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Num2Bits_217 line: 38
+Error in template Transact_218 line: 108
+
+{"depth":8,"test":"oversized address","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Num2Bits_216 line: 38
+Error in template Transact_218 line: 101
+
+{"depth":8,"test":"input overflow","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Num2Bits_216 line: 38
+Error in template Transact_218 line: 102
+
+{"depth":8,"test":"first output wraps field","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Num2Bits_216 line: 38
+Error in template Transact_218 line: 103
+
+{"depth":8,"test":"second output wraps field","result":"pass"}
+(node:81) Warning: Closing file descriptor 17 on garbage collection
+ERROR:  4 Error in template Num2Bits_216 line: 38
+Error in template Transact_218 line: 104
+
+{"depth":8,"test":"public payout wraps field","result":"pass"}
+{"depth":8,"test":"noncanonical encoding","result":"pass"}

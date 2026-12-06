@@ -1,0 +1,13 @@
+/home/rudra2612/ZKP-Paper/zkp-shielded-pool/.tools/bin/circom artifacts/build/circuit-2026-12-06T19-05-12.864293+00-00/12/main.circom -l circuits -l node_modules --O0 --r1cs --wasm --sym -o artifacts/build/circuit-2026-12-06T19-05-12.864293+00-00/12
+[32mtemplate instances[0m: 219
+non-linear constraints: 4771
+linear constraints: 10154
+public inputs: 7
+private inputs: 33
+public outputs: 0
+wires: 14942
+labels: 14942
+[32mWritten successfully:[0m artifacts/build/circuit-2026-12-06T19-05-12.864293+00-00/12/main.r1cs
+[32mWritten successfully:[0m artifacts/build/circuit-2026-12-06T19-05-12.864293+00-00/12/main.sym
+[32mWritten successfully:[0m artifacts/build/circuit-2026-12-06T19-05-12.864293+00-00/12/main_js/main.wasm
+[32mEverything went okay[0m

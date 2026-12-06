@@ -1,0 +1,12 @@
+node --experimental-strip-types test/transact.mjs artifacts/build/circuit-2026-12-06T19-04-43.060496+00-00/8 8
+{"depth":8,"test":"transfer and public order","result":"pass"}
+{"depth":8,"test":"withdrawal and public order","result":"pass"}
+file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/node_modules/snarkjs/src/wtns_check.js:94
+            logger.warn("··· aborting checking process at constraint " + i);
+                   ^
+
+TypeError: Cannot read properties of undefined (reading 'warn')
+    at Module.wtnsCheck (file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/node_modules/snarkjs/src/wtns_check.js:94:20)
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/test/transact.mjs:55:18
+
+Node.js v22.22.2

@@ -1,0 +1,1 @@
+{"status": "failed", "reason": "Command '['node', '--experimental-strip-types', 'test/transact.mjs', 'artifacts/build/circuit-2026-12-06T19-04-43.060496+00-00/8', '8']' returned non-zero exit status 1."}
