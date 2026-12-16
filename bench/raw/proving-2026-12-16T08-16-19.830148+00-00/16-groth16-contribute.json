@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "node_modules/.bin/snarkjs",
+    "zkey",
+    "contribute",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/initial.zkey",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/final.zkey",
+    "--name=DEV-ONLY",
+    "-e=public-synthetic-benchmark"
+  ],
+  "returncode": 0,
+  "wall_ns": 1752562876
+}

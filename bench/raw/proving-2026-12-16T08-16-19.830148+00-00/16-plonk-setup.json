@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "node_modules/.bin/snarkjs",
+    "plonk",
+    "setup",
+    "artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/16/main.r1cs",
+    "artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/shared.ptau",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/plonk/final.zkey"
+  ],
+  "returncode": 0,
+  "wall_ns": 19080317178
+}

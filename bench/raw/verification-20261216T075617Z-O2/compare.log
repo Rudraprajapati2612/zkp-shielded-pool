@@ -1,0 +1,89 @@
+compare
+.tools/bin/circom artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/8/main.circom -l circuits -l node_modules --O1 --r1cs --wasm -o artifacts/build/verification-20261216T075617Z-O2-O1/8
+[32mtemplate instances[0m: 219
+non-linear constraints: 3790
+linear constraints: 4137
+public inputs: 7
+private inputs: 25
+public outputs: 0
+wires: 7941
+labels: 11850
+[32mWritten successfully:[0m artifacts/build/verification-20261216T075617Z-O2-O1/8/main.r1cs
+[32mWritten successfully:[0m artifacts/build/verification-20261216T075617Z-O2-O1/8/main_js/main.wasm
+[32mEverything went okay[0m
+node_modules/.bin/snarkjs wtns calculate artifacts/build/verification-20261216T075617Z-O2-O1/8/main_js/main.wasm artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/8/transfer.json artifacts/build/verification-20261216T075617Z-O2-O1/8/transfer.wtns
+node_modules/.bin/snarkjs wtns calculate artifacts/build/verification-20261216T075617Z-O2-O1/8/main_js/main.wasm artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/8/withdrawal.json artifacts/build/verification-20261216T075617Z-O2-O1/8/withdrawal.wtns
+node_modules/.bin/snarkjs groth16 setup artifacts/build/verification-20261216T075617Z-O2-O1/8/main.r1cs artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/shared.ptau artifacts/build/verification-20261216T075617Z-O2-O1/8/groth16.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG2
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading alphatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading betatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit hash: 
+		2fe3f511 768362e8 8e11e83a 6e90be9f
+		cb7cd821 9d8de061 3b9bfba0 555a4111
+		5ddf437a 1c8a3296 25b05412 386747e8
+		df34bf8b a583adb7 ede442eb 4b0a898f
+node_modules/.bin/snarkjs zkey contribute artifacts/build/verification-20261216T075617Z-O2-O1/8/groth16.zkey artifacts/build/verification-20261216T075617Z-O2-O1/8/dev.zkey --name=DEV-ONLY -e=stage-two
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit Hash: 
+		2fe3f511 768362e8 8e11e83a 6e90be9f
+		cb7cd821 9d8de061 3b9bfba0 555a4111
+		5ddf437a 1c8a3296 25b05412 386747e8
+		df34bf8b a583adb7 ede442eb 4b0a898f
+[32;22m[INFO]  [39;1msnarkJS[0m: Contribution Hash: 
+		c9159b9e 11f654cd a1feaf83 0b05debd
+		3c041e10 c32e6236 b69f0e6e 76cf3342
+		44fe1eed dd6b1197 9b490c0e 13a8f7af
+		7226a732 0fbfe03b 4a704763 e978e2ae
+node_modules/.bin/snarkjs groth16 prove artifacts/build/verification-20261216T075617Z-O2-O1/8/dev.zkey artifacts/build/verification-20261216T075617Z-O2-O1/8/transfer.wtns artifacts/build/verification-20261216T075617Z-O2-O1/8/groth16-transfer.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075617Z-O2/public/8/O1-groth16-transfer.json
+node_modules/.bin/snarkjs groth16 prove artifacts/build/verification-20261216T075617Z-O2-O1/8/dev.zkey artifacts/build/verification-20261216T075617Z-O2-O1/8/withdrawal.wtns artifacts/build/verification-20261216T075617Z-O2-O1/8/groth16-withdrawal.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075617Z-O2/public/8/O1-groth16-withdrawal.json
+node_modules/.bin/snarkjs plonk setup artifacts/build/verification-20261216T075617Z-O2-O1/8/main.r1cs artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/shared.ptau artifacts/build/verification-20261216T075617Z-O2-O1/8/plonk.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Plonk constraints: 10094
+[32;22m[INFO]  [39;1msnarkJS[0m: Setup Finished
+node_modules/.bin/snarkjs plonk prove artifacts/build/verification-20261216T075617Z-O2-O1/8/plonk.zkey artifacts/build/verification-20261216T075617Z-O2-O1/8/transfer.wtns artifacts/build/verification-20261216T075617Z-O2-O1/8/plonk-transfer.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075617Z-O2/public/8/O1-plonk-transfer.json
+node_modules/.bin/snarkjs plonk prove artifacts/build/verification-20261216T075617Z-O2-O1/8/plonk.zkey artifacts/build/verification-20261216T075617Z-O2-O1/8/withdrawal.wtns artifacts/build/verification-20261216T075617Z-O2-O1/8/plonk-withdrawal.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075617Z-O2/public/8/O1-plonk-withdrawal.json
+.tools/bin/circom artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/12/main.circom -l circuits -l node_modules --O1 --r1cs --wasm -o artifacts/build/verification-20261216T075617Z-O2-O1/12
+[32mtemplate instances[0m: 219
+non-linear constraints: 4770
+linear constraints: 5241
+public inputs: 7
+private inputs: 33
+public outputs: 0
+wires: 10029
+labels: 14942
+[32mWritten successfully:[0m artifacts/build/verification-20261216T075617Z-O2-O1/12/main.r1cs
+[32mWritten successfully:[0m artifacts/build/verification-20261216T075617Z-O2-O1/12/main_js/main.wasm
+[32mEverything went okay[0m
+node_modules/.bin/snarkjs wtns calculate artifacts/build/verification-20261216T075617Z-O2-O1/12/main_js/main.wasm artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/12/transfer.json artifacts/build/verification-20261216T075617Z-O2-O1/12/transfer.wtns
+node_modules/.bin/snarkjs wtns calculate artifacts/build/verification-20261216T075617Z-O2-O1/12/main_js/main.wasm artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/12/withdrawal.json artifacts/build/verification-20261216T075617Z-O2-O1/12/withdrawal.wtns
+node_modules/.bin/snarkjs groth16 setup artifacts/build/verification-20261216T075617Z-O2-O1/12/main.r1cs artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/shared.ptau artifacts/build/verification-20261216T075617Z-O2-O1/12/groth16.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG2
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading alphatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading betatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit hash: 
+		9b76fb58 4516ec1a 6fda896c c4df2700
+		8744fd05 dc53eb6b c6e26b14 efaebd60
+		7634094a 58db3fb2 0537d4fc 3f5ea5af
+		593a302e a0ae1ab3 827e10cf 7a6bf631
+node_modules/.bin/snarkjs zkey contribute artifacts/build/verification-20261216T075617Z-O2-O1/12/groth16.zkey artifacts/build/verification-20261216T075617Z-O2-O1/12/dev.zkey --name=DEV-ONLY -e=stage-two
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit Hash: 
+		9b76fb58 4516ec1a 6fda896c c4df2700
+		8744fd05 dc53eb6b c6e26b14 efaebd60
+		7634094a 58db3fb2 0537d4fc 3f5ea5af
+		593a302e a0ae1ab3 827e10cf 7a6bf631
+[32;22m[INFO]  [39;1msnarkJS[0m: Contribution Hash: 
+		b4b78f63 270e5fab 7eeb121f 677fe821
+		67e766a8 539deab6 e20e340e 9bde7141
+		99b9a151 5333033a 174bb866 380de37e
+		4cecf1e4 82ab306d 7f5f906f f04f53f6
+node_modules/.bin/snarkjs groth16 prove artifacts/build/verification-20261216T075617Z-O2-O1/12/dev.zkey artifacts/build/verification-20261216T075617Z-O2-O1/12/transfer.wtns artifacts/build/verification-20261216T075617Z-O2-O1/12/groth16-transfer.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075617Z-O2/public/12/O1-groth16-transfer.json
+node_modules/.bin/snarkjs groth16 prove artifacts/build/verification-20261216T075617Z-O2-O1/12/dev.zkey artifacts/build/verification-20261216T075617Z-O2-O1/12/withdrawal.wtns artifacts/build/verification-20261216T075617Z-O2-O1/12/groth16-withdrawal.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075617Z-O2/public/12/O1-groth16-withdrawal.json
+node_modules/.bin/snarkjs plonk setup artifacts/build/verification-20261216T075617Z-O2-O1/12/main.r1cs artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/shared.ptau artifacts/build/verification-20261216T075617Z-O2-O1/12/plonk.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Plonk constraints: 12498
+[32;22m[INFO]  [39;1msnarkJS[0m: Setup Finished
+node_modules/.bin/snarkjs plonk prove artifacts/build/verification-20261216T075617Z-O2-O1/12/plonk.zkey artifacts/build/verification-20261216T075617Z-O2-O1/12/transfer.wtns artifacts/build/verification-20261216T075617Z-O2-O1/12/plonk-transfer.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075617Z-O2/public/12/O1-plonk-transfer.json
+node_modules/.bin/snarkjs plonk prove artifacts/build/verification-20261216T075617Z-O2-O1/12/plonk.zkey artifacts/build/verification-20261216T075617Z-O2-O1/12/withdrawal.wtns artifacts/build/verification-20261216T075617Z-O2-O1/12/plonk-withdrawal.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075617Z-O2/public/12/O1-plonk-withdrawal.json

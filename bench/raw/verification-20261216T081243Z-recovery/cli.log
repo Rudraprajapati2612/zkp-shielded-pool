@@ -1,0 +1,1 @@
+{"backend":"groth16","verified":true,"order":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"],"rejectedMutations":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"],"finiteIC":7}

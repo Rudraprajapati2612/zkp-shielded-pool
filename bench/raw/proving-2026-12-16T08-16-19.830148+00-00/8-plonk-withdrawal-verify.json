@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "node",
+    "test/proof-signals.mjs",
+    "plonk",
+    "artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/8/withdrawal.json",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/8/plonk/withdrawal-public.json",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/8/plonk/vkey.json",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/8/plonk/withdrawal-proof.json"
+  ],
+  "returncode": 0,
+  "wall_ns": 541677130
+}

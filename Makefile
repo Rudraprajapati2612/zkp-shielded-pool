@@ -28,8 +28,11 @@ prove:
 contracts:
 	PYTHONDONTWRITEBYTECODE=1 python3 scripts/contracts_stage.py
 
-.PHONY: integration-test
-integration-test:
+.PHONY: integration-test binding-test
+binding-test:
+	node test/verification/bindings.mjs
+
+integration-test: binding-test
 	PYTHONDONTWRITEBYTECODE=1 python3 scripts/integration_stage.py
 
 .PHONY: bench analyze reproduce native-solc

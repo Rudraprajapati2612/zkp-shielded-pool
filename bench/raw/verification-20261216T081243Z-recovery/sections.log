@@ -1,0 +1,76 @@
+sections
+6.2.5
+Recorded 3
+Recorded 4
+Recorded 5
+|Section|Items checked|PASS|FAIL|UNVERIFIED|
+|---|---|---:|---:|---:|
+|A|Named integration results|52|0|0|
+|A|Three-flag public file comparisons|16|0|0|
+|B|Recovered --O2 builds and digests|4|0|0|
+|2|Nontrivial Groth16 public IC points, four keys|28|0|0|
+|2|Original proofs, both operations and backends|16|0|0|
+|2|One-word changes rejected, seven per proof|112|0|0|
+|C|Solhint and three excluded analysis categories|1|0|3|
+|D|Existing circuit assertions, zero fixture, remaining case matrix|89|0|1|
+|G|Requested mutation runs|0|0|21|
+
+## Findings
+
+- **Low V01** The modified-proof case uses a generic call exception at test/integration.mjs:148–150,218. The logged rejection and rollback leave the selector unverified. [Documentation proposal](proposed-fixes/inventory.diff).
+- **Info V02** The verification wrapper selected --O2. The default at scripts/circuit_stage.py:37 and SPEC.md:45 remains --O0. The difference is intentional for this run. No default change proposed.
+- **Info V03** Only 8 and 20 had on-chain tests. The final-slot case uses LastSlotPool (test/integration.mjs:257–264 and test/contracts/IntegrationFixtures.sol:29–36). [Documentation proposal](proposed-fixes/inventory.diff).
+
+## Mutation inventory
+
+|ID|Edited location|Requested change|Failing tests|Result|
+|---|---|---|---|---|
+| M1 | No edited line | Nullifier check | No run | UNVERIFIED |
+| M2 | No edited line | History membership | No run | UNVERIFIED |
+| M3 | No edited line | Canonical inputs | No run | UNVERIFIED |
+| M4 | No edited line | Recipient forwarding | No run | UNVERIFIED |
+| M5 | No edited line | Signal order | No run | UNVERIFIED |
+| M6 | No edited line | Payout order | No run | UNVERIFIED |
+| M7 | No edited line | Shared guard | No run | UNVERIFIED |
+| M8 | No edited line | Output count | No run | UNVERIFIED |
+| M9 | No edited line | Spent state | No run | UNVERIFIED |
+| M10 | No edited line | History boundary | No run | UNVERIFIED |
+| M11 | No edited line | Context | No run | UNVERIFIED |
+| M12 | No edited line | Deposit commitment | No run | UNVERIFIED |
+| C1 | No edited line | Conservation | No run | UNVERIFIED |
+| C2 | No edited line | First output range | No run | UNVERIFIED |
+| C3 | No edited line | Input range | No run | UNVERIFIED |
+| C4 | No edited line | Path indices | No run | UNVERIFIED |
+| C5 | No edited line | Nullifier | No run | UNVERIFIED |
+| C6 | No edited line | Key derivation | No run | UNVERIFIED |
+| C7 | No edited line | Domain | No run | UNVERIFIED |
+| C8 | No edited line | Recipient square | No run | UNVERIFIED |
+| C9 | No edited line | Root equality | No run | UNVERIFIED |
+
+
+```text
+$ make integration-test
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/integration_stage.py
+bench/raw/integration-2026-12-16T08-27-04.737747+00-00 {'diagnostic': 'passed', 'groth16': 'passed', 'plonk': 'passed'}
+```
+
+```text
+$ make binding-test
+node test/verification/bindings.mjs
+{"run":"proving-2026-12-16T08-16-19.830148+00-00","depth":8,"mode":"transfer","backend":"groth16","verified":true,"order":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"],"rejectedMutations":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"],"finiteIC":7}
+…
+{"run":"proving-2026-12-16T08-16-19.830148+00-00","depth":20,"mode":"withdrawal","backend":"plonk","verified":true,"order":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"],"rejectedMutations":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"]}
+```
+## Unverified items and why
+
+Security-sensitive work stayed within existing defensive cases, leaving the additional tools, uncovered witness variants and all mutation outcomes open. The binding prerequisite and settlement recipe were exercised in separate invocations. Depths 12 and 16 have native proof evidence only.
+
+## Commands to reproduce the checks
+
+```bash
+cd ~/ZKP-Paper/zkp-shielded-verification
+export PATH="$HOME/.nvm/versions/node/v22.22.2/bin:$PWD/.tools/bin:$PATH"
+make binding-test
+make integration-test
+.tools/verification-lint/node_modules/.bin/solhint 'contracts/**/*.sol'
+```

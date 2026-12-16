@@ -1,0 +1,122 @@
+{
+  "r1cs": {
+    "path": "artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/16/main.r1cs",
+    "sha256": "9c4c9ec1d5ebee45374cc4b9a246637d12fef3e14054cd3b538a0f5e6673a202",
+    "bytes": 2992072
+  },
+  "wasm": {
+    "path": "artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/16/main_js/main.wasm",
+    "sha256": "b707c59c5fd7df94c6d10bff07e852ac28c9a052e3c54a759bd076ce3bfe7ccd",
+    "bytes": 2785971
+  },
+  "inputs": {
+    "transfer": {
+      "fixture": {
+        "path": "artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/16/transfer.json",
+        "sha256": "52c82af19bffac26648dae05596e482c2fe3eb265ccd26f7605e9ef2f4a5d4e1",
+        "bytes": 2663
+      },
+      "witness": {
+        "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/transfer.wtns",
+        "sha256": "4c357fff6c6adfa7d9f17ed199fac10d0b07211176a33b2841b06739b9c6ac8a",
+        "bytes": 182284
+      }
+    },
+    "withdrawal": {
+      "fixture": {
+        "path": "artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/16/withdrawal.json",
+        "sha256": "e077473649f41c10db35b6383779336acfeea5fdfb74caaaf3bb809ec418ddfe",
+        "bytes": 2668
+      },
+      "witness": {
+        "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/withdrawal.wtns",
+        "sha256": "6bb3c5b421931c903b6f7c4d7b7c546396254855d72b49f0fe1aea70c82ebf61",
+        "bytes": 182284
+      }
+    }
+  },
+  "backends": {
+    "groth16": {
+      "zkey": {
+        "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/final.zkey",
+        "sha256": "d445dbd4246a51c60ad061dd8c8bcb033f980dc62f2bcfda804656a3cd622dbe",
+        "bytes": 4119958
+      },
+      "vkey": {
+        "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/vkey.json",
+        "sha256": "48e8b1f50a99e89f39f5fbe9f779dca18bcd0c90e3bc1c80c0d01e9f8a5ad187",
+        "bytes": 4025
+      },
+      "verifier": {
+        "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/Verifier.sol",
+        "sha256": "0b9e5336fcc4a1edd6b0ba6a4fe0bdb2068ad04b9a6633fbabd4bd9884f2d284",
+        "bytes": 9391
+      },
+      "transfer": {
+        "proof": {
+          "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/transfer-proof.json",
+          "sha256": "10eec3a31ebd931f588eb5e0265d594e0feaee1f4970029c94c2a07a7438d1ad",
+          "bytes": 805
+        },
+        "public": {
+          "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/transfer-public.json",
+          "sha256": "fc468ff5ff436bd5fed2c09801299d0cbf6cdc0b2faaa204d1c64042c422f04f",
+          "bytes": 420
+        }
+      },
+      "withdrawal": {
+        "proof": {
+          "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/withdrawal-proof.json",
+          "sha256": "e4232cbda07e81a3103cef8658c86cf13355864268a81cacd1f5531dafe31153",
+          "bytes": 808
+        },
+        "public": {
+          "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/withdrawal-public.json",
+          "sha256": "f929e61af9a9105fe653981d6e89112cbeb533efe47671e8fb1e91cd47ba7a39",
+          "bytes": 425
+        }
+      }
+    },
+    "plonk": {
+      "zkey": {
+        "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/plonk/final.zkey",
+        "sha256": "b8c946e94bcfdc0d42d730b3823c24a667b0e80518ebc5f0a47e5c46ae60a7ea",
+        "bytes": 328148788
+      },
+      "vkey": {
+        "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/plonk/vkey.json",
+        "sha256": "7cc574fd0ac59a27785cf83f0fde77fc2218af9240f1b2ffbac21cce74a4dbc6",
+        "bytes": 2041
+      },
+      "verifier": {
+        "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/plonk/Verifier.sol",
+        "sha256": "f87ead8080c54a93adf0e95b0c6f93c34f3960931b5324a067c73feb230425aa",
+        "bytes": 38050
+      },
+      "transfer": {
+        "proof": {
+          "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/plonk/transfer-proof.json",
+          "sha256": "bdfe3fef5398fb8c49ad927da2b8c62e2dd4cdf11584eef5317b9564bf27c282",
+          "bytes": 2250
+        },
+        "public": {
+          "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/plonk/transfer-public.json",
+          "sha256": "fc468ff5ff436bd5fed2c09801299d0cbf6cdc0b2faaa204d1c64042c422f04f",
+          "bytes": 420
+        }
+      },
+      "withdrawal": {
+        "proof": {
+          "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/plonk/withdrawal-proof.json",
+          "sha256": "6386011ee21077c3bdb453eabdbc391afc39915e07b9767d2fa3b2b611b143b3",
+          "bytes": 2252
+        },
+        "public": {
+          "path": "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/plonk/withdrawal-public.json",
+          "sha256": "f929e61af9a9105fe653981d6e89112cbeb533efe47671e8fb1e91cd47ba7a39",
+          "bytes": 425
+        }
+      }
+    }
+  }
+}

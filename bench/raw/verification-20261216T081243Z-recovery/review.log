@@ -1,0 +1,9 @@
+review
+Verified 81 manifest hashes and byte counts
+depth 8 IC length 8 infinity []
+depth 20 IC length 8 infinity []
+depth 12 IC length 8 infinity []
+depth 16 IC length 8 infinity []
+Report links checked. Paste lines 74
+docs/VERIFICATION_REPORT.md:239: trailing whitespace.
++The [recovery directory](../bench/raw/verification-20261216T081243Z-recovery/) contains separate scripts and logs for each stage. These scripts preserve the original runs and assume the specific recovered paths. Use the saved verification manifest and its local artifact tree in this checkout to repeat the checks below. 

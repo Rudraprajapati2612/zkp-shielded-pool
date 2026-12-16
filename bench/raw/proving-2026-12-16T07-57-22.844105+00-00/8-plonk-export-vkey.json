@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "node_modules/.bin/snarkjs",
+    "zkey",
+    "export",
+    "verificationkey",
+    "artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/8/plonk/final.zkey",
+    "artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/8/plonk/vkey.json"
+  ],
+  "returncode": 0,
+  "wall_ns": 1892678238
+}

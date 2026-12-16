@@ -1,0 +1,91 @@
+recovery
+8 {'Constraints': 3736, 'Wires': 3750, 'Public Inputs': 7, 'Outputs': 0} 4 hashes matched 22 checks
+12 {'Constraints': 4704, 'Wires': 4722, 'Public Inputs': 7, 'Outputs': 0} 4 hashes matched 22 checks
+16 {'Constraints': 5672, 'Wires': 5694, 'Public Inputs': 7, 'Outputs': 0} 4 hashes matched 22 checks
+20 {'Constraints': 6640, 'Wires': 6666, 'Public Inputs': 7, 'Outputs': 0} 4 hashes matched 22 checks
+transcript matched c4bdd3d8a2189f86bdab1ac4701c3735b7916699d0fd4ee21dbeb25aca0fbd71
+8-groth16-transfer-verify.json {"backend":"groth16","verified":true,"order":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"],"rejectedMutations":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"]}
+8-groth16-withdrawal-verify.json {"backend":"groth16","verified":true,"order":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"],"rejectedMutations":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"]}
+8-plonk-transfer-verify.json {"backend":"plonk","verified":true,"order":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"],"rejectedMutations":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"]}
+Recovered 8-transfer-witness
+Recovered 8-transfer-check
+Recovered 8-withdrawal-witness
+Recovered 8-withdrawal-check
+Recovered 8-groth16-setup
+Recovered 8-groth16-contribute
+Recovered 8-groth16-check-key
+Recovered 8-groth16-export-vkey
+Recovered 8-groth16-export-verifier
+Recovered 8-groth16-transfer-prove
+Running 8-groth16-transfer-verify
+Recovered 8-groth16-withdrawal-prove
+Running 8-groth16-withdrawal-verify
+Recovered 8-plonk-setup
+Recovered 8-plonk-export-vkey
+Recovered 8-plonk-export-verifier
+Recovered 8-plonk-transfer-prove
+Running 8-plonk-transfer-verify
+Running 8-plonk-withdrawal-prove
+Running 8-plonk-withdrawal-verify
+Running 20-transfer-witness
+Running 20-transfer-check
+Running 20-withdrawal-witness
+Running 20-withdrawal-check
+Running 20-groth16-setup
+Running 20-groth16-contribute
+Running 20-groth16-check-key
+Running 20-groth16-export-vkey
+Running 20-groth16-export-verifier
+Running 20-groth16-transfer-prove
+Running 20-groth16-transfer-verify
+Running 20-groth16-withdrawal-prove
+Running 20-groth16-withdrawal-verify
+Running 20-plonk-setup
+Running 20-plonk-export-vkey
+Running 20-plonk-export-verifier
+Running 20-plonk-transfer-prove
+Running 20-plonk-transfer-verify
+Running 20-plonk-withdrawal-prove
+Running 20-plonk-withdrawal-verify
+Running 12-transfer-witness
+Running 12-transfer-check
+Running 12-withdrawal-witness
+Running 12-withdrawal-check
+Running 12-groth16-setup
+Running 12-groth16-contribute
+Running 12-groth16-check-key
+Running 12-groth16-export-vkey
+Running 12-groth16-export-verifier
+Running 12-groth16-transfer-prove
+Running 12-groth16-transfer-verify
+Running 12-groth16-withdrawal-prove
+Running 12-groth16-withdrawal-verify
+Running 12-plonk-setup
+Running 12-plonk-export-vkey
+Running 12-plonk-export-verifier
+Running 12-plonk-transfer-prove
+Running 12-plonk-transfer-verify
+Running 12-plonk-withdrawal-prove
+Running 12-plonk-withdrawal-verify
+Running 16-transfer-witness
+Running 16-transfer-check
+Running 16-withdrawal-witness
+Running 16-withdrawal-check
+Running 16-groth16-setup
+Running 16-groth16-contribute
+Running 16-groth16-check-key
+Running 16-groth16-export-vkey
+Running 16-groth16-export-verifier
+Running 16-groth16-transfer-prove
+Running 16-groth16-transfer-verify
+Running 16-groth16-withdrawal-prove
+Running 16-groth16-withdrawal-verify
+Running 16-plonk-setup
+Running 16-plonk-export-vkey
+Running 16-plonk-export-verifier
+Running 16-plonk-transfer-prove
+Running 16-plonk-transfer-verify
+Running 16-plonk-withdrawal-prove
+Running 16-plonk-withdrawal-verify
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/integration_stage.py
+bench/raw/integration-2026-12-16T08-27-04.737747+00-00 {'diagnostic': 'passed', 'groth16': 'passed', 'plonk': 'passed'}

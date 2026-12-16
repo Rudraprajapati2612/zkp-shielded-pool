@@ -1,0 +1,11 @@
+finalize
+Verified 81 manifest hashes and byte counts
+depth 8 IC length 8 infinity []
+depth 20 IC length 8 infinity []
+depth 12 IC length 8 infinity []
+depth 16 IC length 8 infinity []
+Traceback (most recent call last):
+  File "/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T081243Z-recovery/finalize.py", line 40, in <module>
+    assert len(re.findall(r'^\|[MC]\d+\|',body,re.M))==21
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

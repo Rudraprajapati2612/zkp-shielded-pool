@@ -1,0 +1,5 @@
+|Section|Items checked|PASS|FAIL|UNVERIFIED|
+|---|---|---:|---:|---:|
+|A|Named integration results|52|0|0|
+|A|Three-flag public file comparisons|16|0|0|
+|B|Recovered --O2 builds and digests|4|0|0|
