@@ -1,0 +1,52 @@
+node --input-type=module - /home/rudra2612/ZKP-Paper/zkp-shielded-verification /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/M1 plonk
+CASE public deposit
+{"backend":"plonk","test":"public deposit","result":"passed"}
+CASE unknown root
+{"backend":"plonk","test":"unknown root","tx":"0xd16ad04f0d1f2a07c0e089de9abaad24c81875ab812c3f51e02582c4ea6ced34","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 0
+{"backend":"plonk","test":"noncanonical word 0","tx":"0x6214aa27d2530f19b95b7203a2eff813bda9a80bdac7e87da4e1c5f12b9bd914","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 1
+{"backend":"plonk","test":"noncanonical word 1","tx":"0xd412f41341c6624692bc65734716c63db0841814be44458dbd26dc051003a4be","checkedNullifiers":["21888242871839275222246405745257275088548364400416034343698204186575808495617"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 2
+{"backend":"plonk","test":"noncanonical word 2","tx":"0x882f46c9549b760fdbbb4f22c1bcb3ad607128b04a5d9f0633a2d59a7495e81d","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 3
+{"backend":"plonk","test":"noncanonical word 3","tx":"0xd847ebd64907d0d9ec0507e828ccaea795aac78eb24ec9dfc2c81b25d5b5be64","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 4
+{"backend":"plonk","test":"noncanonical word 4","tx":"0x0396f231dcf0ffc79e62aa1b4abd01e3e823470fd3cd612bc52885de3b93eed3","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 5
+{"backend":"plonk","test":"noncanonical word 5","tx":"0xab4107268b3335f8852b7f7a57b49890070cf912ecd1a838c532d7ef0d9da3a8","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 6
+{"backend":"plonk","test":"noncanonical word 6","tx":"0x95740567ed8702953892a6cad2f9312895c3178c0da286be24772f1d22c6327a","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE foreign pool context
+{"backend":"plonk","test":"foreign pool context","tx":"0x5dcba048506f4cace11f243db11e7fb1cd7523b4dea3014198b4649ade5909e9","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE unexpected transfer recipient
+{"backend":"plonk","test":"unexpected transfer recipient","tx":"0x11d39b97a4af84a5b0cbae73882836eda5f78a782c1b17ee3d9c6bac37c11bf2","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+CASE valid proof replayed at another pool
+{"backend":"plonk","test":"valid proof replayed at another pool","tx":"0xf606ccb91812e53bc14cab6b6dc69c6f998e3b58782acbc1a048b8c550877147","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified proof
+{"backend":"plonk","test":"modified proof","tx":"0x603e69b7c1b3fd45045d3fc9ceeb45a98b2fc4999502391643139872c1361d16","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified output commitment
+{"backend":"plonk","test":"modified output commitment","tx":"0xa90655b56dfa78329ec6fff08d8554f455a33a45d8f82b75eae6cb7ce210e68e","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE internal transfer after concurrent deposit
+{"backend":"plonk","test":"internal transfer after concurrent deposit","tx":"0x12f8aef1d448c63240ca01e24a4e68146e39b3720e7ea6584624e7483ae97d18","firstIndex":2,"root":"4624752105039175984882849705661044067876246812293182492156635032925929838907","publicOut":"0","result":"passed"}
+CASE double spend
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Missing expected rejection.
+    at async rejected (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:161:5)
+    at async rejectSpend (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:176:5)
+    at async run (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:240:5)
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:282:5 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: undefined,
+  expected: [Function (anonymous)],
+  operator: 'rejects',
+  diff: 'simple'
+}
+
+Node.js v22.22.2
+
+exit=1

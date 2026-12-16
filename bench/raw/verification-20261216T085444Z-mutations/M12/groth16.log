@@ -1,0 +1,42 @@
+node --input-type=module - /home/rudra2612/ZKP-Paper/zkp-shielded-verification /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/verification-20261216T085444Z-mutations-M12 groth16
+CASE public deposit
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    0n,
++   2570728153758525455068681255560397293445847326980545556667885052648074786431n,
+-   10391552865826746253560450633670778190596224848812929407425665730819182727700n,
+    100n,
++   4392676650116818483865859241923515852988823177013266055863815206199526578218n
+-   16891648659827039253758817709867168607995478181209268980572985978890335541210n
+  ]
+
+    at deposit (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:92:12)
+    at async run (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:207:5)
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:282:5 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    0n,
+    2570728153758525455068681255560397293445847326980545556667885052648074786431n,
+    100n,
+    4392676650116818483865859241923515852988823177013266055863815206199526578218n
+  ],
+  expected: [
+    0n,
+    10391552865826746253560450633670778190596224848812929407425665730819182727700n,
+    100n,
+    16891648659827039253758817709867168607995478181209268980572985978890335541210n
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.22.2
+
+exit=1

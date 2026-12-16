@@ -1,0 +1,24 @@
+continued
+| M10 | contracts/IncrementalMerkleTree.sol:48 | Inclusive scan bound | None | [NOT CAUGHT → CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M10/) | history ignores uninitialized slots |
+Starting M11
+| M11 | contracts/ShieldedPool.sol:70 | Omit context comparison | foreign pool context (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M11/) | — |
+Starting M12
+| M12 | contracts/ShieldedPool.sol:55 | Use first deposit argument as commitment | public deposit (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M12/) | — |
+Starting C1
+| C1 | circuits/transact.circom:105 | Omit conservation | nonconservation with consistent hashes | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C1/) | — |
+Starting C2
+| C2 | circuits/transact.circom:98,102 | Remove first-output range component | first output wraps field | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C2/) | — |
+Starting C3
+| C3 | circuits/transact.circom:97,101 | Remove input range component | input overflow | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C3/) | — |
+Starting C4
+| C4 | circuits/transact.circom:30 | Omit path bit constraint | None | [NOT CAUGHT → CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C4/) | path indices are boolean |
+Starting C5
+| C5 | circuits/transact.circom:72 | Omit nullifier equality | wrong nullifier | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C5/) | — |
+Starting C6
+| C6 | circuits/transact.circom:76 | Compute owner from key without enforcing equality | None | [NOT CAUGHT → CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C6/) | derived key feeds spent note |
+Starting C7
+| C7 | circuits/transact.circom:13 | Change note domain 2 to 4 in circuit | transfer and public order | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C7/) | — |
+Starting C8
+| C8 | circuits/transact.circom:117 | Remove recipient square | compiled recipient square (structural) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C8/) | — |
+Starting C9
+| C9 | circuits/transact.circom:84 | Omit root equality | wrong path | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C9/) | — |

@@ -1,0 +1,3 @@
+git checkout HEAD -- circuits contracts test/contracts
+
+exit=0

@@ -1,0 +1,69 @@
+node --input-type=module - /home/rudra2612/ZKP-Paper/zkp-shielded-verification /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/M2 groth16
+CASE public deposit
+{"backend":"groth16","test":"public deposit","result":"passed"}
+CASE unknown root
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The validation function is expected to return "true". Received false
+
+Caught error:
+
+Error: execution reverted: InvalidProof()
+    at async rejected (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:161:5)
+    at async rejectSpend (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:176:5)
+    at async run (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:214:5)
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:282:5 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: Error: execution reverted: InvalidProof()
+      at makeError (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/utils/errors.js:132:21)
+      at getBuiltinCallException (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/abi/abi-coder.js:102:12)
+      at AbiCoder.getBuiltinCallException (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/abi/abi-coder.js:203:16)
+      at Interface.makeError (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/abi/interface.js:779:32)
+      at staticCallResult (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/contract/contract.js:244:42)
+      at async AsyncFunction.staticCall (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/contract/contract.js:214:24)
+      at async waitForActual (node:assert:644:5)
+      at async Function.rejects (node:assert:767:25)
+      at async rejected (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:161:5)
+      at async rejectSpend (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:176:5) {
+    code: 'CALL_EXCEPTION',
+    action: 'call',
+    data: '0x09bde339',
+    reason: 'InvalidProof()',
+    transaction: {
+      to: '0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9',
+      data: '0x08b05ae00000000000000000000000000000000000000000000000000000000000000100255855970af5da76336b6795e5ef9d0e980b28635f79270818a19bef1e6bd7db173bb4a05642c5217882a15c8d2162840c78caf1e3826b44e27bb370bf981b2808df7be60fe9a798dec141386d3eec4c968d1b76ac5f81d8d5caf9069ee55e2e0d8ed09001c233ea5b795932af0ac45ee66a33488d638f252809dad7a983a3cb0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000017544497b2fec5bc08345b5d63f1ed5257528cc75ef2a34c96992b6c657dba370000000000000000000000000000000000000000000000000000000000000100103a12784c9e8088fde33ffd55da0e7c64af8070c1f8519ef1cb9f2b3264549a0fb83ad41fe6e5213c05b52fd0b19c45b26014acff5f666368b7d0b2f635c32f2e375bc1d8aeb3a27e2090b2513fe57715719b0e6a2aeac4bd036361d3a376b50b480962bb88668b5a74fc5b30c68564f167239127d4ec5036f262cb077abe2f25acfa2b587b064b02c6cd41cf00ff2fe776dd18788aa182af6d747255b10c461c5e761ee36fe1a515b64b7a0d244541214782c296ad0e267117bd32bf7af62623418626fe1fe71a386b5f64aee9ceee71c68ae1616a84c4e90dc360cdb77af72c741e3871d565c287b5ffb82fc459937776c5664d382b3ea64974afb4475669'
+    },
+    invocation: {
+      method: 'transact',
+      signature: 'transact(bytes,uint256[7])',
+      args: Result(2) [
+        '0x103a12784c9e8088fde33ffd55da0e7c64af8070c1f8519ef1cb9f2b3264549a0fb83ad41fe6e5213c05b52fd0b19c45b26014acff5f666368b7d0b2f635c32f2e375bc1d8aeb3a27e2090b2513fe57715719b0e6a2aeac4bd036361d3a376b50b480962bb88668b5a74fc5b30c68564f167239127d4ec5036f262cb077abe2f25acfa2b587b064b02c6cd41cf00ff2fe776dd18788aa182af6d747255b10c461c5e761ee36fe1a515b64b7a0d244541214782c296ad0e267117bd32bf7af62623418626fe1fe71a386b5f64aee9ceee71c68ae1616a84c4e90dc360cdb77af72c741e3871d565c287b5ffb82fc459937776c5664d382b3ea64974afb4475669',
+        Result(7) [
+          16891648659827039253758817709867168607995478181209268980572985978890335541211n,
+          10508686131255265339201673221504403571945008930789719459797677895509211618088n,
+          4013364801375903830203783245619839129719440394782617775620401019361417322030n,
+          6132398760438648818237594535533471587466771053331162899694376584476178490315n,
+          0n,
+          0n,
+          10552084079410434917839702545612165877346347989042278015683342742868199324215n
+        ]
+      ]
+    },
+    revert: {
+      name: 'InvalidProof',
+      signature: 'InvalidProof()',
+      args: Result(0) []
+    },
+    shortMessage: 'execution reverted (unknown custom error)'
+  },
+  expected: [Function (anonymous)],
+  operator: 'rejects',
+  diff: 'simple'
+}
+
+Node.js v22.22.2
+
+exit=1

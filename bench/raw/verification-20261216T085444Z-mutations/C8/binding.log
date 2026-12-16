@@ -1,0 +1,7 @@
+scripts/circuit_stage.py compiled interface and square checks
+Traceback (most recent call last):
+  File "/home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/continue.py", line 61, in circuit
+    try:exec(checks,dict(directory=b,public='root,nullifier,outCommitment1,outCommitment2,publicOut,recipient,poolContext',json=json,r1cs=rel))
+        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 14, in <module>
+KeyError: 'main.recipientSquare'

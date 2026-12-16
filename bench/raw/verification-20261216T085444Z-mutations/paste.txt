@@ -1,0 +1,62 @@
+|Section|Items checked|PASS|FAIL|UNVERIFIED|
+|---|---|---:|---:|---:|
+|A|Named integration results|52|0|0|
+|A|Three-flag public file comparisons|16|0|0|
+|B|Recovered --O2 builds and digests|4|0|0|
+|Binding|Nontrivial Groth16 public IC points, four keys|28|0|0|
+|Binding|Original proofs, both operations and backends|16|0|0|
+|Binding|One-word changes rejected, seven per proof|112|0|0|
+|C|Solhint and three excluded analysis categories|1|0|3|
+|D|Existing circuit assertions, zero fixture, remaining case matrix|89|0|1|
+|G|Existing checks detected a seeded fault|17|4|0|
+|G|Detection after supplemental tests|21|0|0|
+
+The two G rows score the same 21 cases before and after adding controls. FAIL in the first row counts undetected test faults, not defects demonstrated on the original.
+
+## Findings
+
+- **Low V01** The modified-proof case uses a generic call exception at test/integration.mjs:148–150,218. The logged rejection and rollback leave the selector unverified. [Documentation proposal](proposed-fixes/inventory.diff).
+- **Low G-M6** Payout observation. The existing suite checks balances after the call and the shared lock. It did not detect a stale tree during an otherwise successful callback. The new read-only observer checks both the index and root at callback time. [Regression](../test/verification/settlement-order.mjs) · [Logs](../bench/raw/verification-20261216T085444Z-mutations/M6/)
+- **Low G-M10** Root history bounds. The old suite checked real roots at eviction but missed one extra uninitialized slot. The new test checks that zero is unknown when only the nonzero genesis root is published. [Regression](../test/verification/settlement-order.mjs) · [Logs](../bench/raw/verification-20261216T085444Z-mutations/M10/)
+- **Low G-C4** Path-bit row coverage. A changed path index can also invalidate the reconstructed root. The existing case did not isolate booleanity. The new check searches for a scaled bit polynomial for each direction wire in the exported R1CS. [Regression](../test/verification/relation_checks.py) · [Logs](../bench/raw/verification-20261216T085444Z-mutations/C4/)
+- **Low G-C6** Key-to-note linkage. The ordinary witness calculator still assigns the intended owner. The new check requires an R1CS row linking the derived public-key output to the input commitment hash. [Regression](../test/verification/relation_checks.py) · [Logs](../bench/raw/verification-20261216T085444Z-mutations/C6/)
+- **Info V02** The verification wrapper selected --O2. The default at scripts/circuit_stage.py:37 and SPEC.md:45 remains --O0. The difference is intentional for this run. No default change proposed.
+- **Info V03** Only 8 and 20 had on-chain tests. The final-slot case uses LastSlotPool (test/integration.mjs:257–264 and test/contracts/IntegrationFixtures.sol:29–36). [Documentation proposal](proposed-fixes/inventory.diff).
+
+| ID | File and original line | Change | First existing failure | Initial → final | Added regression |
+|---|---|---|---|---|---|
+| M1 | contracts/ShieldedPool.sol:73 | Omit unused check | double spend (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M1/) | — |
+| M2 | contracts/ShieldedPool.sol:71 | Omit history membership | unknown root (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M2/) | — |
+| M3 | contracts/ShieldedPool.sol:63–65 | Omit field validation loop | noncanonical word 0 (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M3/) | — |
+| M4 | contracts/ShieldedPool.sol:75 | Zero recipient in fixed-width verifier vector | failed ETH payout rolls back effects (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M4/) | — |
+| M5 | contracts/ShieldedPool.sol:75 | Swap verifier output positions 2 and 3 | internal transfer after concurrent deposit (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M5/) | — |
+| M6 | contracts/ShieldedPool.sol:77–86 | Pay before updating state | None | [NOT CAUGHT → CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M6/) | callback observes committed outputs |
+| M7 | contracts/ShieldedPool.sol:40–45 | Remove shared guard logic | single guarded callback payout (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M7/) | — |
+| M8 | contracts/ShieldedPool.sol:79 | Omit first append | internal transfer after concurrent deposit (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M8/) | — |
+| M9 | contracts/ShieldedPool.sol:77 | Omit spent marking | internal transfer after concurrent deposit (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M9/) | — |
+| M10 | contracts/IncrementalMerkleTree.sol:48 | Inclusive scan bound | None | [NOT CAUGHT → CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M10/) | history ignores uninitialized slots |
+| M11 | contracts/ShieldedPool.sol:70 | Omit context comparison | foreign pool context (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M11/) | — |
+| M12 | contracts/ShieldedPool.sol:55 | Use first deposit argument as commitment | public deposit (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M12/) | — |
+| C1 | circuits/transact.circom:105 | Omit conservation | nonconservation with consistent hashes | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C1/) | — |
+| C2 | circuits/transact.circom:98,102 | Remove first-output range component | first output wraps field | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C2/) | — |
+| C3 | circuits/transact.circom:97,101 | Remove input range component | input overflow | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C3/) | — |
+| C4 | circuits/transact.circom:30 | Omit path bit constraint | None | [NOT CAUGHT → CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C4/) | path indices are boolean |
+| C5 | circuits/transact.circom:72 | Omit nullifier equality | wrong nullifier | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C5/) | — |
+| C6 | circuits/transact.circom:76 | Compute owner from key without enforcing equality | None | [NOT CAUGHT → CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C6/) | derived key feeds spent note |
+| C7 | circuits/transact.circom:13 | Change note domain 2 to 4 in circuit | transfer and public order | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C7/) | — |
+| C8 | circuits/transact.circom:117 | Remove recipient square | compiled recipient square (structural) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C8/) | — |
+| C9 | circuits/transact.circom:84 | Omit root equality | wrong path | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C9/) | — |
+
+## Unverified items and why
+
+Slither, Circomspect, solver analysis and additional witness variants from the earlier plan remain unverified. No new scope was inferred from mutation coverage. The binding prerequisite and settlement recipe were exercised in separate invocations. Depths 12 and 16 have native proof evidence only.
+
+## Commands to reproduce the checks
+
+```bash
+cd ~/ZKP-Paper/zkp-shielded-verification
+export PATH="$HOME/.nvm/versions/node/v22.22.2/bin:$PWD/.tools/bin:$PATH"
+make integration-test
+bash test/verification/run-regressions.sh
+.tools/verification-lint/node_modules/.bin/solhint 'contracts/**/*.sol'
+```

@@ -1,0 +1,53 @@
+controls
+Regression build /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/regression-x3Ozfmiw
+Warning: Function state mutability can be restricted to view
+  --> contracts/VerifierGasProbe.sol:11:5:
+   |
+11 |     function groth16(IGroth16Verifier verifier, uint256[2] calldata a, uint256[2][2] calldata b,
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning: Function state mutability can be restricted to view
+  --> contracts/VerifierGasProbe.sol:16:5:
+   |
+16 |     function plonk(IPlonkVerifier verifier, uint256[24] calldata proof, uint256[7] calldata inputs) external {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning: Function state mutability can be restricted to view
+  --> contracts/VerifierGasProbe.sol:20:5:
+   |
+20 |     function throughAdapter(IVerifierAdapter adapter, bytes calldata proof, uint256[7] calldata inputs) external {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+{"path":"/home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/regression-x3Ozfmiw/PoseidonT3.json","version":"0.1.7","signature":"poseidon(uint256[2])","creationCodeHash":"0x227d73043a7f0d27c6748154ca6eadfc134d3f775ba1500daf07a1e0c342eabc"}
+{"path":"/home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/regression-x3Ozfmiw/PoseidonT5.json","version":"0.1.7","signature":"poseidon(uint256[4])","creationCodeHash":"0x5fc978a5e74c6c2f2585067c7280478d2d4d289e76ea6b721d3a6ffd17b95a0a"}
+groth16 history
+OK history ignores uninitialized slots
+groth16 payout
+{"backend":"groth16","test":"observer withdrawal","tx":"0xf9fc88354c66bc0402e95d2351a27a31e106104c19bcd4ff600624bbc1e7e7d6","firstIndex":1,"root":"7461963421450963227789811704582034071468584489665412626144749404765027322430","publicOut":"20","result":"passed"}
+OK callback observes committed outputs
+Warning: Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/8/plonk/Verifier.sol:133:26:
+    |
+133 |     function verifyProof(uint256[24] calldata _proof, uint256[7] calldata _pubSignals) public view returns (bool) {
+    |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+plonk history
+OK history ignores uninitialized slots
+plonk payout
+{"backend":"plonk","test":"observer withdrawal","tx":"0x990cbe44bdfa35d74c391ea48accfb54aba4d3d2ab06fe7a45435e59b146a5f4","firstIndex":1,"root":"7461963421450963227789811704582034071468584489665412626144749404765027322430","publicOut":"20","result":"passed"}
+OK callback observes committed outputs
+[32mtemplate instances[0m: 219
+non-linear constraints: 3736
+linear constraints: 0
+public inputs: 7
+private inputs: 25 (24 belong to witness)
+public outputs: 0
+wires: 3750
+labels: 11850
+[32mWritten successfully:[0m /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/regression-x3Ozfmiw/main.r1cs
+[32mWritten successfully:[0m /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/regression-x3Ozfmiw/main.sym
+[32mEverything went okay[0m
+[32;22m[INFO]  [39;1msnarkJS[0m: undefined: Loading constraints: 0/3736
+[32;22m[INFO]  [39;1msnarkJS[0m: undefined: Loading map: 0/3750
+OK path indices are boolean
+OK derived key feeds spent note

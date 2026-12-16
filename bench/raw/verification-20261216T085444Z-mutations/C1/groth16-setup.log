@@ -1,0 +1,13 @@
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/.bin/snarkjs groth16 setup /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C1/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/shared.ptau /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C1/groth16.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG2
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading alphatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading betatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit hash: 
+		4263d4e1 0a21e8d7 ffe5e013 d0c25871
+		8c388f06 e9aebae9 9c462b4d 6bb8183c
+		0dd24304 3bcd86ab 9f66ee86 52c65368
+		a55b61d4 89fc409f 5a429bca d0e549f7
+
+exit=0

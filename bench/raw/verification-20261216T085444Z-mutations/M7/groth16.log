@@ -1,0 +1,90 @@
+node --input-type=module - /home/rudra2612/ZKP-Paper/zkp-shielded-verification /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/M7 groth16
+CASE public deposit
+{"backend":"groth16","test":"public deposit","result":"passed"}
+CASE unknown root
+{"backend":"groth16","test":"unknown root","tx":"0xd4571fa0442a228e6429b65f45e0cbdcf374df465af25946318953e7cfb68b7e","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 0
+{"backend":"groth16","test":"noncanonical word 0","tx":"0xa135863b30769aa65a6cac2f9956e297110de3e6e6bf52aceb1ae26196e92d6a","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 1
+{"backend":"groth16","test":"noncanonical word 1","tx":"0xe76fe99211332fb2227a034ef8669033db974e0ad59245375bfbce61fddaecf4","checkedNullifiers":["21888242871839275222246405745257275088548364400416034343698204186575808495617"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 2
+{"backend":"groth16","test":"noncanonical word 2","tx":"0x6010b278431450e5c764bcb2d93dca59a41e4168de5e9c1e6f1c6d46471778aa","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 3
+{"backend":"groth16","test":"noncanonical word 3","tx":"0xac4c0e595248877c9b683aa054b2f3d438c9d5da4738f68feed354d4477e5202","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 4
+{"backend":"groth16","test":"noncanonical word 4","tx":"0x4cd2551cb57e73e88b29d910077b9d6b4c3087a7dc21155721a70ecf97e7a645","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 5
+{"backend":"groth16","test":"noncanonical word 5","tx":"0xcbf909283e756f28fd233de716038cf4922f9dfca6c4663422c3d27f1a3e58c9","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 6
+{"backend":"groth16","test":"noncanonical word 6","tx":"0x91e6359eee426740d5b682b36e64606e7d2a5002466bbd84fd4f9d640032f2b1","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE foreign pool context
+{"backend":"groth16","test":"foreign pool context","tx":"0x5f8a4ea799c4c90d4e52d1aefa0f8ea33c86c26f222f897d70c590a59716d6c6","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE unexpected transfer recipient
+{"backend":"groth16","test":"unexpected transfer recipient","tx":"0xc1b04ba620a1beec864581aa98d3e323f3c223c76f8da4001220457eb8de1b6a","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+CASE valid proof replayed at another pool
+{"backend":"groth16","test":"valid proof replayed at another pool","tx":"0x6d5e067cf9f71af2b4fb1b6b345a0e261e3c784d7055ae18acfb2d5fdfa2d60c","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified proof
+{"backend":"groth16","test":"modified proof","tx":"0x2fce609022cb3db10a191f5ed1cb8c37cceabe28f3d3995c34d4da7c7b6a7b93","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified output commitment
+{"backend":"groth16","test":"modified output commitment","tx":"0x758005b52a29dde6e570aa20696ba7791783e1f1c0b78216e43b10bcf7f457df","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE internal transfer after concurrent deposit
+{"backend":"groth16","test":"internal transfer after concurrent deposit","tx":"0x5516046751a4b033db5dda31af97b19dacbe08d2b9c30c69b9d88359d6af3542","firstIndex":2,"root":"4624752105039175984882849705661044067876246812293182492156635032925929838907","publicOut":"0","result":"passed"}
+CASE double spend
+{"backend":"groth16","test":"double spend","tx":"0x6597b7543969780fa97ae471500dc0f587b3e0384d61e2a31cc323a77320d28f","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE swapped withdrawal recipient
+{"backend":"groth16","test":"swapped withdrawal recipient","tx":"0xbb944a721360e906e650460218271868e9c713f1a37055d0f4d4f7b200091358","checkedNullifiers":["11082434037818500226962075105635648315293840856079463421855274579830665361734"],"checkedRecipients":["0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC"],"result":"passed"}
+ERROR:  4 Error in template Transact_218 line: 105
+
+{"backend":"groth16","test":"excess payout rejected during proving","result":"passed"}
+CASE failed ETH payout rolls back effects
+{"backend":"groth16","test":"failed ETH payout rolls back effects","tx":"0x48fbd50ecfb78c0baea59713702d7d08cd06c5d3eaaad171db28dba15d2785b8","checkedNullifiers":["11082434037818500226962075105635648315293840856079463421855274579830665361734"],"checkedRecipients":["0x4A679253410272dd5232B3Ff7cF5dbB88f295319"],"result":"passed"}
+CASE withdrawal to public recipient
+{"backend":"groth16","test":"withdrawal to public recipient","tx":"0xb3979dcb6f4ba4c1558629459367e9abeca7dd92eb3a49dfcf02bf5a70835211","firstIndex":4,"root":"14787035283645844419248150540635716173856759649081918983651897173622838198102","publicOut":"20","result":"passed"}
+CASE single guarded callback payout
+file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/utils/errors.js:132
+            error = new Error(message);
+                    ^
+
+Error: execution reverted (unknown custom error) (action="estimateGas", data="0x3b1ab104", reason=null, transaction={ "data": "0x08b05ae0000000000000000000000000000000000000000000000000000000000000010020b12a563eccb116b07c950ec1231bfe31dc6252b1ad48ac3c3da73394caff562038a4b49556de08c216b97e1ca99fe53c8b0488dc8b21520d2ba3d78916517e1eea0c26eef3e00bc6fb81719310ff3ffba8cf8041f104e2118d68c6b9e9855001e3e7ef1ed71e7be9b30f733e36ab5c2d728f544fc20a96085676b557a405e1000000000000000000000000000000000000000000000000000000000000001e000000000000000000000000c5a5c42992decbae36851359345fe25997f5c42d17544497b2fec5bc08345b5d63f1ed5257528cc75ef2a34c96992b6c657dba3700000000000000000000000000000000000000000000000000000000000001000d354d3530bcfb6116ee118fde3db7e980130dfc9b9355fb3fc45ade07dc5ac12e2c69eb997efb26922d7a750bec3c5a75cd0feaa648f597fc35510f94493b2106773571695405a635cb0db986dcac737b6713440c056c51c53c668077438f7a0cef5048d49afb70a43c527187bbe83d5f7927f88b03c6d15a50cce542d877ed09e2763e9a6b9bb1439e0af40ef1e723959778e921eb0c43c286e44ce0372651003296c1e4c8948fa54a08a611b6ed837ab0b0f05cbf7269f87d3a053a187e0f2695c7480a62fcabce081a3b64e8304108ca8a44d136a432a1f09552286aa2c622e3e44c08b32567cdddb51df8cf1f8b9086da453b71e078633060b8cd73dabc", "from": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "to": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9" }, invocation=null, revert=null, code=CALL_EXCEPTION, version=6.16.0)
+    at makeError (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/utils/errors.js:132:21)
+    at getBuiltinCallException (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/abi/abi-coder.js:102:12)
+    at AbiCoder.getBuiltinCallException (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/abi/abi-coder.js:203:16)
+    at BrowserProvider.getRpcError (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/providers/provider-jsonrpc.js:691:32)
+    at BrowserProvider.getRpcError (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/providers/provider-browser.js:75:22)
+    at file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/providers/provider-jsonrpc.js:298:45 {
+  code: 'CALL_EXCEPTION',
+  action: 'estimateGas',
+  data: '0x3b1ab104',
+  reason: null,
+  transaction: {
+    to: '0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9',
+    data: '0x08b05ae0000000000000000000000000000000000000000000000000000000000000010020b12a563eccb116b07c950ec1231bfe31dc6252b1ad48ac3c3da73394caff562038a4b49556de08c216b97e1ca99fe53c8b0488dc8b21520d2ba3d78916517e1eea0c26eef3e00bc6fb81719310ff3ffba8cf8041f104e2118d68c6b9e9855001e3e7ef1ed71e7be9b30f733e36ab5c2d728f544fc20a96085676b557a405e1000000000000000000000000000000000000000000000000000000000000001e000000000000000000000000c5a5c42992decbae36851359345fe25997f5c42d17544497b2fec5bc08345b5d63f1ed5257528cc75ef2a34c96992b6c657dba3700000000000000000000000000000000000000000000000000000000000001000d354d3530bcfb6116ee118fde3db7e980130dfc9b9355fb3fc45ade07dc5ac12e2c69eb997efb26922d7a750bec3c5a75cd0feaa648f597fc35510f94493b2106773571695405a635cb0db986dcac737b6713440c056c51c53c668077438f7a0cef5048d49afb70a43c527187bbe83d5f7927f88b03c6d15a50cce542d877ed09e2763e9a6b9bb1439e0af40ef1e723959778e921eb0c43c286e44ce0372651003296c1e4c8948fa54a08a611b6ed837ab0b0f05cbf7269f87d3a053a187e0f2695c7480a62fcabce081a3b64e8304108ca8a44d136a432a1f09552286aa2c622e3e44c08b32567cdddb51df8cf1f8b9086da453b71e078633060b8cd73dabc',
+    from: '0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266'
+  },
+  invocation: null,
+  revert: null,
+  shortMessage: 'execution reverted (unknown custom error)',
+  info: {
+    error: {
+      code: 3,
+      data: '0x3b1ab104',
+      message: 'VM Exception while processing transaction: reverted with an unrecognized custom error (return data: 0x3b1ab104)'
+    },
+    payload: {
+      method: 'eth_estimateGas',
+      params: [
+        {
+          from: '0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266',
+          to: '0xdc64a140aa3e981100a9beca4e685f962f0cf6c9',
+          data: '0x08b05ae0000000000000000000000000000000000000000000000000000000000000010020b12a563eccb116b07c950ec1231bfe31dc6252b1ad48ac3c3da73394caff562038a4b49556de08c216b97e1ca99fe53c8b0488dc8b21520d2ba3d78916517e1eea0c26eef3e00bc6fb81719310ff3ffba8cf8041f104e2118d68c6b9e9855001e3e7ef1ed71e7be9b30f733e36ab5c2d728f544fc20a96085676b557a405e1000000000000000000000000000000000000000000000000000000000000001e000000000000000000000000c5a5c42992decbae36851359345fe25997f5c42d17544497b2fec5bc08345b5d63f1ed5257528cc75ef2a34c96992b6c657dba3700000000000000000000000000000000000000000000000000000000000001000d354d3530bcfb6116ee118fde3db7e980130dfc9b9355fb3fc45ade07dc5ac12e2c69eb997efb26922d7a750bec3c5a75cd0feaa648f597fc35510f94493b2106773571695405a635cb0db986dcac737b6713440c056c51c53c668077438f7a0cef5048d49afb70a43c527187bbe83d5f7927f88b03c6d15a50cce542d877ed09e2763e9a6b9bb1439e0af40ef1e723959778e921eb0c43c286e44ce0372651003296c1e4c8948fa54a08a611b6ed837ab0b0f05cbf7269f87d3a053a187e0f2695c7480a62fcabce081a3b64e8304108ca8a44d136a432a1f09552286aa2c622e3e44c08b32567cdddb51df8cf1f8b9086da453b71e078633060b8cd73dabc'
+        }
+      ],
+      id: 2072,
+      jsonrpc: '2.0'
+    }
+  }
+}
+
+Node.js v22.22.2
+
+exit=1

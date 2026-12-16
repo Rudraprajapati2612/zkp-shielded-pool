@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/run.py", line 118, in exercise
+    if not caught:regression(d,i,True)
+                  ~~~~~~~~~~^^^^^^^^^^
+  File "/home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/run.py", line 83, in regression
+    b=build_suite(sub,i=='M6')
+  File "/home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/run.py", line 22, in build_suite
+    with (b/'suite.json').open('xb') as file:
+         ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: '/home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/mutant/suite.json'

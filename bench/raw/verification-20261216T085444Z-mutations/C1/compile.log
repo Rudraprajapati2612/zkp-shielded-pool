@@ -1,0 +1,15 @@
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/.tools/bin/circom /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C1/main.circom -l /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/src/circuits -l /home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules --O2 --r1cs --sym --wasm -o /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C1
+[32mtemplate instances[0m: 219
+non-linear constraints: 3736
+linear constraints: 0
+public inputs: 7
+private inputs: 25
+public outputs: 0
+wires: 3751
+labels: 11850
+[32mWritten successfully:[0m /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C1/main.r1cs
+[32mWritten successfully:[0m /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C1/main.sym
+[32mWritten successfully:[0m /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C1/main_js/main.wasm
+[32mEverything went okay[0m
+
+exit=0

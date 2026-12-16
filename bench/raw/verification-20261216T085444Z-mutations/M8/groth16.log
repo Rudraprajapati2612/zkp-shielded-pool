@@ -1,0 +1,78 @@
+node --input-type=module - /home/rudra2612/ZKP-Paper/zkp-shielded-verification /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/M8 groth16
+CASE public deposit
+{"backend":"groth16","test":"public deposit","result":"passed"}
+CASE unknown root
+{"backend":"groth16","test":"unknown root","tx":"0xf5889a294bf41963b1110d41a420a25b20497e362bb52dcf4fe9d8675a64ac13","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 0
+{"backend":"groth16","test":"noncanonical word 0","tx":"0xe844070695257976d81971c577a903438fd8367bfcd455ee21d58966fc290bcb","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 1
+{"backend":"groth16","test":"noncanonical word 1","tx":"0x1259e4eb427c4964f171d7dd782187b90737f0f97979ad7c3ca541a5dc61b0bd","checkedNullifiers":["21888242871839275222246405745257275088548364400416034343698204186575808495617"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 2
+{"backend":"groth16","test":"noncanonical word 2","tx":"0xee7e16b6394ebf5a28171a2b43031dca66b685c33a43c677b01397a02105ed7d","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 3
+{"backend":"groth16","test":"noncanonical word 3","tx":"0xf7d8b7a89c12bad8de8013775b52b868f14bdc647e30ccfd7a3c7efe8d673e96","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 4
+{"backend":"groth16","test":"noncanonical word 4","tx":"0x65775d8bf498fb851edfb4a1390281060d40eae47dbe7182cd03a57cbbf1052b","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 5
+{"backend":"groth16","test":"noncanonical word 5","tx":"0x28443a052a608867431b1bd63ca803b0c5510d6182e66d504e2a8fba1d78350d","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 6
+{"backend":"groth16","test":"noncanonical word 6","tx":"0x8e1bbc3138154de1857d4c526b1dab7af3c06c522fcefd28fe63f0ab1598baf4","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE foreign pool context
+{"backend":"groth16","test":"foreign pool context","tx":"0xc4d5295433ce1b666f280c4b326a05db3eb47c5ac6e3f8e577b68d4934c12545","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE unexpected transfer recipient
+{"backend":"groth16","test":"unexpected transfer recipient","tx":"0x7934c93e3252cdfd5ce115bb457f682f77d9567a5dcd690f2a6ed2572a5e17d8","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+CASE valid proof replayed at another pool
+{"backend":"groth16","test":"valid proof replayed at another pool","tx":"0xaf0e03f29b624f13a5d969794ebfb6f752dd3a4a63f39718b5d61e136ee25cfa","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified proof
+{"backend":"groth16","test":"modified proof","tx":"0x21fae0986bb76ff71ec4755b2f708fcecdbe4f341bb6940cfeb2ece135f8622e","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified output commitment
+{"backend":"groth16","test":"modified output commitment","tx":"0xe2857e8327bce78645d930ea1ea15501be1448e59d7f34e5368d7bc1afd07683","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE internal transfer after concurrent deposit
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    10508686131255265339201673221504403571945008930789719459797677895509211618088n,
+    2n,
+    4013364801375903830203783245619839129719440394782617775620401019361417322030n,
+    6132398760438648818237594535533471587466771053331162899694376584476178490315n,
+    0n,
+    '0x0000000000000000000000000000000000000000',
++   10728183271071516077017852787265299104788279741099308177646496820772133050805n
+-   4624752105039175984882849705661044067876246812293182492156635032925929838907n
+  ]
+
+    at settle (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:189:12)
+    at async run (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:239:5)
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:282:5 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    10508686131255265339201673221504403571945008930789719459797677895509211618088n,
+    2n,
+    4013364801375903830203783245619839129719440394782617775620401019361417322030n,
+    6132398760438648818237594535533471587466771053331162899694376584476178490315n,
+    0n,
+    '0x0000000000000000000000000000000000000000',
+    10728183271071516077017852787265299104788279741099308177646496820772133050805n
+  ],
+  expected: [
+    10508686131255265339201673221504403571945008930789719459797677895509211618088n,
+    2n,
+    4013364801375903830203783245619839129719440394782617775620401019361417322030n,
+    6132398760438648818237594535533471587466771053331162899694376584476178490315n,
+    0n,
+    '0x0000000000000000000000000000000000000000',
+    4624752105039175984882849705661044067876246812293182492156635032925929838907n
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.22.2
+
+exit=1

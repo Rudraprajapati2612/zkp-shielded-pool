@@ -1,0 +1,5 @@
+node test/verification/settlement-order.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/original groth16 payout
+{"backend":"groth16","test":"observer withdrawal","tx":"0x5cec5e4001ac23d2fc94bf66b859633c8c7e57769532f7bd0a5a76bdb412c310","firstIndex":1,"root":"7461963421450963227789811704582034071468584489665412626144749404765027322430","publicOut":"20","result":"passed"}
+OK callback observes committed outputs
+
+exit=0

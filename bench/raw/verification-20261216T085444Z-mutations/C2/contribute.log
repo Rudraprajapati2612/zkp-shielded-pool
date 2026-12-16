@@ -1,0 +1,13 @@
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/.bin/snarkjs zkey contribute /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C2/groth16.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C2/dev.zkey --name=DEV-ONLY -e=mutation-suite-01
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit Hash: 
+		ae6c3ec1 c9579321 f6c6ebe7 b06b5c4f
+		742680d5 6e15245d 907f141a f92b03d7
+		c5425dae 3c31b07d 2541da6f 46a44d88
+		6a334306 8599e21b aaddd6af 9d1d9ae1
+[32;22m[INFO]  [39;1msnarkJS[0m: Contribution Hash: 
+		f0d89405 2f9e705f a5225ebe 6d49a31d
+		48506e50 9673a9cb 7cd79cfb eaae7994
+		24e112ce 78919d66 be584ee6 a2fecb6a
+		0b9c9964 37aa6e30 e4cd3475 6f8f1c78
+
+exit=0

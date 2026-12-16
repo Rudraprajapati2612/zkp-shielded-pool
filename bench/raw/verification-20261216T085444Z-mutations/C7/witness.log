@@ -1,0 +1,20 @@
+node --experimental-strip-types test/transact.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C7 8
+ERROR:  4 Error in template Transact_218 line: 84
+
+file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/circom_runtime/js/witness_calculator.js:469
+                    throw new Error(err);
+                          ^
+
+Error: Error: Assert Failed. Error in template Transact_218 line: 84
+
+    at file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/circom_runtime/js/witness_calculator.js:469:27
+    at Array.forEach (<anonymous>)
+    at WitnessCalculatorCircom2._doCalculateWitness (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/circom_runtime/js/witness_calculator.js:440:14)
+    at WitnessCalculatorCircom2.calculateWTNSBin (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/circom_runtime/js/witness_calculator.js:499:20)
+    at Module.wtnsCalculate (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/snarkjs/src/wtns_calculate.js:45:28)
+    at async calculate (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/test/transact.mjs:17:5)
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/test/transact.mjs:25:5
+
+Node.js v22.22.2
+
+exit=1

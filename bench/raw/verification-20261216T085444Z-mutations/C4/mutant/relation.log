@@ -1,0 +1,10 @@
+python3 test/verification/relation_checks.py /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C4 bits
+Traceback (most recent call last):
+  File "/home/rudra2612/ZKP-Paper/zkp-shielded-verification/test/verification/relation_checks.py", line 43, in <module>
+    {'bits': check_bits, 'owner': check_owner}[sys.argv[2]](names, rows)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/rudra2612/ZKP-Paper/zkp-shielded-verification/test/verification/relation_checks.py", line 21, in check_bits
+    raise AssertionError(f'path indices are boolean: no bit row for index {index}')
+AssertionError: path indices are boolean: no bit row for index 0
+
+exit=1

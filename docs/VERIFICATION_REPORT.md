@@ -8,11 +8,18 @@
 |Binding|One-word changes rejected, seven per proof|112|0|0|
 |C|Solhint and three excluded analysis categories|1|0|3|
 |D|Existing circuit assertions, zero fixture, remaining case matrix|89|0|1|
-|G|Requested mutation runs|0|0|21|
+|G|Existing checks detected a seeded fault|17|4|0|
+|G|Detection after supplemental tests|21|0|0|
+
+The two G rows score the same 21 cases before and after adding controls. FAIL in the first row counts undetected test faults, not defects demonstrated on the original.
 
 ## Findings
 
 - **Low V01** The modified-proof case uses a generic call exception at test/integration.mjs:148–150,218. The logged rejection and rollback leave the selector unverified. [Documentation proposal](proposed-fixes/inventory.diff).
+- **Low G-M6** Payout observation. The existing suite checks balances after the call and the shared lock. It did not detect a stale tree during an otherwise successful callback. The new read-only observer checks both the index and root at callback time. [Regression](../test/verification/settlement-order.mjs) · [Logs](../bench/raw/verification-20261216T085444Z-mutations/M6/)
+- **Low G-M10** Root history bounds. The old suite checked real roots at eviction but missed one extra uninitialized slot. The new test checks that zero is unknown when only the nonzero genesis root is published. [Regression](../test/verification/settlement-order.mjs) · [Logs](../bench/raw/verification-20261216T085444Z-mutations/M10/)
+- **Low G-C4** Path-bit row coverage. A changed path index can also invalidate the reconstructed root. The existing case did not isolate booleanity. The new check searches for a scaled bit polynomial for each direction wire in the exported R1CS. [Regression](../test/verification/relation_checks.py) · [Logs](../bench/raw/verification-20261216T085444Z-mutations/C4/)
+- **Low G-C6** Key-to-note linkage. The ordinary witness calculator still assigns the intended owner. The new check requires an R1CS row linking the derived public-key output to the input commitment hash. [Regression](../test/verification/relation_checks.py) · [Logs](../bench/raw/verification-20261216T085444Z-mutations/C6/)
 - **Info V02** The verification wrapper selected --O2. The default at scripts/circuit_stage.py:37 and SPEC.md:45 remains --O0. The difference is intentional for this run. No default change proposed.
 - **Info V03** Only 8 and 20 had on-chain tests. The final-slot case uses LastSlotPool (test/integration.mjs:257–264 and test/contracts/IntegrationFixtures.sol:29–36). [Documentation proposal](proposed-fixes/inventory.diff).
 
@@ -204,35 +211,117 @@ Section A checks public file equality.
 
 The earlier hash and stateful experiments are retained in the previous report and are not counted as --O2 reruns. The integration log covers only existing cases.
 
-## G. Mutation inventory
+The earlier recovery validator raised AssertionError because it required unpadded mutation IDs. [Initial validation](../bench/raw/verification-20261216T081243Z-recovery/finalize.log) was retained. The earlier recovery check counted all 21 placeholders. Section G now reports actual executions.
 
-Only existing defensive cases were used. No security-bypass mutants or new killing tests were created. No run means no CAUGHT or NOT CAUGHT determination. There was no command error for an unattempted operation.
+## G. Mutation testing
 
-|ID|Edited location|Requested change|Failing tests|Result|
-|---|---|---|---|---|
-| M1 | No edited line | Nullifier check | No run | UNVERIFIED |
-| M2 | No edited line | History membership | No run | UNVERIFIED |
-| M3 | No edited line | Canonical inputs | No run | UNVERIFIED |
-| M4 | No edited line | Recipient forwarding | No run | UNVERIFIED |
-| M5 | No edited line | Signal order | No run | UNVERIFIED |
-| M6 | No edited line | Payout order | No run | UNVERIFIED |
-| M7 | No edited line | Shared guard | No run | UNVERIFIED |
-| M8 | No edited line | Output count | No run | UNVERIFIED |
-| M9 | No edited line | Spent state | No run | UNVERIFIED |
-| M10 | No edited line | History boundary | No run | UNVERIFIED |
-| M11 | No edited line | Context | No run | UNVERIFIED |
-| M12 | No edited line | Deposit commitment | No run | UNVERIFIED |
-| C1 | No edited line | Conservation | No run | UNVERIFIED |
-| C2 | No edited line | First output range | No run | UNVERIFIED |
-| C3 | No edited line | Input range | No run | UNVERIFIED |
-| C4 | No edited line | Path indices | No run | UNVERIFIED |
-| C5 | No edited line | Nullifier | No run | UNVERIFIED |
-| C6 | No edited line | Key derivation | No run | UNVERIFIED |
-| C7 | No edited line | Domain | No run | UNVERIFIED |
-| C8 | No edited line | Recipient square | No run | UNVERIFIED |
-| C9 | No edited line | Root equality | No run | UNVERIFIED |
+**17/21 detected by the prior checks. All 21 detected after adding the regressions.** Initial survivors were M6, M10, C4, C6. These are gaps in the tested suite. The deliberately changed copies were local, with one fault per checkout. [Evidence](../bench/raw/verification-20261216T085444Z-mutations/) · [Live row journal](../bench/raw/verification-20261216T085444Z-mutations/rows.log) · [Independent run on the original](../bench/raw/verification-20261216T085444Z-mutations/controls.log).
 
-The first report validator raised AssertionError because it required unpadded mutation IDs. [Initial validation](../bench/raw/verification-20261216T081243Z-recovery/finalize.log) was retained. The corrected check counts all 21 rows with optional spaces.
+| ID | File and original line | Change | First existing failure | Initial → final | Added regression |
+|---|---|---|---|---|---|
+| M1 | contracts/ShieldedPool.sol:73 | Omit unused check | double spend (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M1/) | — |
+| M2 | contracts/ShieldedPool.sol:71 | Omit history membership | unknown root (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M2/) | — |
+| M3 | contracts/ShieldedPool.sol:63–65 | Omit field validation loop | noncanonical word 0 (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M3/) | — |
+| M4 | contracts/ShieldedPool.sol:75 | Zero recipient in fixed-width verifier vector | failed ETH payout rolls back effects (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M4/) | — |
+| M5 | contracts/ShieldedPool.sol:75 | Swap verifier output positions 2 and 3 | internal transfer after concurrent deposit (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M5/) | — |
+| M6 | contracts/ShieldedPool.sol:77–86 | Pay before updating state | None | [NOT CAUGHT → CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M6/) | callback observes committed outputs |
+| M7 | contracts/ShieldedPool.sol:40–45 | Remove shared guard logic | single guarded callback payout (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M7/) | — |
+| M8 | contracts/ShieldedPool.sol:79 | Omit first append | internal transfer after concurrent deposit (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M8/) | — |
+| M9 | contracts/ShieldedPool.sol:77 | Omit spent marking | internal transfer after concurrent deposit (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M9/) | — |
+| M10 | contracts/IncrementalMerkleTree.sol:48 | Inclusive scan bound | None | [NOT CAUGHT → CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M10/) | history ignores uninitialized slots |
+| M11 | contracts/ShieldedPool.sol:70 | Omit context comparison | foreign pool context (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M11/) | — |
+| M12 | contracts/ShieldedPool.sol:55 | Use first deposit argument as commitment | public deposit (both) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/M12/) | — |
+| C1 | circuits/transact.circom:105 | Omit conservation | nonconservation with consistent hashes | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C1/) | — |
+| C2 | circuits/transact.circom:98,102 | Remove first-output range component | first output wraps field | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C2/) | — |
+| C3 | circuits/transact.circom:97,101 | Remove input range component | input overflow | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C3/) | — |
+| C4 | circuits/transact.circom:30 | Omit path bit constraint | None | [NOT CAUGHT → CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C4/) | path indices are boolean |
+| C5 | circuits/transact.circom:72 | Omit nullifier equality | wrong nullifier | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C5/) | — |
+| C6 | circuits/transact.circom:76 | Compute owner from key without enforcing equality | None | [NOT CAUGHT → CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C6/) | derived key feeds spent note |
+| C7 | circuits/transact.circom:13 | Change note domain 2 to 4 in circuit | transfer and public order | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C7/) | — |
+| C8 | circuits/transact.circom:117 | Remove recipient square | compiled recipient square (structural) | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C8/) | — |
+| C9 | circuits/transact.circom:84 | Omit root equality | wrong path | [CAUGHT](../bench/raw/verification-20261216T085444Z-mutations/C9/) | — |
+
+### Procedure
+
+- Baseline ff86da4 on verification. The manifest identifies the --O2 build. The mutation checkout was a disposable local clone under the verification worktree. The runner checked the changed file, used git checkout after each case, checked it against the original and required a clean diff before writing the row. Only a completed control comparison counted as a new detection.
+- Contract tests used native solc 0.8.28, Cancun and both local Hardhat backends. The two control suites generated fresh proofs. Unchanged positive proofs were reused only on exact matches of the backend, depth and full witness input. The deployed verifier still ran for the tested transactions. The runner added case labels in memory. The existing suite stops at the first failure. Both backends agreed on the first failing name. No inference is made about later cases.
+- M4 kept the fixed seven-word ABI and put zero in the recipient position of the forwarded vector. M5 exchanged output positions 2 and 3. M10 translated the requested inclusive comparison to the actual loop, changing i < count to i <= count. M12 used the first existing argument as the caller-supplied leaf so the deposit ABI stayed unchanged.
+- Each circuit was compiled independently at depth 8 with --O2 and fresh Groth16 and PLONK setups from the manifest's existing power-17 development transcript. The synthetic contribution argument was mutation-suite-01. The fixture seed was stage-two. The checks were the existing compiled-interface and square checks from scripts/circuit_stage.py and test/transact.mjs. Circuit results concern the exported R1CS or witness generation. They do not establish proof-level rejection of a mutant. C6 retained normal witness calculation and removed enforcement of the key-to-owner assignment. C8 is credited to the compiled-square check only. Its 22 witness checks completed. The existing build code raised KeyError for main.recipientSquare while resolving symbols. Counting behavioral cases alone would give 16/21 initially, before the new regressions.
+- The supplemental contract tests are behavioral. The two R1CS tests are structural and intentionally specific to the current circuit, compiler and simplification settings. Shared row participation is a regression signal, not a proof of unique ownership. Neither structural check establishes soundness on all possible inputs.
+- The initial M10 supplemental run stopped with FileExistsError because its build path collided with a prior test build. The runner restored the file and temporarily marked M10 unverified. I kept the original [error log](../bench/raw/verification-20261216T085444Z-mutations/M10/error.log) and journal entry, then tested the saved M10 bytecode against its clean counterpart. The M10 row reflects the completed pair.
+- The source digests, test, compiler and restoration logs are linked per row. Mutable builds and caches are isolated from the production artifact tree. Reuse of setup randomness is unsuitable for live funds.
+
+### Paired regression evidence
+
+The excerpts below retain the failed mutant assertion and the restored control result. Each log records the working command and exit code.
+
+### M6 • groth16
+
+```text
+$ node test/verification/settlement-order.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/mutant groth16 payout
+AssertionError [ERR_ASSERTION]: callback observes committed outputs
+exit=1
+$ node test/verification/settlement-order.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/original groth16 payout
+OK callback observes committed outputs
+exit=0
+```
+
+### M6 • plonk
+
+```text
+$ node test/verification/settlement-order.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/mutant plonk payout
+AssertionError [ERR_ASSERTION]: callback observes committed outputs
+exit=1
+$ node test/verification/settlement-order.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/original plonk payout
+OK callback observes committed outputs
+exit=0
+```
+
+### M10 • groth16
+
+```text
+$ node test/verification/settlement-order.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/M10 groth16 history
+AssertionError [ERR_ASSERTION]: history ignores uninitialized slots
+exit=1
+$ node test/verification/settlement-order.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/integration-2026-12-16T08-27-04.737747+00-00 groth16 history
+OK history ignores uninitialized slots
+exit=0
+```
+
+### M10 • plonk
+
+```text
+$ node test/verification/settlement-order.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/M10 plonk history
+AssertionError [ERR_ASSERTION]: history ignores uninitialized slots
+exit=1
+$ node test/verification/settlement-order.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/integration-2026-12-16T08-27-04.737747+00-00 plonk history
+OK history ignores uninitialized slots
+exit=0
+```
+
+### C4 • relation
+
+```text
+$ python3 test/verification/relation_checks.py /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C4 bits
+    raise AssertionError(f'path indices are boolean: no bit row for index {index}')
+AssertionError: path indices are boolean: no bit row for index 0
+exit=1
+$ python3 test/verification/relation_checks.py /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/8 bits
+OK path indices are boolean
+exit=0
+```
+
+### C6 • relation
+
+```text
+$ python3 test/verification/relation_checks.py /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C6 owner
+    raise AssertionError('derived key feeds spent note: no shared constraint')
+AssertionError: derived key feeds spent note: no shared constraint
+exit=1
+$ python3 test/verification/relation_checks.py /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/8 owner
+OK derived key feeds spent note
+exit=0
+```
 
 ## H. Reproduction
 
@@ -244,7 +333,7 @@ Fresh development keys and proof bytes need not match. This evidence does not es
 
 ## Unverified items and why
 
-Security-sensitive work stayed within existing defensive cases, leaving the additional tools, uncovered witness variants and all mutation outcomes open. The binding prerequisite and settlement recipe were exercised in separate invocations. Depths 12 and 16 have native proof evidence only.
+Slither, Circomspect, solver analysis and additional witness variants from the earlier plan remain unverified. No new scope was inferred from mutation coverage. The binding prerequisite and settlement recipe were exercised in separate invocations. Depths 12 and 16 have native proof evidence only.
 
 ## Commands to reproduce the checks
 
@@ -252,5 +341,6 @@ Security-sensitive work stayed within existing defensive cases, leaving the addi
 cd ~/ZKP-Paper/zkp-shielded-verification
 export PATH="$HOME/.nvm/versions/node/v22.22.2/bin:$PWD/.tools/bin:$PATH"
 make integration-test
+bash test/verification/run-regressions.sh
 .tools/verification-lint/node_modules/.bin/solhint 'contracts/**/*.sol'
 ```
