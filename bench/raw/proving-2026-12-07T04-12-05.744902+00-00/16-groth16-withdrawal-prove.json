@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "node_modules/.bin/snarkjs",
+    "groth16",
+    "prove",
+    "artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/16/groth16/final.zkey",
+    "artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/16/withdrawal.wtns",
+    "artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/16/groth16/withdrawal-proof.json",
+    "artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/16/groth16/withdrawal-public.json"
+  ],
+  "returncode": 0,
+  "wall_ns": 1547445046
+}

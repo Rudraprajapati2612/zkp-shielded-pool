@@ -1,0 +1,23 @@
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG2
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading alphatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading betatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit hash: 
+		e8462450 993e49d8 8d5b242e fea7c215
+		cb289910 d81e3eb6 030f972c 5cc6ae16
+		90002657 6e62e6af cd278882 f0daca02
+		d0aa35f4 6de96b43 fc327a62 ae0e8d91
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit Hash: 
+		e8462450 993e49d8 8d5b242e fea7c215
+		cb289910 d81e3eb6 030f972c 5cc6ae16
+		90002657 6e62e6af cd278882 f0daca02
+		d0aa35f4 6de96b43 fc327a62 ae0e8d91
+[32;22m[INFO]  [39;1msnarkJS[0m: -------------------------
+[32;22m[INFO]  [39;1msnarkJS[0m: contribution #1 DEV-ONLY:
+		422a1d13 f3362122 60244fe0 acaa5d03
+		5070c1b7 00321340 92f038bb b9a52ab6
+		816f41c2 d4a1ca1b 3d332795 14f9ad9f
+		ead99643 281f9963 f285c7dd d1390574
+[32;22m[INFO]  [39;1msnarkJS[0m: -------------------------
+[32;22m[INFO]  [39;1msnarkJS[0m: ZKey Ok!

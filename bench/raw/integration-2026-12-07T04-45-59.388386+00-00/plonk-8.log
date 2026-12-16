@@ -1,0 +1,7 @@
+/home/rudra2612/ZKP-Paper/zkp-shielded-pool/.tools/bin/solc --optimize --optimize-runs 200 --evm-version cancun --combined-json abi,bin artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/8/plonk/Verifier.sol
+Warning: Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/8/plonk/Verifier.sol:133:26:
+    |
+133 |     function verifyProof(uint256[24] calldata _proof, uint256[7] calldata _pubSignals) public view returns (bool) {
+    |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+

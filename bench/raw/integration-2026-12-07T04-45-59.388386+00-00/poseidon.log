@@ -1,0 +1,3 @@
+node scripts/poseidon-contracts.mjs artifacts/build/integration-2026-12-07T04-45-59.388386+00-00
+{"path":"artifacts/build/integration-2026-12-07T04-45-59.388386+00-00/PoseidonT3.json","version":"0.1.7","signature":"poseidon(uint256[2])","creationCodeHash":"0x227d73043a7f0d27c6748154ca6eadfc134d3f775ba1500daf07a1e0c342eabc"}
+{"path":"artifacts/build/integration-2026-12-07T04-45-59.388386+00-00/PoseidonT5.json","version":"0.1.7","signature":"poseidon(uint256[4])","creationCodeHash":"0x5fc978a5e74c6c2f2585067c7280478d2d4d289e76ea6b721d3a6ffd17b95a0a"}
