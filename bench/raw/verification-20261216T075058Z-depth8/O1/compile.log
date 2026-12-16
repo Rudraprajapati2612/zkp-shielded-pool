@@ -1,0 +1,12 @@
+[32mtemplate instances[0m: 219
+non-linear constraints: 3790
+linear constraints: 4137
+public inputs: 7
+private inputs: 25
+public outputs: 0
+wires: 7941
+labels: 11850
+[32mWritten successfully:[0m /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/main.r1cs
+[32mWritten successfully:[0m /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/main.sym
+[32mWritten successfully:[0m /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/main_js/main.wasm
+[32mEverything went okay[0m

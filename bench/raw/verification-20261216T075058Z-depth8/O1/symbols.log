@@ -1,0 +1,9 @@
+1,1,218,main.root
+2,2,218,main.nullifier
+3,3,218,main.outCommitment1
+4,4,218,main.outCommitment2
+5,5,218,main.publicOut
+6,6,218,main.recipient
+7,7,218,main.poolContext
+33,33,218,main.recipientSquare
+34,34,218,main.contextSquare
