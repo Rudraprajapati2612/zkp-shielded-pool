@@ -1,0 +1,5 @@
+## Findings
+
+- **Low V01** The modified-proof case uses a generic call exception at test/integration.mjs:148–150,218. The logged rejection and rollback leave the selector unverified. [Documentation proposal](proposed-fixes/inventory.diff).
+- **Info V02** The verification wrapper selected --O2. The default at scripts/circuit_stage.py:37 and SPEC.md:45 remains --O0. The difference is intentional for this run. No default change proposed.
+- **Info V03** Only 8 and 20 had on-chain tests. The final-slot case uses LastSlotPool (test/integration.mjs:257–264 and test/contracts/IntegrationFixtures.sol:29–36). [Documentation proposal](proposed-fixes/inventory.diff).

@@ -1,0 +1,10 @@
+python3 test/verification/relation_checks.py /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C6 owner
+Traceback (most recent call last):
+  File "/home/rudra2612/ZKP-Paper/zkp-shielded-verification/test/verification/relation_checks.py", line 43, in <module>
+    {'bits': check_bits, 'owner': check_owner}[sys.argv[2]](names, rows)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/rudra2612/ZKP-Paper/zkp-shielded-verification/test/verification/relation_checks.py", line 34, in check_owner
+    raise AssertionError('derived key feeds spent note: no shared constraint')
+AssertionError: derived key feeds spent note: no shared constraint
+
+exit=1

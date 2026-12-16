@@ -1,0 +1,6 @@
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/.bin/snarkjs plonk setup /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C8/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/shared.ptau /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C8/plonk.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Plonk constraints: 46789
+[32;22m[INFO]  [39;1msnarkJS[0m: Setup Finished
+
+exit=0

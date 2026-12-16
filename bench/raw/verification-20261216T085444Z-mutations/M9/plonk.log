@@ -1,0 +1,52 @@
+node --input-type=module - /home/rudra2612/ZKP-Paper/zkp-shielded-verification /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/M9 plonk
+CASE public deposit
+{"backend":"plonk","test":"public deposit","result":"passed"}
+CASE unknown root
+{"backend":"plonk","test":"unknown root","tx":"0x10fae831941d63969fe3226dbf5ad220bf0b1b2718e3b6d5e61d89bbc11c5209","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 0
+{"backend":"plonk","test":"noncanonical word 0","tx":"0x5ec2394c44c5d543bc02961cbbd2327690f6f5546ac40005fd6db3d354943158","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 1
+{"backend":"plonk","test":"noncanonical word 1","tx":"0x6f5e7294b6fd19d4f0b433ab92871f90ff97634b2839f78c6700b2f795c20d3b","checkedNullifiers":["21888242871839275222246405745257275088548364400416034343698204186575808495617"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 2
+{"backend":"plonk","test":"noncanonical word 2","tx":"0xf3d9181e3824cc799214bfcbe4925b5228433f20af0e1336f1cc7ca122a64f50","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 3
+{"backend":"plonk","test":"noncanonical word 3","tx":"0xb2aee8e9525a29e212dab01b14d7651b89c49c4d4e91c5ace9b391ae5b585918","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 4
+{"backend":"plonk","test":"noncanonical word 4","tx":"0x60acb7363ed28a773564af2f053b05ce43663b939c06387aebbcf79a650b5986","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 5
+{"backend":"plonk","test":"noncanonical word 5","tx":"0xea15e13e6cf647ed0566c34604966dce4ef12401ecd313149aadd46cab5836d4","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 6
+{"backend":"plonk","test":"noncanonical word 6","tx":"0x14e0e6d16ab1636520a9299cd6995b9b5875a4c0407a19992b704ddde66b7d43","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE foreign pool context
+{"backend":"plonk","test":"foreign pool context","tx":"0x5451909c5ec3d0ce1e7488aa8ec95215ad766c56bb8af085d409cace017e3332","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE unexpected transfer recipient
+{"backend":"plonk","test":"unexpected transfer recipient","tx":"0x2c2b1e9936c973c374199efc87dfb47a3b490c287ed06f2a62d407231272cf2a","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+CASE valid proof replayed at another pool
+{"backend":"plonk","test":"valid proof replayed at another pool","tx":"0x018a7a4c52a985640a19d50b0a318d3c2cce62977fed68be08ef359111764c7e","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified proof
+{"backend":"plonk","test":"modified proof","tx":"0xc976ae3b87fbb9f0e77f5dfbf8f3231a4b81c733064dbfaffebd7791861960d7","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified output commitment
+{"backend":"plonk","test":"modified output commitment","tx":"0x0433fcc8a172c837a23897ebf9aa1b69fb92b146f01e6f926cc5ac0f9a3af5d6","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE internal transfer after concurrent deposit
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at settle (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:190:12)
+    at async run (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:239:5)
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:282:5 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.22.2
+
+exit=1

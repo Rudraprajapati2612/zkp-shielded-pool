@@ -1,0 +1,71 @@
+{
+  "O0": {
+    "Constraints": 11837,
+    "Wires": 11850,
+    "Public Inputs": 7,
+    "recipient": [
+      46
+    ],
+    "poolContext": [
+      47
+    ],
+    "IC": 8,
+    "infinity": [],
+    "groth16": {
+      "original": "ACCEPT",
+      "recipient": "REJECT",
+      "poolContext": "REJECT"
+    },
+    "plonk": {
+      "original": "ACCEPT",
+      "recipient": "REJECT",
+      "poolContext": "REJECT"
+    }
+  },
+  "O1": {
+    "Constraints": 7927,
+    "Wires": 7941,
+    "Public Inputs": 7,
+    "recipient": [
+      0
+    ],
+    "poolContext": [
+      1
+    ],
+    "IC": 8,
+    "infinity": [],
+    "groth16": {
+      "original": "ACCEPT",
+      "recipient": "REJECT",
+      "poolContext": "REJECT"
+    },
+    "plonk": {
+      "original": "ACCEPT",
+      "recipient": "REJECT",
+      "poolContext": "REJECT"
+    }
+  },
+  "O2": {
+    "Constraints": 3736,
+    "Wires": 3750,
+    "Public Inputs": 7,
+    "recipient": [
+      0
+    ],
+    "poolContext": [
+      1
+    ],
+    "IC": 8,
+    "infinity": [],
+    "groth16": {
+      "original": "ACCEPT",
+      "recipient": "REJECT",
+      "poolContext": "REJECT"
+    },
+    "plonk": {
+      "original": "ACCEPT",
+      "recipient": "REJECT",
+      "poolContext": "REJECT"
+    }
+  }
+}

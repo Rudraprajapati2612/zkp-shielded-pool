@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "node_modules/.bin/snarkjs",
+    "wtns",
+    "calculate",
+    "artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/8/main_js/main.wasm",
+    "artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/8/transfer.json",
+    "artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/8/transfer.wtns"
+  ],
+  "returncode": 0,
+  "wall_ns": 167044077
+}

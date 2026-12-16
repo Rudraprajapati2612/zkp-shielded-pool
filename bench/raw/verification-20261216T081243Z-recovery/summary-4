@@ -1,0 +1,10 @@
+|Section|Items checked|PASS|FAIL|UNVERIFIED|
+|---|---|---:|---:|---:|
+|A|Named integration results|52|0|0|
+|A|Three-flag public file comparisons|16|0|0|
+|B|Recovered --O2 builds and digests|4|0|0|
+|2|Nontrivial Groth16 public IC points, four keys|28|0|0|
+|2|Original proofs, both operations and backends|16|0|0|
+|2|One-word changes rejected, seven per proof|112|0|0|
+|C|Solhint and three excluded analysis categories|1|0|3|
+|D|Existing circuit assertions, zero fixture, remaining case matrix|89|0|1|

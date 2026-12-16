@@ -1,0 +1,5 @@
+git clone --local --no-checkout --single-branch --branch verification . /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/src
+Cloning into '/home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/src'...
+done.
+
+exit=0

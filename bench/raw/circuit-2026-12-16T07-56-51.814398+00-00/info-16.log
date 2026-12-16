@@ -1,0 +1,8 @@
+node_modules/.bin/snarkjs r1cs info artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/16/main.r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Curve: bn-128
+[32;22m[INFO]  [39;1msnarkJS[0m: # of Wires: 5694
+[32;22m[INFO]  [39;1msnarkJS[0m: # of Constraints: 5672
+[32;22m[INFO]  [39;1msnarkJS[0m: # of Private Inputs: 41
+[32;22m[INFO]  [39;1msnarkJS[0m: # of Public Inputs: 7
+[32;22m[INFO]  [39;1msnarkJS[0m: # of Labels: 18034
+[32;22m[INFO]  [39;1msnarkJS[0m: # of Outputs: 0

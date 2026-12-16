@@ -1,0 +1,3 @@
+git checkout -- contracts/ShieldedPool.sol
+
+exit=0

@@ -1,0 +1,56 @@
+node --input-type=module - /home/rudra2612/ZKP-Paper/zkp-shielded-verification /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/M6 plonk
+CASE public deposit
+{"backend":"plonk","test":"public deposit","result":"passed"}
+CASE unknown root
+{"backend":"plonk","test":"unknown root","tx":"0x90811a731589b967dfab274bb05810fd54db2e6ffb37d067115c331db40ae9d3","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 0
+{"backend":"plonk","test":"noncanonical word 0","tx":"0x359d0d62b67310b49bca1a301f132a7cee9ba86b4ecc601492dfbfef064f3703","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 1
+{"backend":"plonk","test":"noncanonical word 1","tx":"0x21e8c1ccf67587eaeb25f750f62863868522f7a905fa89a44149ca35ea424ccf","checkedNullifiers":["21888242871839275222246405745257275088548364400416034343698204186575808495617"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 2
+{"backend":"plonk","test":"noncanonical word 2","tx":"0x689caae5ef674618e18f513051ea4ceffefa2834855c26adf9b17b0ac5a1772e","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 3
+{"backend":"plonk","test":"noncanonical word 3","tx":"0x1b9c86f098fb50d1f966057c1b03cdf7d6469eed4ae16a4a9b3cd88540513712","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 4
+{"backend":"plonk","test":"noncanonical word 4","tx":"0xe56cc63cd5291784e3616a340fc0bb8d6515b38b197f8894a92a53d3d4f92847","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 5
+{"backend":"plonk","test":"noncanonical word 5","tx":"0x3821cdd1b7f5cc04df9530a974b926910e1bd92b4f72d68a0c4f671a1dd27573","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 6
+{"backend":"plonk","test":"noncanonical word 6","tx":"0xbc7f5aea7202be79a56c928528fa18a307a5b81744e882bab10f0d8e026b6f71","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE foreign pool context
+{"backend":"plonk","test":"foreign pool context","tx":"0xff9761b4c3e5253ea104b9126347296b40e3d224d25366d9f8fc522e5cc439e2","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE unexpected transfer recipient
+{"backend":"plonk","test":"unexpected transfer recipient","tx":"0xd0e7c16bafe87669919f441684815229f7351936514e54f0fc38bf5e5d7c8640","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+CASE valid proof replayed at another pool
+{"backend":"plonk","test":"valid proof replayed at another pool","tx":"0x85a0006b1b3f70a277aa80d60bc49b8572e8e3ed84f54e63af7bfe6b3bcc62ef","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified proof
+{"backend":"plonk","test":"modified proof","tx":"0x65d330eeff6ae991e4d202ea0ed6e9d1bd3ab801c52173118c099208b039c92d","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified output commitment
+{"backend":"plonk","test":"modified output commitment","tx":"0x404b718eeb7ae30143eb00bf150ec8f67c83ba22e7393d730ee45f995980b565","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE internal transfer after concurrent deposit
+{"backend":"plonk","test":"internal transfer after concurrent deposit","tx":"0xe8cba0f5d89f0dc79170b06a197fa7d671c8210dbdf5624ab9c580958963842e","firstIndex":2,"root":"4624752105039175984882849705661044067876246812293182492156635032925929838907","publicOut":"0","result":"passed"}
+CASE double spend
+{"backend":"plonk","test":"double spend","tx":"0x200b603092fc11f70c0413ac03e26fcd017e5f48a64a9a8ae8e3e514d6bc20a4","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE swapped withdrawal recipient
+{"backend":"plonk","test":"swapped withdrawal recipient","tx":"0xc3acd9a030e18d76b79eb803b1bd584bfbd41d02230c2836b33e6c435cbdb43f","checkedNullifiers":["11082434037818500226962075105635648315293840856079463421855274579830665361734"],"checkedRecipients":["0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC"],"result":"passed"}
+ERROR:  4 Error in template Transact_218 line: 105
+
+{"backend":"plonk","test":"excess payout rejected during proving","result":"passed"}
+CASE failed ETH payout rolls back effects
+{"backend":"plonk","test":"failed ETH payout rolls back effects","tx":"0xbddd92734a4516de305e2f9f45369bef29f79e4686e6271c24b687bfb9f82af4","checkedNullifiers":["11082434037818500226962075105635648315293840856079463421855274579830665361734"],"checkedRecipients":["0x4A679253410272dd5232B3Ff7cF5dbB88f295319"],"result":"passed"}
+CASE withdrawal to public recipient
+{"backend":"plonk","test":"withdrawal to public recipient","tx":"0x90370255970a7d8cf12e3eb7af04218bd9757f89147fce50693d21de8216ab26","firstIndex":4,"root":"14787035283645844419248150540635716173856759649081918983651897173622838198102","publicOut":"20","result":"passed"}
+CASE single guarded callback payout
+{"backend":"plonk","test":"single guarded callback payout","tx":"0xe77c237d1dbae6f3a1d939757633e5097fe766693ed01a6bcb8823ae062dd1e0","firstIndex":6,"root":"4257499058559683830522083740545071771528084226729637370414846465238542864492","publicOut":"30","result":"passed"}
+CASE expired history root
+{"backend":"plonk","test":"expired history root","tx":"0x20e2a2c86ed87f7890ab9511db6638a9ccd5611192e63407abcbdf2838c4603d","checkedNullifiers":["14523103106666017227693459902114027151909504010639371071280205881058657007916"],"checkedRecipients":[],"result":"passed"}
+CASE one free slot rejects two outputs
+{"backend":"plonk","test":"one free slot rejects two outputs","tx":"0x778195f2ac9e81d7fffdf629c00435903e5033c55e59b820e6ce48cde71992c8","checkedNullifiers":["14523103106666017227693459902114027151909504010639371071280205881058657007916"],"checkedRecipients":[],"result":"passed"}
+CASE full tree rejects deposit
+{"backend":"plonk","test":"full tree rejects deposit","tx":"0x16df2d5b988fcb5314290237beb96c56c0d365022539a47d6b865150d63ad036","checkedNullifiers":[],"checkedRecipients":[],"result":"passed"}
+CASE maximum depth membership and settlement
+{"backend":"plonk","test":"maximum depth membership and settlement","tx":"0x0d437f89bd7cff449072692bc3849c2b6ff3eaea1fa23318da15de659a94096d","firstIndex":1,"root":"13338477154707837594928917320527214010495999947108565709280736970865362500610","publicOut":"0","result":"passed"}
+CASE constructed maximum-depth final slot
+{"backend":"plonk","test":"constructed maximum-depth final slot","tx":"0x556a6a0ba326d75e00db8b346d00de93001f2a20d53bbd54b8b368d06acc2ce2","checkedNullifiers":[],"checkedRecipients":[],"result":"passed"}
+
+exit=0

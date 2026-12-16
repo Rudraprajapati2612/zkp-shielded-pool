@@ -1,0 +1,104 @@
+node --input-type=module - /home/rudra2612/ZKP-Paper/zkp-shielded-verification /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/M4 groth16
+CASE public deposit
+{"backend":"groth16","test":"public deposit","result":"passed"}
+CASE unknown root
+{"backend":"groth16","test":"unknown root","tx":"0xa4f572a94bdb5889d558002a3f61d11739353f9aaa7f58fd30f1817d759445ab","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 0
+{"backend":"groth16","test":"noncanonical word 0","tx":"0x7851e10de154333f5868221cd79080f82702eaae8662086e67e19bb03330b211","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 1
+{"backend":"groth16","test":"noncanonical word 1","tx":"0xdad24430185476cc07dbba675588ecf5c20428380f615e6125c3c5fe34a61fd9","checkedNullifiers":["21888242871839275222246405745257275088548364400416034343698204186575808495617"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 2
+{"backend":"groth16","test":"noncanonical word 2","tx":"0x7efc993c890788df0a1e6f2ace645ad2cc5cd7444cab2162f9927dfade6b0802","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 3
+{"backend":"groth16","test":"noncanonical word 3","tx":"0x682764f3f01bff05203a457327ed3def01559f5ee2fa2054b5085639949386b1","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 4
+{"backend":"groth16","test":"noncanonical word 4","tx":"0xa9ba185513bf77c1e774d6cd386ae08de02b6eb8617dd7358ab24ed07351b2fb","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 5
+{"backend":"groth16","test":"noncanonical word 5","tx":"0xa56a2ff880d076614a039ad4ec73f9bf1f4a2f206630b7e43e92a5d3a591bbc0","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE noncanonical word 6
+{"backend":"groth16","test":"noncanonical word 6","tx":"0x6772ca3998e25478dfba075960ea78da206a4dbbbdccf59217e2156455265c6e","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE foreign pool context
+{"backend":"groth16","test":"foreign pool context","tx":"0x6b4b904107aa35f2fed4681c56b12aed9d46e7d096ae621fdea0605fb2f4afd7","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE unexpected transfer recipient
+{"backend":"groth16","test":"unexpected transfer recipient","tx":"0x3f8f85ceb601c2d3392d56ae913a06130dedd889b8a01ed25727f63205fe5a5b","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+CASE valid proof replayed at another pool
+{"backend":"groth16","test":"valid proof replayed at another pool","tx":"0x2f646ad733fa220af7a10280c1baa3a18000d06d308835dd1d9fb825c1cb937d","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified proof
+{"backend":"groth16","test":"modified proof","tx":"0xbf5aaf29b2b4de478c53243eec735a6f3dd2180d13fa77b885751a07c5d6ef8d","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE modified output commitment
+{"backend":"groth16","test":"modified output commitment","tx":"0x9b98a23b1d800a0bf6b57128a9df124a6042da4e660b4264bd3f48f4f254b127","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE internal transfer after concurrent deposit
+{"backend":"groth16","test":"internal transfer after concurrent deposit","tx":"0x5a8c30bcfeb280e828aac4eba70073de4adc99989ba28988979416c6bfd1c441","firstIndex":2,"root":"4624752105039175984882849705661044067876246812293182492156635032925929838907","publicOut":"0","result":"passed"}
+CASE double spend
+{"backend":"groth16","test":"double spend","tx":"0xb22a1bfafe24ead60da74a80563f7d4b8f64384e347d0ee6bd8ef5c4a520b81d","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+CASE swapped withdrawal recipient
+{"backend":"groth16","test":"swapped withdrawal recipient","tx":"0x592142eabb13fd2cfc311357082bcc3ec38b93becad16710f71a76024fdea03b","checkedNullifiers":["11082434037818500226962075105635648315293840856079463421855274579830665361734"],"checkedRecipients":["0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC"],"result":"passed"}
+ERROR:  4 Error in template Transact_218 line: 105
+
+{"backend":"groth16","test":"excess payout rejected during proving","result":"passed"}
+CASE failed ETH payout rolls back effects
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The validation function is expected to return "true". Received false
+
+Caught error:
+
+Error: execution reverted: InvalidProof()
+    at async rejected (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:161:5)
+    at async rejectSpend (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:176:5)
+    at async run (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:251:5)
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:282:5 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: Error: execution reverted: InvalidProof()
+      at makeError (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/utils/errors.js:132:21)
+      at getBuiltinCallException (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/abi/abi-coder.js:102:12)
+      at AbiCoder.getBuiltinCallException (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/abi/abi-coder.js:203:16)
+      at Interface.makeError (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/abi/interface.js:779:32)
+      at staticCallResult (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/contract/contract.js:244:42)
+      at async AsyncFunction.staticCall (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/node_modules/ethers/lib.esm/contract/contract.js:214:24)
+      at async waitForActual (node:assert:644:5)
+      at async Function.rejects (node:assert:767:25)
+      at async rejected (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:161:5)
+      at async rejectSpend (file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:176:5) {
+    code: 'CALL_EXCEPTION',
+    action: 'call',
+    data: '0x09bde339',
+    reason: 'InvalidProof()',
+    transaction: {
+      to: '0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9',
+      data: '0x08b05ae000000000000000000000000000000000000000000000000000000000000001000a39845588bea6c6a9b2fb2f5f95ecd72cc5ae6537a691b6d1bf385bbd29993b18806f74fa0516e21b0b10097903007efa7fd86602a6cc5dfa926ac9a867b9460e7dd1b1a3ca4b351f621db81e251963aa0badba99e0aee6875ca7fd83c44a6715d763889ce39a9336836a5cdc6424c50ea4f56aceda7f89d683504eb49d977900000000000000000000000000000000000000000000000000000000000000140000000000000000000000004a679253410272dd5232b3ff7cf5dbb88f29531917544497b2fec5bc08345b5d63f1ed5257528cc75ef2a34c96992b6c657dba3700000000000000000000000000000000000000000000000000000000000001001a67a93f169bb02a1594b1181df2d708d73f0424ce4f39d6406653092b7b802d25223f561cc2102454e7e03fa0aa85366bdacea9c019d4bd031330fdb5ef9b560b9e1f77522df11505ec6843214f006f71c2f769a5e425b6bd7cc2b0ff219fcf0a001799c9b248b43371fd98b2b69763c01a71be5b4ff2ac5b2f4f997d724663023c1ca83d8c0e45b88a0513d7d8d4b780f83b5f436f76aa9f9a8cfdae9b90ba09e028e0390e583a2176087f23c96d730978e712bb1f3fe4666ed42e490aca4103378aab326785ff9ea4f5c593322a90bc4e7a11dd39133b14852757a34e0cd41ad8553f90dbebac277cd3399e6b9e429b8d078a3cd06926cba3e51adad3ad80'
+    },
+    invocation: {
+      method: 'transact',
+      signature: 'transact(bytes,uint256[7])',
+      args: Result(2) [
+        '0x1a67a93f169bb02a1594b1181df2d708d73f0424ce4f39d6406653092b7b802d25223f561cc2102454e7e03fa0aa85366bdacea9c019d4bd031330fdb5ef9b560b9e1f77522df11505ec6843214f006f71c2f769a5e425b6bd7cc2b0ff219fcf0a001799c9b248b43371fd98b2b69763c01a71be5b4ff2ac5b2f4f997d724663023c1ca83d8c0e45b88a0513d7d8d4b780f83b5f436f76aa9f9a8cfdae9b90ba09e028e0390e583a2176087f23c96d730978e712bb1f3fe4666ed42e490aca4103378aab326785ff9ea4f5c593322a90bc4e7a11dd39133b14852757a34e0cd41ad8553f90dbebac277cd3399e6b9e429b8d078a3cd06926cba3e51adad3ad80',
+        Result(7) [
+          4624752105039175984882849705661044067876246812293182492156635032925929838907n,
+          11082434037818500226962075105635648315293840856079463421855274579830665361734n,
+          6554683017409189167848037129680419981540300505538618609705386391271544998503n,
+          9879128895139374061454518245883847179639570513735460668799990796645539092345n,
+          20n,
+          424775040520007804460028100938260130452898140953n,
+          10552084079410434917839702545612165877346347989042278015683342742868199324215n
+        ]
+      ]
+    },
+    revert: {
+      name: 'InvalidProof',
+      signature: 'InvalidProof()',
+      args: Result(0) []
+    },
+    shortMessage: 'execution reverted (unknown custom error)'
+  },
+  expected: [Function (anonymous)],
+  operator: 'rejects',
+  diff: 'simple'
+}
+
+Node.js v22.22.2
+
+exit=1

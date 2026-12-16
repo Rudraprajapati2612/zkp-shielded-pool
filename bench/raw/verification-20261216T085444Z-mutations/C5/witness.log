@@ -1,0 +1,82 @@
+node --experimental-strip-types test/transact.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/C5 8
+{"depth":8,"test":"transfer and public order","result":"pass"}
+{"depth":8,"test":"withdrawal and public order","result":"pass"}
+WITNESS CHECKING STARTED
+> Reading r1cs file
+> Reading witness file
+----------------------------
+  WITNESS CHECK
+  Curve:          bn128
+  Vars (wires):   3751
+  Outputs:        0
+  Public Inputs:  7
+  Private Inputs: 25
+  Labels:         11850
+  Constraints:    3736
+  Custom Gates:   false
+----------------------------
+> Checking witness correctness
+··· aborting checking process at constraint 0
+WITNESS IS NOT CORRECT
+WITNESS CHECKING FINISHED UNSUCCESSFULLY
+{"depth":8,"test":"fixed witness changed recipient","result":"pass"}
+WITNESS CHECKING STARTED
+> Reading r1cs file
+> Reading witness file
+----------------------------
+  WITNESS CHECK
+  Curve:          bn128
+  Vars (wires):   3751
+  Outputs:        0
+  Public Inputs:  7
+  Private Inputs: 25
+  Labels:         11850
+  Constraints:    3736
+  Custom Gates:   false
+----------------------------
+> Checking witness correctness
+··· aborting checking process at constraint 1
+WITNESS IS NOT CORRECT
+WITNESS CHECKING FINISHED UNSUCCESSFULLY
+{"depth":8,"test":"fixed witness changed poolContext","result":"pass"}
+{"depth":8,"test":"uint64 maximum","result":"pass"}
+ERROR:  4 Error in template Transact_218 line: 83
+
+{"depth":8,"test":"wrong sk","result":"pass"}
+(node:873225) Warning: Closing file descriptor 20 on garbage collection
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:873225) [DEP0137] DeprecationWarning: Closing a FileHandle object on garbage collection is deprecated. Please close FileHandle objects explicitly using FileHandle.prototype.close(). In the future, an error will be thrown if a file descriptor is closed during garbage collection.
+ERROR:  4 Error in template Transact_218 line: 83
+
+{"depth":8,"test":"wrong path","result":"pass"}
+(node:873225) Warning: Closing file descriptor 20 on garbage collection
+ERROR:  4 Error in template Transact_218 line: 83
+
+{"depth":8,"test":"reversed branch","result":"pass"}
+(node:873225) Warning: Closing file descriptor 20 on garbage collection
+ERROR:  4 Error in template Membership_215 line: 30
+Error in template Transact_218 line: 81
+
+{"depth":8,"test":"nonbit branch","result":"pass"}
+(node:873225) Warning: Closing file descriptor 20 on garbage collection
+ERROR:  4 Error in template Transact_218 line: 83
+
+{"depth":8,"test":"wrong root","result":"pass"}
+(node:873225) Warning: Closing file descriptor 20 on garbage collection
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Missing expected rejection.
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/test/transact.mjs:88:5 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: undefined,
+  expected: /assert|constraint/i,
+  operator: 'rejects',
+  diff: 'simple'
+}
+
+Node.js v22.22.2
+
+exit=1

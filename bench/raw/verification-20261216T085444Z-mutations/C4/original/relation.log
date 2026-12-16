@@ -1,0 +1,4 @@
+python3 test/verification/relation_checks.py /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/8 bits
+OK path indices are boolean
+
+exit=0

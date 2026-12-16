@@ -1,0 +1,4 @@
+node test/verification/settlement-order.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/integration-2026-12-16T08-27-04.737747+00-00 groth16 history
+OK history ignores uninitialized slots
+
+exit=0

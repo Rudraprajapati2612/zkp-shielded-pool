@@ -1,0 +1,3 @@
+git checkout -- contracts/IncrementalMerkleTree.sol
+
+exit=0

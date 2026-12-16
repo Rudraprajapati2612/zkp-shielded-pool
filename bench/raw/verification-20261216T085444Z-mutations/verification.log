@@ -1,0 +1,23 @@
+M1 existing check failed checkout clean
+M2 existing check failed checkout clean
+M3 existing check failed checkout clean
+M4 existing check failed checkout clean
+M5 existing check failed checkout clean
+M6 control matched, mutant rejected checkout clean
+M7 existing check failed checkout clean
+M8 existing check failed checkout clean
+M9 existing check failed checkout clean
+M10 control matched, mutant rejected checkout clean
+M11 existing check failed checkout clean
+M12 existing check failed checkout clean
+C1 existing check failed checkout clean
+C2 existing check failed checkout clean
+C3 existing check failed checkout clean
+C4 control matched, mutant rejected checkout clean
+C5 existing check failed checkout clean
+C6 control matched, mutant rejected checkout clean
+C7 existing check failed checkout clean
+C8 existing check failed checkout clean
+C9 existing check failed checkout clean
+Original survivors: ['M6', 'M10', 'C4', 'C6']
+Recorded final results 17 4 21

@@ -1,0 +1,2 @@
+node test/verification/bindings.mjs
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/integration_stage.py

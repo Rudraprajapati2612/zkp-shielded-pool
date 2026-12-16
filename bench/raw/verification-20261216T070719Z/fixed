@@ -1,0 +1,78 @@
+.tools/bin/circom artifacts/build/counts/key.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 73
+non-linear constraints: 245
+linear constraints: 526
+public inputs: 0
+private inputs: 1
+public outputs: 0
+wires: 772
+labels: 772
+[32mWritten successfully:[0m artifacts/build/counts/key.r1cs
+[32mEverything went okay[0m
+
+key 771
+.tools/bin/circom artifacts/build/counts/nf.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 71
+non-linear constraints: 264
+linear constraints: 671
+public inputs: 0
+private inputs: 3
+public outputs: 0
+wires: 938
+labels: 938
+[32mWritten successfully:[0m artifacts/build/counts/nf.r1cs
+[32mEverything went okay[0m
+
+nf 935
+.tools/bin/circom artifacts/build/counts/outputs.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 76
+non-linear constraints: 600
+linear constraints: 1744
+public inputs: 0
+private inputs: 8
+public outputs: 0
+wires: 2351
+labels: 2351
+[32mWritten successfully:[0m artifacts/build/counts/outputs.r1cs
+[32mEverything went okay[0m
+
+outputs 2344
+.tools/bin/circom artifacts/build/counts/range.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 2
+non-linear constraints: 256
+linear constraints: 8
+public inputs: 0
+private inputs: 4
+public outputs: 0
+wires: 265
+labels: 265
+[32mWritten successfully:[0m artifacts/build/counts/range.r1cs
+[32mEverything went okay[0m
+
+range 264
+.tools/bin/circom artifacts/build/counts/payout.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 3
+non-linear constraints: 166
+linear constraints: 5
+public inputs: 0
+private inputs: 3
+public outputs: 0
+wires: 173
+labels: 173
+[32mWritten successfully:[0m artifacts/build/counts/payout.r1cs
+[32mEverything went okay[0m
+
+payout 171
+.tools/bin/circom artifacts/build/counts/input.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 76
+non-linear constraints: 300
+linear constraints: 871
+public inputs: 0
+private inputs: 3
+public outputs: 0
+wires: 1175
+labels: 1175
+[32mWritten successfully:[0m artifacts/build/counts/input.r1cs
+[32mEverything went okay[0m
+
+input 1171

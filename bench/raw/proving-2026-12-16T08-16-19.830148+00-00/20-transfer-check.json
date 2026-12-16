@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "node_modules/.bin/snarkjs",
+    "wtns",
+    "check",
+    "artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/20/main.r1cs",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/20/transfer.wtns"
+  ],
+  "returncode": 0,
+  "wall_ns": 557563249
+}

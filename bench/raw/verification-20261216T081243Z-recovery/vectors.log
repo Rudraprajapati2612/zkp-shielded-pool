@@ -1,0 +1,113 @@
+vectors
+Reused bench/raw/verification-20261216T075617Z-O2/public/8/O1-groth16-transfer.json
+Reused bench/raw/verification-20261216T075617Z-O2/public/8/O1-groth16-withdrawal.json
+Reused bench/raw/verification-20261216T075617Z-O2/public/8/O1-plonk-transfer.json
+Reused bench/raw/verification-20261216T075617Z-O2/public/8/O1-plonk-withdrawal.json
+Reused bench/raw/verification-20261216T075617Z-O2/public/12/O1-groth16-transfer.json
+Reused bench/raw/verification-20261216T075617Z-O2/public/12/O1-groth16-withdrawal.json
+Reused bench/raw/verification-20261216T075617Z-O2/public/12/O1-plonk-transfer.json
+node_modules/.bin/snarkjs plonk prove artifacts/build/verification-20261216T075617Z-O2-O1/12/plonk.zkey artifacts/build/verification-20261216T075617Z-O2-O1/12/withdrawal.wtns artifacts/build/verification-20261216T081243Z-recovery-O1/12/plonk-withdrawal.json bench/raw/verification-20261216T081243Z-recovery/public/12/O1-plonk-withdrawal.json
+.tools/bin/circom artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/16/main.circom -l circuits -l node_modules --O1 --r1cs --wasm -o artifacts/build/verification-20261216T081243Z-recovery-O1/16
+[32mtemplate instances[0m: 219
+non-linear constraints: 5750
+linear constraints: 6345
+public inputs: 7
+private inputs: 41
+public outputs: 0
+wires: 12117
+labels: 18034
+[32mWritten successfully:[0m artifacts/build/verification-20261216T081243Z-recovery-O1/16/main.r1cs
+[32mWritten successfully:[0m artifacts/build/verification-20261216T081243Z-recovery-O1/16/main_js/main.wasm
+[32mEverything went okay[0m
+node_modules/.bin/snarkjs wtns calculate artifacts/build/verification-20261216T081243Z-recovery-O1/16/main_js/main.wasm artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/16/transfer.json artifacts/build/verification-20261216T081243Z-recovery-O1/16/transfer.wtns
+node_modules/.bin/snarkjs wtns calculate artifacts/build/verification-20261216T081243Z-recovery-O1/16/main_js/main.wasm artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/16/withdrawal.json artifacts/build/verification-20261216T081243Z-recovery-O1/16/withdrawal.wtns
+node_modules/.bin/snarkjs groth16 setup artifacts/build/verification-20261216T081243Z-recovery-O1/16/main.r1cs artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/shared.ptau artifacts/build/verification-20261216T081243Z-recovery-O1/16/groth16.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG2
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading alphatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading betatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit hash: 
+		c81d5730 d72c2255 4c1d698f 16118a8c
+		2fb47004 8596c637 c4979ce8 f8ed1c25
+		ba363630 068f67f6 13febaa3 3aa49d50
+		20e78998 4005374d 80c71485 b95b57ae
+node_modules/.bin/snarkjs zkey contribute artifacts/build/verification-20261216T081243Z-recovery-O1/16/groth16.zkey artifacts/build/verification-20261216T081243Z-recovery-O1/16/dev.zkey --name=DEV-ONLY -e=stage-two
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit Hash: 
+		c81d5730 d72c2255 4c1d698f 16118a8c
+		2fb47004 8596c637 c4979ce8 f8ed1c25
+		ba363630 068f67f6 13febaa3 3aa49d50
+		20e78998 4005374d 80c71485 b95b57ae
+[32;22m[INFO]  [39;1msnarkJS[0m: Contribution Hash: 
+		90e71e12 bf03d061 30cff568 73b61811
+		42b6f5a8 48cf10ee f10a320c eac2d9ba
+		ee212f56 1dcb93a9 d37e7e25 015d0c62
+		60b38b5a 40656ef2 60de002c 8898f011
+node_modules/.bin/snarkjs groth16 prove artifacts/build/verification-20261216T081243Z-recovery-O1/16/dev.zkey artifacts/build/verification-20261216T081243Z-recovery-O1/16/transfer.wtns artifacts/build/verification-20261216T081243Z-recovery-O1/16/groth16-transfer.json bench/raw/verification-20261216T081243Z-recovery/public/16/O1-groth16-transfer.json
+node_modules/.bin/snarkjs groth16 prove artifacts/build/verification-20261216T081243Z-recovery-O1/16/dev.zkey artifacts/build/verification-20261216T081243Z-recovery-O1/16/withdrawal.wtns artifacts/build/verification-20261216T081243Z-recovery-O1/16/groth16-withdrawal.json bench/raw/verification-20261216T081243Z-recovery/public/16/O1-groth16-withdrawal.json
+node_modules/.bin/snarkjs plonk setup artifacts/build/verification-20261216T081243Z-recovery-O1/16/main.r1cs artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/shared.ptau artifacts/build/verification-20261216T081243Z-recovery-O1/16/plonk.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Plonk constraints: 14902
+[32;22m[INFO]  [39;1msnarkJS[0m: Setup Finished
+node_modules/.bin/snarkjs plonk prove artifacts/build/verification-20261216T081243Z-recovery-O1/16/plonk.zkey artifacts/build/verification-20261216T081243Z-recovery-O1/16/transfer.wtns artifacts/build/verification-20261216T081243Z-recovery-O1/16/plonk-transfer.json bench/raw/verification-20261216T081243Z-recovery/public/16/O1-plonk-transfer.json
+node_modules/.bin/snarkjs plonk prove artifacts/build/verification-20261216T081243Z-recovery-O1/16/plonk.zkey artifacts/build/verification-20261216T081243Z-recovery-O1/16/withdrawal.wtns artifacts/build/verification-20261216T081243Z-recovery-O1/16/plonk-withdrawal.json bench/raw/verification-20261216T081243Z-recovery/public/16/O1-plonk-withdrawal.json
+.tools/bin/circom artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/20/main.circom -l circuits -l node_modules --O1 --r1cs --wasm -o artifacts/build/verification-20261216T081243Z-recovery-O1/20
+[32mtemplate instances[0m: 219
+non-linear constraints: 6730
+linear constraints: 7449
+public inputs: 7
+private inputs: 49
+public outputs: 0
+wires: 14205
+labels: 21126
+[32mWritten successfully:[0m artifacts/build/verification-20261216T081243Z-recovery-O1/20/main.r1cs
+[32mWritten successfully:[0m artifacts/build/verification-20261216T081243Z-recovery-O1/20/main_js/main.wasm
+[32mEverything went okay[0m
+node_modules/.bin/snarkjs wtns calculate artifacts/build/verification-20261216T081243Z-recovery-O1/20/main_js/main.wasm artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/20/transfer.json artifacts/build/verification-20261216T081243Z-recovery-O1/20/transfer.wtns
+node_modules/.bin/snarkjs wtns calculate artifacts/build/verification-20261216T081243Z-recovery-O1/20/main_js/main.wasm artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/20/withdrawal.json artifacts/build/verification-20261216T081243Z-recovery-O1/20/withdrawal.wtns
+node_modules/.bin/snarkjs groth16 setup artifacts/build/verification-20261216T081243Z-recovery-O1/20/main.r1cs artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/shared.ptau artifacts/build/verification-20261216T081243Z-recovery-O1/20/groth16.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG2
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading alphatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading betatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit hash: 
+		37b6f5f7 a0502bbf 0fa92f36 5277ba9f
+		92d74dea 71118889 09ead042 70c74d75
+		0a25070b cd91c0be dd8eb27c b56695d0
+		562b6ede a8580167 22451bc8 6588d146
+node_modules/.bin/snarkjs zkey contribute artifacts/build/verification-20261216T081243Z-recovery-O1/20/groth16.zkey artifacts/build/verification-20261216T081243Z-recovery-O1/20/dev.zkey --name=DEV-ONLY -e=stage-two
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit Hash: 
+		37b6f5f7 a0502bbf 0fa92f36 5277ba9f
+		92d74dea 71118889 09ead042 70c74d75
+		0a25070b cd91c0be dd8eb27c b56695d0
+		562b6ede a8580167 22451bc8 6588d146
+[32;22m[INFO]  [39;1msnarkJS[0m: Contribution Hash: 
+		ebf652d5 8331854f 5496f1e4 47881852
+		3d66039d 584512b9 e6357e0d 8bf4cd9d
+		16071268 306f0759 a9c9081c 16aa8c26
+		328db7c1 7f70ea3d 34ba7ae5 302e036e
+node_modules/.bin/snarkjs groth16 prove artifacts/build/verification-20261216T081243Z-recovery-O1/20/dev.zkey artifacts/build/verification-20261216T081243Z-recovery-O1/20/transfer.wtns artifacts/build/verification-20261216T081243Z-recovery-O1/20/groth16-transfer.json bench/raw/verification-20261216T081243Z-recovery/public/20/O1-groth16-transfer.json
+node_modules/.bin/snarkjs groth16 prove artifacts/build/verification-20261216T081243Z-recovery-O1/20/dev.zkey artifacts/build/verification-20261216T081243Z-recovery-O1/20/withdrawal.wtns artifacts/build/verification-20261216T081243Z-recovery-O1/20/groth16-withdrawal.json bench/raw/verification-20261216T081243Z-recovery/public/20/O1-groth16-withdrawal.json
+node_modules/.bin/snarkjs plonk setup artifacts/build/verification-20261216T081243Z-recovery-O1/20/main.r1cs artifacts/build/proving-2026-12-16T07-57-22.844105+00-00/shared.ptau artifacts/build/verification-20261216T081243Z-recovery-O1/20/plonk.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Plonk constraints: 17306
+[32;22m[INFO]  [39;1msnarkJS[0m: Setup Finished
+node_modules/.bin/snarkjs plonk prove artifacts/build/verification-20261216T081243Z-recovery-O1/20/plonk.zkey artifacts/build/verification-20261216T081243Z-recovery-O1/20/transfer.wtns artifacts/build/verification-20261216T081243Z-recovery-O1/20/plonk-transfer.json bench/raw/verification-20261216T081243Z-recovery/public/20/O1-plonk-transfer.json
+node_modules/.bin/snarkjs plonk prove artifacts/build/verification-20261216T081243Z-recovery-O1/20/plonk.zkey artifacts/build/verification-20261216T081243Z-recovery-O1/20/withdrawal.wtns artifacts/build/verification-20261216T081243Z-recovery-O1/20/plonk-withdrawal.json bench/raw/verification-20261216T081243Z-recovery/public/20/O1-plonk-withdrawal.json
+8 groth16 transfer MATCH 39d805a97ffbb5763f1cc363562bfef7a1f3d833584555115cddcdfe9521ea8a 39d805a97ffbb5763f1cc363562bfef7a1f3d833584555115cddcdfe9521ea8a 39d805a97ffbb5763f1cc363562bfef7a1f3d833584555115cddcdfe9521ea8a
+8 groth16 withdrawal MATCH 9286d0e8427529ca95795da07dcc7b8dfe78f9eba504c47e9c53f0a13158bb8b 9286d0e8427529ca95795da07dcc7b8dfe78f9eba504c47e9c53f0a13158bb8b 9286d0e8427529ca95795da07dcc7b8dfe78f9eba504c47e9c53f0a13158bb8b
+8 plonk transfer MATCH 39d805a97ffbb5763f1cc363562bfef7a1f3d833584555115cddcdfe9521ea8a 39d805a97ffbb5763f1cc363562bfef7a1f3d833584555115cddcdfe9521ea8a 39d805a97ffbb5763f1cc363562bfef7a1f3d833584555115cddcdfe9521ea8a
+8 plonk withdrawal MATCH 9286d0e8427529ca95795da07dcc7b8dfe78f9eba504c47e9c53f0a13158bb8b 9286d0e8427529ca95795da07dcc7b8dfe78f9eba504c47e9c53f0a13158bb8b 9286d0e8427529ca95795da07dcc7b8dfe78f9eba504c47e9c53f0a13158bb8b
+12 groth16 transfer MATCH 1c3c149c716adf9ba8b6b00a90691c88cd94e49840f475533275c54011108de8 1c3c149c716adf9ba8b6b00a90691c88cd94e49840f475533275c54011108de8 1c3c149c716adf9ba8b6b00a90691c88cd94e49840f475533275c54011108de8
+12 groth16 withdrawal MATCH ebb99a5eb8889d6987d75dfc4636825d4f4c2caeca99adda97e6b8dd41eccfcc ebb99a5eb8889d6987d75dfc4636825d4f4c2caeca99adda97e6b8dd41eccfcc ebb99a5eb8889d6987d75dfc4636825d4f4c2caeca99adda97e6b8dd41eccfcc
+12 plonk transfer MATCH 1c3c149c716adf9ba8b6b00a90691c88cd94e49840f475533275c54011108de8 1c3c149c716adf9ba8b6b00a90691c88cd94e49840f475533275c54011108de8 1c3c149c716adf9ba8b6b00a90691c88cd94e49840f475533275c54011108de8
+12 plonk withdrawal MATCH ebb99a5eb8889d6987d75dfc4636825d4f4c2caeca99adda97e6b8dd41eccfcc ebb99a5eb8889d6987d75dfc4636825d4f4c2caeca99adda97e6b8dd41eccfcc ebb99a5eb8889d6987d75dfc4636825d4f4c2caeca99adda97e6b8dd41eccfcc
+16 groth16 transfer MATCH fc468ff5ff436bd5fed2c09801299d0cbf6cdc0b2faaa204d1c64042c422f04f fc468ff5ff436bd5fed2c09801299d0cbf6cdc0b2faaa204d1c64042c422f04f fc468ff5ff436bd5fed2c09801299d0cbf6cdc0b2faaa204d1c64042c422f04f
+16 groth16 withdrawal MATCH f929e61af9a9105fe653981d6e89112cbeb533efe47671e8fb1e91cd47ba7a39 f929e61af9a9105fe653981d6e89112cbeb533efe47671e8fb1e91cd47ba7a39 f929e61af9a9105fe653981d6e89112cbeb533efe47671e8fb1e91cd47ba7a39
+16 plonk transfer MATCH fc468ff5ff436bd5fed2c09801299d0cbf6cdc0b2faaa204d1c64042c422f04f fc468ff5ff436bd5fed2c09801299d0cbf6cdc0b2faaa204d1c64042c422f04f fc468ff5ff436bd5fed2c09801299d0cbf6cdc0b2faaa204d1c64042c422f04f
+16 plonk withdrawal MATCH f929e61af9a9105fe653981d6e89112cbeb533efe47671e8fb1e91cd47ba7a39 f929e61af9a9105fe653981d6e89112cbeb533efe47671e8fb1e91cd47ba7a39 f929e61af9a9105fe653981d6e89112cbeb533efe47671e8fb1e91cd47ba7a39
+20 groth16 transfer MATCH 0933a185fd1fac66a6fb1a1b9ca19d986d76eb7261c08b08bf2030d855bb24c9 0933a185fd1fac66a6fb1a1b9ca19d986d76eb7261c08b08bf2030d855bb24c9 0933a185fd1fac66a6fb1a1b9ca19d986d76eb7261c08b08bf2030d855bb24c9
+20 groth16 withdrawal MATCH 35229f9d95f6daeccd97bd90a426c719bbdf15d7f89c62fa8f3bc7f0e29992f8 35229f9d95f6daeccd97bd90a426c719bbdf15d7f89c62fa8f3bc7f0e29992f8 35229f9d95f6daeccd97bd90a426c719bbdf15d7f89c62fa8f3bc7f0e29992f8
+20 plonk transfer MATCH 0933a185fd1fac66a6fb1a1b9ca19d986d76eb7261c08b08bf2030d855bb24c9 0933a185fd1fac66a6fb1a1b9ca19d986d76eb7261c08b08bf2030d855bb24c9 0933a185fd1fac66a6fb1a1b9ca19d986d76eb7261c08b08bf2030d855bb24c9
+20 plonk withdrawal MATCH 35229f9d95f6daeccd97bd90a426c719bbdf15d7f89c62fa8f3bc7f0e29992f8 35229f9d95f6daeccd97bd90a426c719bbdf15d7f89c62fa8f3bc7f0e29992f8 35229f9d95f6daeccd97bd90a426c719bbdf15d7f89c62fa8f3bc7f0e29992f8

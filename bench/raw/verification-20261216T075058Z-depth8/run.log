@@ -1,0 +1,168 @@
+ptau /home/rudra2612/ZKP-Paper/zkp-shielded-pool/artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/shared.ptau c4bdd3d8a2189f86bdab1ac4701c3735b7916699d0fd4ee21dbeb25aca0fbd71 build /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89
+.tools/bin/circom --help
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/help.log 0
+node -v
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/node.log 0
+git rev-parse HEAD
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/revision.log 0
+node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/fixture.ts 8 withdrawal binding-depth8-v1
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/fixture.json 0
+.tools/bin/circom /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/main.circom -l circuits -l node_modules --O0 --r1cs --wasm --sym -o /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/compile.log 0
+node_modules/.bin/snarkjs r1cs info /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/main.r1cs
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/info.log 0
+node_modules/.bin/snarkjs r1cs export json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/relation.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/export.log 0
+O0 {'Constraints': 11837, 'Wires': 11850, 'Public Inputs': 7, 'recipient': [46], 'poolContext': [47]}
+node_modules/.bin/snarkjs wtns calculate /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/main_js/main.wasm /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/fixture.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/w.wtns
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/witness.log 0
+node_modules/.bin/snarkjs wtns check /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/w.wtns
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/check.log 0
+.tools/bin/circom /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/main.circom -l circuits -l node_modules --O1 --r1cs --wasm --sym -o /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/compile.log 0
+node_modules/.bin/snarkjs r1cs info /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/main.r1cs
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/info.log 0
+node_modules/.bin/snarkjs r1cs export json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/relation.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/export.log 0
+O1 {'Constraints': 7927, 'Wires': 7941, 'Public Inputs': 7, 'recipient': [0], 'poolContext': [1]}
+node_modules/.bin/snarkjs wtns calculate /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/main_js/main.wasm /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/fixture.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/w.wtns
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/witness.log 0
+node_modules/.bin/snarkjs wtns check /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/w.wtns
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/check.log 0
+.tools/bin/circom /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/main.circom -l circuits -l node_modules --O2 --r1cs --wasm --sym -o /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/compile.log 0
+node_modules/.bin/snarkjs r1cs info /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/main.r1cs
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/info.log 0
+node_modules/.bin/snarkjs r1cs export json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/relation.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/export.log 0
+O2 {'Constraints': 3736, 'Wires': 3750, 'Public Inputs': 7, 'recipient': [0], 'poolContext': [1]}
+node_modules/.bin/snarkjs wtns calculate /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/main_js/main.wasm /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/fixture.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/w.wtns
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/witness.log 0
+node_modules/.bin/snarkjs wtns check /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/w.wtns
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/check.log 0
+node_modules/.bin/snarkjs groth16 setup /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-pool/artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/shared.ptau /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/initial.zkey
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/setup.log 0
+node_modules/.bin/snarkjs zkey contribute /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/initial.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/groth16.zkey --name=DEV-ONLY -e=binding-depth8-v1
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/contribute.log 0
+node_modules/.bin/snarkjs zkey export verificationkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/groth16.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/vkey.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/export.log 0
+O0 IC 8 infinity []
+node_modules/.bin/snarkjs groth16 prove /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/groth16.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/w.wtns /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/proof.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/public.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/prove.log 0
+node_modules/.bin/snarkjs groth16 verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/public.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/original.log 0
+O0 groth16 original 0 [INFO]  snarkJS: OK!
+
+node_modules/.bin/snarkjs groth16 verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/recipient.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/recipient.log 1
+O0 groth16 recipient 1 [ERROR] snarkJS: Invalid proof
+
+node_modules/.bin/snarkjs groth16 verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/poolContext.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/groth16/poolContext.log 1
+O0 groth16 poolContext 1 [ERROR] snarkJS: Invalid proof
+
+node_modules/.bin/snarkjs groth16 setup /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-pool/artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/shared.ptau /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/initial.zkey
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/setup.log 0
+node_modules/.bin/snarkjs zkey contribute /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/initial.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/groth16.zkey --name=DEV-ONLY -e=binding-depth8-v1
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/contribute.log 0
+node_modules/.bin/snarkjs zkey export verificationkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/groth16.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/vkey.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/export.log 0
+O1 IC 8 infinity []
+node_modules/.bin/snarkjs groth16 prove /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/groth16.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/w.wtns /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/proof.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/public.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/prove.log 0
+node_modules/.bin/snarkjs groth16 verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/public.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/original.log 0
+O1 groth16 original 0 [INFO]  snarkJS: OK!
+
+node_modules/.bin/snarkjs groth16 verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/recipient.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/recipient.log 1
+O1 groth16 recipient 1 [ERROR] snarkJS: Invalid proof
+
+node_modules/.bin/snarkjs groth16 verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/poolContext.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/groth16/poolContext.log 1
+O1 groth16 poolContext 1 [ERROR] snarkJS: Invalid proof
+
+node_modules/.bin/snarkjs groth16 setup /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-pool/artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/shared.ptau /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/initial.zkey
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/setup.log 0
+node_modules/.bin/snarkjs zkey contribute /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/initial.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/groth16.zkey --name=DEV-ONLY -e=binding-depth8-v1
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/contribute.log 0
+node_modules/.bin/snarkjs zkey export verificationkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/groth16.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/vkey.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/export.log 0
+O2 IC 8 infinity []
+node_modules/.bin/snarkjs groth16 prove /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/groth16.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/w.wtns /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/proof.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/public.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/prove.log 0
+node_modules/.bin/snarkjs groth16 verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/public.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/original.log 0
+O2 groth16 original 0 [INFO]  snarkJS: OK!
+
+node_modules/.bin/snarkjs groth16 verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/recipient.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/recipient.log 1
+O2 groth16 recipient 1 [ERROR] snarkJS: Invalid proof
+
+node_modules/.bin/snarkjs groth16 verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/poolContext.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/groth16/poolContext.log 1
+O2 groth16 poolContext 1 [ERROR] snarkJS: Invalid proof
+
+node_modules/.bin/snarkjs plonk setup /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-pool/artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/shared.ptau /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/plonk.zkey
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/setup.log 0
+node_modules/.bin/snarkjs zkey export verificationkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/plonk.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/vkey.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/export.log 0
+node_modules/.bin/snarkjs plonk prove /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/plonk.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O0/w.wtns /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/proof.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/public.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/prove.log 0
+node_modules/.bin/snarkjs plonk verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/public.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/original.log 0
+O0 plonk original 0 [INFO]  snarkJS: PLONK VERIFIER STARTED
+[INFO]  snarkJS: OK!
+
+node_modules/.bin/snarkjs plonk verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/recipient.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/recipient.log 1
+O0 plonk recipient 1 [INFO]  snarkJS: PLONK VERIFIER STARTED
+[WARN]  snarkJS: Invalid Proof
+
+node_modules/.bin/snarkjs plonk verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/poolContext.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O0/plonk/poolContext.log 1
+O0 plonk poolContext 1 [INFO]  snarkJS: PLONK VERIFIER STARTED
+[WARN]  snarkJS: Invalid Proof
+
+node_modules/.bin/snarkjs plonk setup /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-pool/artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/shared.ptau /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/plonk.zkey
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/setup.log 0
+node_modules/.bin/snarkjs zkey export verificationkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/plonk.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/vkey.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/export.log 0
+node_modules/.bin/snarkjs plonk prove /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/plonk.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O1/w.wtns /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/proof.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/public.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/prove.log 0
+node_modules/.bin/snarkjs plonk verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/public.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/original.log 0
+O1 plonk original 0 [INFO]  snarkJS: PLONK VERIFIER STARTED
+[INFO]  snarkJS: OK!
+
+node_modules/.bin/snarkjs plonk verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/recipient.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/recipient.log 1
+O1 plonk recipient 1 [INFO]  snarkJS: PLONK VERIFIER STARTED
+[WARN]  snarkJS: Invalid Proof
+
+node_modules/.bin/snarkjs plonk verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/poolContext.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O1/plonk/poolContext.log 1
+O1 plonk poolContext 1 [INFO]  snarkJS: PLONK VERIFIER STARTED
+[WARN]  snarkJS: Invalid Proof
+
+node_modules/.bin/snarkjs plonk setup /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/main.r1cs /home/rudra2612/ZKP-Paper/zkp-shielded-pool/artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/shared.ptau /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/plonk.zkey
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/setup.log 0
+node_modules/.bin/snarkjs zkey export verificationkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/plonk.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/vkey.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/export.log 0
+node_modules/.bin/snarkjs plonk prove /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/plonk.zkey /home/rudra2612/ZKP-Paper/zkp-shielded-verification/artifacts/build/depth8-y5mr5m89/O2/w.wtns /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/proof.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/public.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/prove.log 0
+node_modules/.bin/snarkjs plonk verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/public.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/original.log 0
+O2 plonk original 0 [INFO]  snarkJS: PLONK VERIFIER STARTED
+[INFO]  snarkJS: OK!
+
+node_modules/.bin/snarkjs plonk verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/recipient.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/recipient.log 1
+O2 plonk recipient 1 [INFO]  snarkJS: PLONK VERIFIER STARTED
+[WARN]  snarkJS: Invalid Proof
+
+node_modules/.bin/snarkjs plonk verify /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/vkey.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/poolContext.json /home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/proof.json
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification/bench/raw/verification-20261216T075058Z-depth8/O2/plonk/poolContext.log 1
+O2 plonk poolContext 1 [INFO]  snarkJS: PLONK VERIFIER STARTED
+[WARN]  snarkJS: Invalid Proof
+

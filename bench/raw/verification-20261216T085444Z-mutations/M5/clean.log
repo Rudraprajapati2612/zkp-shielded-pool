@@ -1,0 +1,3 @@
+git diff --exit-code HEAD -- circuits contracts
+
+exit=0

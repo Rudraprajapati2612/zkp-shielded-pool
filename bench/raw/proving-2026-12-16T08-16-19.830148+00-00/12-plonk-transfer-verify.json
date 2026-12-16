@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "node",
+    "test/proof-signals.mjs",
+    "plonk",
+    "artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/12/transfer.json",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/12/plonk/transfer-public.json",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/12/plonk/vkey.json",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/12/plonk/transfer-proof.json"
+  ],
+  "returncode": 0,
+  "wall_ns": 644846808
+}

@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "node",
+    "test/proof-signals.mjs",
+    "groth16",
+    "artifacts/build/circuit-2026-12-16T07-56-51.814398+00-00/16/withdrawal.json",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/withdrawal-public.json",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/vkey.json",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/groth16/withdrawal-proof.json"
+  ],
+  "returncode": 0,
+  "wall_ns": 647096891
+}

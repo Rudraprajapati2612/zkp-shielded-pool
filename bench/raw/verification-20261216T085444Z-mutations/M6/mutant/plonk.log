@@ -1,0 +1,22 @@
+node test/verification/settlement-order.mjs /home/rudra2612/ZKP-Paper/zkp-shielded-verification/.cache/verification/mutation-ff86da4/mutant plonk payout
+{"backend":"plonk","test":"observer withdrawal","tx":"0x3dd28ff24a27c315b65bd68b598f15650d614621401ba67d82c63042de934fd4","firstIndex":1,"root":"7461963421450963227789811704582034071468584489665412626144749404765027322430","publicOut":"20","result":"passed"}
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: callback observes committed outputs
+
+1n !== 3n
+
+    at file:///home/rudra2612/ZKP-Paper/zkp-shielded-verification/[eval1]:201:12 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 1n,
+  expected: 3n,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.22.2
+
+exit=1

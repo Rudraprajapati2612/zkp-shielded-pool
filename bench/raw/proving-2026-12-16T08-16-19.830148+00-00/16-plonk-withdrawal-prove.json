@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "node_modules/.bin/snarkjs",
+    "plonk",
+    "prove",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/plonk/final.zkey",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/withdrawal.wtns",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/plonk/withdrawal-proof.json",
+    "artifacts/build/proving-2026-12-16T08-16-19.830148+00-00/16/plonk/withdrawal-public.json"
+  ],
+  "returncode": 0,
+  "wall_ns": 75487861743
+}

@@ -1,0 +1,432 @@
+.tools/bin/circom artifacts/build/counts/Poseidon2.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts --wasm
+[32mtemplate instances[0m: 71
+non-linear constraints: 243
+linear constraints: 522
+public inputs: 0
+private inputs: 2
+public outputs: 1
+wires: 768
+labels: 768
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon2.r1cs
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon2_js/Poseidon2.wasm
+[32mEverything went okay[0m
+
+COUNT 0 Poseidon(2) 243 522 765
+.tools/bin/circom artifacts/build/counts/Poseidon3.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts --wasm
+[32mtemplate instances[0m: 70
+non-linear constraints: 264
+linear constraints: 667
+public inputs: 0
+private inputs: 3
+public outputs: 1
+wires: 935
+labels: 935
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon3.r1cs
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon3_js/Poseidon3.wasm
+[32mEverything went okay[0m
+
+COUNT 0 Poseidon(3) 264 667 931
+.tools/bin/circom artifacts/build/counts/Poseidon4.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts --wasm
+[32mtemplate instances[0m: 74
+non-linear constraints: 300
+linear constraints: 863
+public inputs: 0
+private inputs: 4
+public outputs: 1
+wires: 1168
+labels: 1168
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon4.r1cs
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon4_js/Poseidon4.wasm
+[32mEverything went okay[0m
+
+COUNT 0 Poseidon(4) 300 863 1163
+.tools/bin/circom artifacts/build/counts/Num2Bits64.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 1
+non-linear constraints: 64
+linear constraints: 1
+public inputs: 0
+private inputs: 1
+public outputs: 64
+wires: 66
+labels: 66
+[32mWritten successfully:[0m artifacts/build/counts/Num2Bits64.r1cs
+[32mEverything went okay[0m
+
+COUNT 0 Num2Bits(64) 64 1 65
+.tools/bin/circom artifacts/build/counts/Num2Bits160.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 1
+non-linear constraints: 160
+linear constraints: 1
+public inputs: 0
+private inputs: 1
+public outputs: 160
+wires: 162
+labels: 162
+[32mWritten successfully:[0m artifacts/build/counts/Num2Bits160.r1cs
+[32mEverything went okay[0m
+
+COUNT 0 Num2Bits(160) 160 1 161
+.tools/bin/circom artifacts/build/counts/IsZero.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 1
+non-linear constraints: 2
+linear constraints: 0
+public inputs: 0
+private inputs: 1
+public outputs: 1
+wires: 4
+labels: 4
+[32mWritten successfully:[0m artifacts/build/counts/IsZero.r1cs
+[32mEverything went okay[0m
+
+COUNT 0 IsZero() 2 0 2
+.tools/bin/circom artifacts/build/counts/NoteCommitment.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 75
+non-linear constraints: 300
+linear constraints: 868
+public inputs: 0
+private inputs: 3
+public outputs: 1
+wires: 1172
+labels: 1172
+[32mWritten successfully:[0m artifacts/build/counts/NoteCommitment.r1cs
+[32mEverything went okay[0m
+
+COUNT 0 NoteCommitment() 300 868 1168
+.tools/bin/circom artifacts/build/counts/Membership1.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 72
+non-linear constraints: 245
+linear constraints: 527
+public inputs: 0
+private inputs: 3
+public outputs: 1
+wires: 775
+labels: 775
+[32mWritten successfully:[0m artifacts/build/counts/Membership1.r1cs
+[32mEverything went okay[0m
+
+COUNT 0 Membership(1) 245 527 772
+.tools/bin/circom artifacts/build/counts/Membership2.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 72
+non-linear constraints: 490
+linear constraints: 1052
+public inputs: 0
+private inputs: 5
+public outputs: 1
+wires: 1546
+labels: 1546
+[32mWritten successfully:[0m artifacts/build/counts/Membership2.r1cs
+[32mEverything went okay[0m
+
+COUNT 0 Membership(2) 490 1052 1542
+.tools/bin/circom artifacts/build/counts/Transact8.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 219
+non-linear constraints: 3791
+linear constraints: 8046
+public inputs: 7
+private inputs: 25
+public outputs: 0
+wires: 11850
+labels: 11850
+[32mWritten successfully:[0m artifacts/build/counts/Transact8.r1cs
+[32mEverything went okay[0m
+
+COUNT 0 Transact(8) 3791 8046 11837
+.tools/bin/circom artifacts/build/counts/Transact20.circom -l circuits -l node_modules --O0 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 219
+non-linear constraints: 6731
+linear constraints: 14370
+public inputs: 7
+private inputs: 49
+public outputs: 0
+wires: 21126
+labels: 21126
+[32mWritten successfully:[0m artifacts/build/counts/Transact20.r1cs
+[32mEverything went okay[0m
+
+COUNT 0 Transact(20) 6731 14370 21101
+.tools/bin/circom artifacts/build/counts/Poseidon2.circom -l circuits -l node_modules --O1 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 71
+non-linear constraints: 243
+linear constraints: 274
+public inputs: 0
+private inputs: 2
+public outputs: 1
+wires: 520
+labels: 768
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon2.r1cs
+[32mEverything went okay[0m
+
+COUNT 1 Poseidon(2) 243 274 517
+.tools/bin/circom artifacts/build/counts/Poseidon3.circom -l circuits -l node_modules --O1 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 70
+non-linear constraints: 264
+linear constraints: 341
+public inputs: 0
+private inputs: 3
+public outputs: 1
+wires: 609
+labels: 935
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon3.r1cs
+[32mEverything went okay[0m
+
+COUNT 1 Poseidon(3) 264 341 605
+.tools/bin/circom artifacts/build/counts/Poseidon4.circom -l circuits -l node_modules --O1 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 74
+non-linear constraints: 300
+linear constraints: 436
+public inputs: 0
+private inputs: 4
+public outputs: 1
+wires: 741
+labels: 1168
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon4.r1cs
+[32mEverything went okay[0m
+
+COUNT 1 Poseidon(4) 300 436 736
+.tools/bin/circom artifacts/build/counts/Num2Bits64.circom -l circuits -l node_modules --O1 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 1
+non-linear constraints: 64
+linear constraints: 1
+public inputs: 0
+private inputs: 1
+public outputs: 64
+wires: 66
+labels: 66
+[32mWritten successfully:[0m artifacts/build/counts/Num2Bits64.r1cs
+[32mEverything went okay[0m
+
+COUNT 1 Num2Bits(64) 64 1 65
+.tools/bin/circom artifacts/build/counts/Num2Bits160.circom -l circuits -l node_modules --O1 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 1
+non-linear constraints: 160
+linear constraints: 1
+public inputs: 0
+private inputs: 1
+public outputs: 160
+wires: 162
+labels: 162
+[32mWritten successfully:[0m artifacts/build/counts/Num2Bits160.r1cs
+[32mEverything went okay[0m
+
+COUNT 1 Num2Bits(160) 160 1 161
+.tools/bin/circom artifacts/build/counts/IsZero.circom -l circuits -l node_modules --O1 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 1
+non-linear constraints: 2
+linear constraints: 0
+public inputs: 0
+private inputs: 1
+public outputs: 1
+wires: 4
+labels: 4
+[32mWritten successfully:[0m artifacts/build/counts/IsZero.r1cs
+[32mEverything went okay[0m
+
+COUNT 1 IsZero() 2 0 2
+.tools/bin/circom artifacts/build/counts/NoteCommitment.circom -l circuits -l node_modules --O1 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 75
+non-linear constraints: 300
+linear constraints: 436
+public inputs: 0
+private inputs: 3
+public outputs: 1
+wires: 740
+labels: 1172
+[32mWritten successfully:[0m artifacts/build/counts/NoteCommitment.r1cs
+[32mEverything went okay[0m
+
+COUNT 1 NoteCommitment() 300 436 736
+.tools/bin/circom artifacts/build/counts/Membership1.circom -l circuits -l node_modules --O1 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 72
+non-linear constraints: 245
+linear constraints: 276
+public inputs: 0
+private inputs: 3
+public outputs: 1
+wires: 524
+labels: 775
+[32mWritten successfully:[0m artifacts/build/counts/Membership1.r1cs
+[32mEverything went okay[0m
+
+COUNT 1 Membership(1) 245 276 521
+.tools/bin/circom artifacts/build/counts/Membership2.circom -l circuits -l node_modules --O1 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 72
+non-linear constraints: 490
+linear constraints: 552
+public inputs: 0
+private inputs: 5
+public outputs: 1
+wires: 1046
+labels: 1546
+[32mWritten successfully:[0m artifacts/build/counts/Membership2.r1cs
+[32mEverything went okay[0m
+
+COUNT 1 Membership(2) 490 552 1042
+.tools/bin/circom artifacts/build/counts/Transact8.circom -l circuits -l node_modules --O1 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 219
+non-linear constraints: 3790
+linear constraints: 4137
+public inputs: 7
+private inputs: 25
+public outputs: 0
+wires: 7941
+labels: 11850
+[32mWritten successfully:[0m artifacts/build/counts/Transact8.r1cs
+[32mEverything went okay[0m
+
+COUNT 1 Transact(8) 3790 4137 7927
+.tools/bin/circom artifacts/build/counts/Transact20.circom -l circuits -l node_modules --O1 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 219
+non-linear constraints: 6730
+linear constraints: 7449
+public inputs: 7
+private inputs: 49
+public outputs: 0
+wires: 14205
+labels: 21126
+[32mWritten successfully:[0m artifacts/build/counts/Transact20.r1cs
+[32mEverything went okay[0m
+
+COUNT 1 Transact(20) 6730 7449 14179
+.tools/bin/circom artifacts/build/counts/Poseidon2.circom -l circuits -l node_modules --O2 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 71
+non-linear constraints: 240
+linear constraints: 0
+public inputs: 0
+private inputs: 2
+public outputs: 1
+wires: 243
+labels: 768
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon2.r1cs
+[32mEverything went okay[0m
+
+COUNT 2 Poseidon(2) 240 0 240
+.tools/bin/circom artifacts/build/counts/Poseidon3.circom -l circuits -l node_modules --O2 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 70
+non-linear constraints: 261
+linear constraints: 0
+public inputs: 0
+private inputs: 3
+public outputs: 1
+wires: 265
+labels: 935
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon3.r1cs
+[32mEverything went okay[0m
+
+COUNT 2 Poseidon(3) 261 0 261
+.tools/bin/circom artifacts/build/counts/Poseidon4.circom -l circuits -l node_modules --O2 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 74
+non-linear constraints: 297
+linear constraints: 0
+public inputs: 0
+private inputs: 4
+public outputs: 1
+wires: 302
+labels: 1168
+[32mWritten successfully:[0m artifacts/build/counts/Poseidon4.r1cs
+[32mEverything went okay[0m
+
+COUNT 2 Poseidon(4) 297 0 297
+.tools/bin/circom artifacts/build/counts/Num2Bits64.circom -l circuits -l node_modules --O2 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 1
+non-linear constraints: 64
+linear constraints: 0
+public inputs: 0
+private inputs: 1 (none belong to witness)
+public outputs: 64
+wires: 65
+labels: 66
+[32mWritten successfully:[0m artifacts/build/counts/Num2Bits64.r1cs
+[32mEverything went okay[0m
+
+COUNT 2 Num2Bits(64) 64 0 64
+.tools/bin/circom artifacts/build/counts/Num2Bits160.circom -l circuits -l node_modules --O2 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 1
+non-linear constraints: 160
+linear constraints: 0
+public inputs: 0
+private inputs: 1 (none belong to witness)
+public outputs: 160
+wires: 161
+labels: 162
+[32mWritten successfully:[0m artifacts/build/counts/Num2Bits160.r1cs
+[32mEverything went okay[0m
+
+COUNT 2 Num2Bits(160) 160 0 160
+.tools/bin/circom artifacts/build/counts/IsZero.circom -l circuits -l node_modules --O2 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 1
+non-linear constraints: 2
+linear constraints: 0
+public inputs: 0
+private inputs: 1
+public outputs: 1
+wires: 4
+labels: 4
+[32mWritten successfully:[0m artifacts/build/counts/IsZero.r1cs
+[32mEverything went okay[0m
+
+COUNT 2 IsZero() 2 0 2
+.tools/bin/circom artifacts/build/counts/NoteCommitment.circom -l circuits -l node_modules --O2 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 75
+non-linear constraints: 294
+linear constraints: 0
+public inputs: 0
+private inputs: 3
+public outputs: 1
+wires: 298
+labels: 1172
+[32mWritten successfully:[0m artifacts/build/counts/NoteCommitment.r1cs
+[32mEverything went okay[0m
+
+COUNT 2 NoteCommitment() 294 0 294
+.tools/bin/circom artifacts/build/counts/Membership1.circom -l circuits -l node_modules --O2 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 72
+non-linear constraints: 242
+linear constraints: 0
+public inputs: 0
+private inputs: 3
+public outputs: 1
+wires: 245
+labels: 775
+[32mWritten successfully:[0m artifacts/build/counts/Membership1.r1cs
+[32mEverything went okay[0m
+
+COUNT 2 Membership(1) 242 0 242
+.tools/bin/circom artifacts/build/counts/Membership2.circom -l circuits -l node_modules --O2 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 72
+non-linear constraints: 484
+linear constraints: 0
+public inputs: 0
+private inputs: 5
+public outputs: 1
+wires: 488
+labels: 1546
+[32mWritten successfully:[0m artifacts/build/counts/Membership2.r1cs
+[32mEverything went okay[0m
+
+COUNT 2 Membership(2) 484 0 484
+.tools/bin/circom artifacts/build/counts/Transact8.circom -l circuits -l node_modules --O2 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 219
+non-linear constraints: 3736
+linear constraints: 0
+public inputs: 7
+private inputs: 25 (24 belong to witness)
+public outputs: 0
+wires: 3750
+labels: 11850
+[32mWritten successfully:[0m artifacts/build/counts/Transact8.r1cs
+[32mEverything went okay[0m
+
+COUNT 2 Transact(8) 3736 0 3736
+.tools/bin/circom artifacts/build/counts/Transact20.circom -l circuits -l node_modules --O2 --r1cs -o artifacts/build/counts
+[32mtemplate instances[0m: 219
+non-linear constraints: 6640
+linear constraints: 0
+public inputs: 7
+private inputs: 49 (48 belong to witness)
+public outputs: 0
+wires: 6666
+labels: 21126
+[32mWritten successfully:[0m artifacts/build/counts/Transact20.r1cs
+[32mEverything went okay[0m
+
+COUNT 2 Transact(20) 6640 0 6640
