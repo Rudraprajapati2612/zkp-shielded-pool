@@ -1,0 +1,171 @@
+
+contracts/VerifierGasProbe.sol
+   8:1  warning  Missing @title tag in contract 'VerifierGasProbe'                                                      use-natspec
+   8:1  warning  Missing @author tag in contract 'VerifierGasProbe'                                                     use-natspec
+   8:1  warning  Missing @notice tag in contract 'VerifierGasProbe'                                                     use-natspec
+  11:5  warning  Missing @notice tag in function 'groth16'                                                              use-natspec
+  11:5  warning  Missing @param tag in function 'groth16'                                                               use-natspec
+  11:5  warning  Mismatch in @param names for function 'groth16'. Expected: [verifier, a, b, c, inputs], Found: []      use-natspec
+  16:5  warning  Missing @notice tag in function 'plonk'                                                                use-natspec
+  16:5  warning  Missing @param tag in function 'plonk'                                                                 use-natspec
+  16:5  warning  Mismatch in @param names for function 'plonk'. Expected: [verifier, proof, inputs], Found: []          use-natspec
+  20:5  warning  Missing @notice tag in function 'throughAdapter'                                                       use-natspec
+  20:5  warning  Missing @param tag in function 'throughAdapter'                                                        use-natspec
+  20:5  warning  Mismatch in @param names for function 'throughAdapter'. Expected: [adapter, proof, inputs], Found: []  use-natspec
+
+contracts/VerifierAdapters.sol
+   2:1  warning  Found more than One contract per file. 3 contracts found!                                          one-contract-per-file
+   6:1  warning  Missing @title tag in contract 'IVerifierAdapter'                                                  use-natspec
+   6:1  warning  Missing @author tag in contract 'IVerifierAdapter'                                                 use-natspec
+   6:1  warning  Missing @notice tag in contract 'IVerifierAdapter'                                                 use-natspec
+   7:5  warning  Missing @notice tag in function 'verify'                                                           use-natspec
+   7:5  warning  Missing @param tag in function 'verify'                                                            use-natspec
+   7:5  warning  Mismatch in @param names for function 'verify'. Expected: [proof, inputs], Found: []               use-natspec
+  10:1  warning  Missing @title tag in contract 'IGroth16Verifier'                                                  use-natspec
+  10:1  warning  Missing @author tag in contract 'IGroth16Verifier'                                                 use-natspec
+  10:1  warning  Missing @notice tag in contract 'IGroth16Verifier'                                                 use-natspec
+  11:5  warning  Missing @notice tag in function 'verifyProof'                                                      use-natspec
+  11:5  warning  Missing @param tag in function 'verifyProof'                                                       use-natspec
+  11:5  warning  Mismatch in @param names for function 'verifyProof'. Expected: [a, b, c, inputs], Found: []        use-natspec
+  15:1  warning  Missing @title tag in contract 'IPlonkVerifier'                                                    use-natspec
+  15:1  warning  Missing @author tag in contract 'IPlonkVerifier'                                                   use-natspec
+  15:1  warning  Missing @notice tag in contract 'IPlonkVerifier'                                                   use-natspec
+  16:5  warning  Missing @notice tag in function 'verifyProof'                                                      use-natspec
+  16:5  warning  Missing @param tag in function 'verifyProof'                                                       use-natspec
+  16:5  warning  Mismatch in @param names for function 'verifyProof'. Expected: [proof, inputs], Found: []          use-natspec
+  19:1  warning  Missing @title tag in contract 'VerifierAdapter'                                                   use-natspec
+  19:1  warning  Missing @author tag in contract 'VerifierAdapter'                                                  use-natspec
+  19:1  warning  Missing @notice tag in contract 'VerifierAdapter'                                                  use-natspec
+  20:5  warning  Missing @notice tag in variable 'verifier'                                                         use-natspec
+  20:5  warning  Immutable variables name are set to be in capitalized SNAKE_CASE                                   immutable-vars-naming
+  24:5  warning  Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)  func-visibility
+  30:1  warning  Missing @title tag in contract 'Groth16Adapter'                                                    use-natspec
+  30:1  warning  Missing @author tag in contract 'Groth16Adapter'                                                   use-natspec
+  30:1  warning  Missing @notice tag in contract 'Groth16Adapter'                                                   use-natspec
+  31:5  warning  Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)  func-visibility
+  33:5  warning  Missing @notice tag in function 'verify'                                                           use-natspec
+  33:5  warning  Missing @param tag in function 'verify'                                                            use-natspec
+  33:5  warning  Mismatch in @param names for function 'verify'. Expected: [proof, inputs], Found: []               use-natspec
+  41:1  warning  Missing @title tag in contract 'PlonkAdapter'                                                      use-natspec
+  41:1  warning  Missing @author tag in contract 'PlonkAdapter'                                                     use-natspec
+  41:1  warning  Missing @notice tag in contract 'PlonkAdapter'                                                     use-natspec
+  42:5  warning  Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)  func-visibility
+  44:5  warning  Missing @notice tag in function 'verify'                                                           use-natspec
+  44:5  warning  Missing @param tag in function 'verify'                                                            use-natspec
+  44:5  warning  Mismatch in @param names for function 'verify'. Expected: [proof, inputs], Found: []               use-natspec
+
+contracts/ShieldedPool.sol
+   8:1   warning  Missing @title tag in contract 'ShieldedPool'                                                                                                              use-natspec
+   8:1   warning  Missing @author tag in contract 'ShieldedPool'                                                                                                             use-natspec
+   8:1   warning  Missing @notice tag in contract 'ShieldedPool'                                                                                                             use-natspec
+   9:5   warning  Missing @notice tag in variable 'FIELD'                                                                                                                    use-natspec
+  11:5   warning  Missing @notice tag in variable 'noteHasher'                                                                                                               use-natspec
+  11:5   warning  Immutable variables name are set to be in capitalized SNAKE_CASE                                                                                           immutable-vars-naming
+  12:5   warning  Missing @notice tag in variable 'adapter'                                                                                                                  use-natspec
+  12:5   warning  Immutable variables name are set to be in capitalized SNAKE_CASE                                                                                           immutable-vars-naming
+  13:5   warning  Missing @notice tag in variable 'spent'                                                                                                                    use-natspec
+  27:5   warning  Missing @notice tag in event 'Deposit'                                                                                                                     use-natspec
+  27:5   warning  Missing @param tag in event 'Deposit'                                                                                                                      use-natspec
+  27:5   warning  Mismatch in @param names for event 'Deposit'. Expected: [index, commitment, value, root], Found: []                                                        use-natspec
+  27:5   warning  GC: [value] on Event [Deposit] could be Indexed                                                                                                            gas-indexed-events
+  27:5   warning  GC: [root] on Event [Deposit] could be Indexed                                                                                                             gas-indexed-events
+  28:5   warning  Missing @notice tag in event 'Transacted'                                                                                                                  use-natspec
+  28:5   warning  Missing @param tag in event 'Transacted'                                                                                                                   use-natspec
+  28:5   warning  Mismatch in @param names for event 'Transacted'. Expected: [nullifier, firstIndex, outCommitment1, outCommitment2, publicOut, recipient, root], Found: []  use-natspec
+  28:5   warning  GC: [firstIndex] on Event [Transacted] could be Indexed                                                                                                    gas-indexed-events
+  28:5   warning  GC: [outCommitment1] on Event [Transacted] could be Indexed                                                                                                gas-indexed-events
+  28:5   warning  GC: [outCommitment2] on Event [Transacted] could be Indexed                                                                                                gas-indexed-events
+  28:5   warning  GC: [publicOut] on Event [Transacted] could be Indexed                                                                                                     gas-indexed-events
+  28:5   warning  GC: [root] on Event [Transacted] could be Indexed                                                                                                          gas-indexed-events
+  31:5   warning  Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)                                                          func-visibility
+  47:5   warning  Missing @notice tag in function 'poolContext'                                                                                                              use-natspec
+  51:5   warning  Missing @notice tag in function 'deposit'                                                                                                                  use-natspec
+  51:5   warning  Missing @param tag in function 'deposit'                                                                                                                   use-natspec
+  51:5   warning  Mismatch in @param names for function 'deposit'. Expected: [ownerPk, rho], Found: []                                                                       use-natspec
+  52:13  warning  GC: Non strict inequality found. Try converting to a strict one                                                                                            gas-strict-inequalities
+  52:33  warning  GC: Non strict inequality found. Try converting to a strict one                                                                                            gas-strict-inequalities
+  62:5   warning  Missing @notice tag in function 'transact'                                                                                                                 use-natspec
+  62:5   warning  Missing @param tag in function 'transact'                                                                                                                  use-natspec
+  62:5   warning  Mismatch in @param names for function 'transact'. Expected: [proof, inputs], Found: []                                                                     use-natspec
+  64:17  warning  GC: Non strict inequality found. Try converting to a strict one                                                                                            gas-strict-inequalities
+
+contracts/Poseidon.sol
+   6:1  warning  Missing @title tag in contract 'IPoseidonT3'                                    use-natspec
+   6:1  warning  Missing @author tag in contract 'IPoseidonT3'                                   use-natspec
+   6:1  warning  Missing @notice tag in contract 'IPoseidonT3'                                   use-natspec
+   7:5  warning  Missing @notice tag in function 'poseidon'                                      use-natspec
+   7:5  warning  Missing @param tag in function 'poseidon'                                       use-natspec
+   7:5  warning  Mismatch in @param names for function 'poseidon'. Expected: [input], Found: []  use-natspec
+  10:1  warning  Missing @title tag in contract 'IPoseidonT5'                                    use-natspec
+  10:1  warning  Missing @author tag in contract 'IPoseidonT5'                                   use-natspec
+  10:1  warning  Missing @notice tag in contract 'IPoseidonT5'                                   use-natspec
+  11:5  warning  Missing @notice tag in function 'poseidon'                                      use-natspec
+  11:5  warning  Missing @param tag in function 'poseidon'                                       use-natspec
+  11:5  warning  Mismatch in @param names for function 'poseidon'. Expected: [input], Found: []  use-natspec
+
+contracts/MockERC20.sol
+   6:1  warning  Missing @title tag in contract 'MockERC20'                                                         use-natspec
+   6:1  warning  Missing @author tag in contract 'MockERC20'                                                        use-natspec
+   6:1  warning  Missing @notice tag in contract 'MockERC20'                                                        use-natspec
+   7:5  warning  Missing @notice tag in variable 'name'                                                             use-natspec
+   7:5  warning  Constant name must be in capitalized SNAKE_CASE                                                    const-name-snakecase
+   8:5  warning  Missing @notice tag in variable 'symbol'                                                           use-natspec
+   8:5  warning  Constant name must be in capitalized SNAKE_CASE                                                    const-name-snakecase
+   9:5  warning  Missing @notice tag in variable 'decimals'                                                         use-natspec
+   9:5  warning  Constant name must be in capitalized SNAKE_CASE                                                    const-name-snakecase
+  10:5  warning  Missing @notice tag in variable 'totalSupply'                                                      use-natspec
+  10:5  warning  Immutable variables name are set to be in capitalized SNAKE_CASE                                   immutable-vars-naming
+  11:5  warning  Missing @notice tag in variable 'balanceOf'                                                        use-natspec
+  12:5  warning  Missing @notice tag in variable 'allowance'                                                        use-natspec
+  13:5  warning  Missing @notice tag in event 'Transfer'                                                            use-natspec
+  13:5  warning  Missing @param tag in event 'Transfer'                                                             use-natspec
+  13:5  warning  Mismatch in @param names for event 'Transfer'. Expected: [from, to, value], Found: []              use-natspec
+  13:5  warning  GC: [value] on Event [Transfer] could be Indexed                                                   gas-indexed-events
+  14:5  warning  Missing @notice tag in event 'Approval'                                                            use-natspec
+  14:5  warning  Missing @param tag in event 'Approval'                                                             use-natspec
+  14:5  warning  Mismatch in @param names for event 'Approval'. Expected: [owner, spender, value], Found: []        use-natspec
+  14:5  warning  GC: [value] on Event [Approval] could be Indexed                                                   gas-indexed-events
+  19:5  warning  Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)  func-visibility
+  25:5  warning  Missing @notice tag in function 'transfer'                                                         use-natspec
+  25:5  warning  Missing @param tag in function 'transfer'                                                          use-natspec
+  25:5  warning  Mismatch in @param names for function 'transfer'. Expected: [to, value], Found: []                 use-natspec
+  30:5  warning  Missing @notice tag in function 'approve'                                                          use-natspec
+  30:5  warning  Missing @param tag in function 'approve'                                                           use-natspec
+  30:5  warning  Mismatch in @param names for function 'approve'. Expected: [spender, value], Found: []             use-natspec
+  36:5  warning  Missing @notice tag in function 'transferFrom'                                                     use-natspec
+  36:5  warning  Missing @param tag in function 'transferFrom'                                                      use-natspec
+  36:5  warning  Mismatch in @param names for function 'transferFrom'. Expected: [from, to, value], Found: []       use-natspec
+
+contracts/IncrementalMerkleTree.sol
+   6:1   warning  Missing @title tag in contract 'IncrementalMerkleTree'                                             use-natspec
+   6:1   warning  Missing @author tag in contract 'IncrementalMerkleTree'                                            use-natspec
+   6:1   warning  Missing @notice tag in contract 'IncrementalMerkleTree'                                            use-natspec
+   7:5   warning  Missing @notice tag in variable 'HISTORY_SIZE'                                                     use-natspec
+   8:5   warning  Missing @notice tag in variable 'depth'                                                            use-natspec
+   8:5   warning  Immutable variables name are set to be in capitalized SNAKE_CASE                                   immutable-vars-naming
+   9:5   warning  Missing @notice tag in variable 'capacity'                                                         use-natspec
+   9:5   warning  Immutable variables name are set to be in capitalized SNAKE_CASE                                   immutable-vars-naming
+  10:5   warning  Missing @notice tag in variable 'nodeHasher'                                                       use-natspec
+  10:5   warning  Immutable variables name are set to be in capitalized SNAKE_CASE                                   immutable-vars-naming
+  12:5   warning  Missing @notice tag in variable 'nextIndex'                                                        use-natspec
+  13:5   warning  Missing @notice tag in variable 'emptySubtrees'                                                    use-natspec
+  14:5   warning  Missing @notice tag in variable 'frontier'                                                         use-natspec
+  15:5   warning  Missing @notice tag in variable 'roots'                                                            use-natspec
+  16:5   warning  Missing @notice tag in variable 'latestRootSlot'                                                   use-natspec
+  17:5   warning  Missing @notice tag in variable 'historyCount'                                                     use-natspec
+  23:5   warning  Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)  func-visibility
+  40:5   warning  Missing @notice tag in function 'currentRoot'                                                      use-natspec
+  44:5   warning  Missing @notice tag in function 'isKnownRoot'                                                      use-natspec
+  44:5   warning  Missing @param tag in function 'isKnownRoot'                                                       use-natspec
+  44:5   warning  Mismatch in @param names for function 'isKnownRoot'. Expected: [candidate], Found: []              use-natspec
+  62:25  warning  GC: For [ nextIndex ] variable, increment/decrement by 1 using: [ ++variable ] to save gas         gas-increment-by-one
+
+✖ 149 problems (0 errors, 149 warnings)
+
+┌──────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ ===>      NEW  500+ Formal Verification security checks → Free scan: https://bit.ly/dowsers     <=== │
+└──────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ ===>  Smart contract Audits by Protofire  |  Book a https://calendly.com/vitaliy-chernov/30min  <=== │
+└──────────────────────────────────────────────────────────────────────────────────────────────────────┘
+

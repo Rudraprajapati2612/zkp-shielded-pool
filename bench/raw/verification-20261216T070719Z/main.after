@@ -1,0 +1,12 @@
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	artifacts/MANIFEST.json
+	bench/raw/circuit-2026-12-07T04-08-51.552673+00-00/
+	bench/raw/contracts-2026-12-07T04-09-07.317270+00-00/
+	bench/raw/contracts-2026-12-07T04-45-57.297781+00-00/
+	bench/raw/integration-2026-12-07T04-08-51.552673+00-00/
+	bench/raw/integration-2026-12-07T04-45-59.388386+00-00/
+	bench/raw/proving-2026-12-07T04-12-05.744902+00-00/
+
+nothing added to commit but untracked files present (use "git add" to track)

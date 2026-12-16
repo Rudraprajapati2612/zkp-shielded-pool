@@ -1,0 +1,7 @@
+contracts/IncrementalMerkleTree.sol
+contracts/MockERC20.sol
+contracts/Poseidon.sol
+contracts/ShieldedPool.sol
+contracts/VerifierAdapters.sol
+contracts/VerifierGasProbe.sol
+solc

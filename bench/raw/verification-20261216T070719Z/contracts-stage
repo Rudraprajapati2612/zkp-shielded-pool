@@ -1,0 +1,2 @@
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/contracts_stage.py
+bench/raw/contracts-2026-12-16T07-14-53.403088+00-00 {'solidity': 'passed', 'solhint': 'unavailable', 'slither': 'unavailable', 'poseidon': 'generated', 'verifier_abi': 'passed', 'erc20_smoke': 'passed'}

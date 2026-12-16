@@ -1,0 +1,50 @@
+contracts/IncrementalMerkleTree.sol
+contracts/MockERC20.sol
+contracts/Poseidon.sol
+contracts/ShieldedPool.sol
+contracts/VerifierAdapters.sol
+contracts/VerifierGasProbe.sol
+[
+  {
+    component: 'general',
+    errorCode: '2018',
+    formattedMessage: 'Warning: Function state mutability can be restricted to view\n' +
+      '  --> contracts/VerifierGasProbe.sol:11:5:\n' +
+      '   |\n' +
+      '11 |     function groth16(IGroth16Verifier verifier, uint256[2] calldata a, uint256[2][2] calldata b,\n' +
+      '   |     ^ (Relevant source part starts here and spans across multiple lines).\n' +
+      '\n',
+    message: 'Function state mutability can be restricted to view',
+    severity: 'warning',
+    sourceLocation: { end: 808, file: 'contracts/VerifierGasProbe.sol', start: 367 },
+    type: 'Warning'
+  },
+  {
+    component: 'general',
+    errorCode: '2018',
+    formattedMessage: 'Warning: Function state mutability can be restricted to view\n' +
+      '  --> contracts/VerifierGasProbe.sol:16:5:\n' +
+      '   |\n' +
+      '16 |     function plonk(IPlonkVerifier verifier, uint256[24] calldata proof, uint256[7] calldata inputs) external {\n' +
+      '   |     ^ (Relevant source part starts here and spans across multiple lines).\n' +
+      '\n',
+    message: 'Function state mutability can be restricted to view',
+    severity: 'warning',
+    sourceLocation: { end: 1197, file: 'contracts/VerifierGasProbe.sol', start: 814 },
+    type: 'Warning'
+  },
+  {
+    component: 'general',
+    errorCode: '2018',
+    formattedMessage: 'Warning: Function state mutability can be restricted to view\n' +
+      '  --> contracts/VerifierGasProbe.sol:20:5:\n' +
+      '   |\n' +
+      '20 |     function throughAdapter(IVerifierAdapter adapter, bytes calldata proof, uint256[7] calldata inputs) external {\n' +
+      '   |     ^ (Relevant source part starts here and spans across multiple lines).\n' +
+      '\n',
+    message: 'Function state mutability can be restricted to view',
+    severity: 'warning',
+    sourceLocation: { end: 1584, file: 'contracts/VerifierGasProbe.sol', start: 1203 },
+    type: 'Warning'
+  }
+]

@@ -1,0 +1,2 @@
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/circuit_stage.py
+bench/raw/circuit-2026-12-16T07-09-33.000196+00-00

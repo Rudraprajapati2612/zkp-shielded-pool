@@ -1,0 +1,26 @@
+a6def43deae2f62f2ff1cf5e1820072c8558c4a7
+On branch verification
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.raw-path
+	artifacts/MANIFEST.json
+	bench/raw/verification-20261216T070719Z/
+
+nothing added to commit but untracked files present (use "git add" to track)
+v22.22.2
+10.9.7
+circom compiler 2.2.2
+solc, the solidity compiler commandline interface
+Version: 0.8.28+commit.7893614a.Linux.g++
+Python 3.14.10
+zkp-shielded-pool@ /tmp/zkp-verification
+├── chai@6.2.2
+├── circomlib@2.0.5
+├── circomlibjs@0.1.7
+├── ethers@6.16.0
+├── hardhat@3.4.3
+├── mocha@11.7.5
+├── poseidon-solidity@0.0.5
+├── snarkjs@0.7.5
+└── solc@0.8.28
+

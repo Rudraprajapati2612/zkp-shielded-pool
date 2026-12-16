@@ -1,0 +1,20 @@
+--- a/README.md
++++ b/README.md
+@@ -6,7 +6,7 @@
+ 
+ ## Toolchain
+ 
+-Select the Node version in `.nvmrc` (with nvm, run `nvm use`). Run `make install`, `make circom`, and `make env` from this directory. Circom installs under `.tools/bin`. The native Solidity compiler and npm solc package are recorded separately. Each environment capture creates a fresh raw observation.
++Select the Node version in `.nvmrc` (with nvm, run `nvm use`). Run `make install`, `make native-solc`, `make circom`, and `make env` from this directory. Circom installs under `.tools/bin`. The native Solidity compiler and npm solc package are recorded separately. Each environment capture creates a fresh raw observation.
+ 
+ The full npm dependency graph is pinned in `package-lock.json`. With that file present, `make install` runs `npm ci`. The initial offline subset and its lock remain in `scripts/offline-tools/` for the archived diagnostic runs.
+ 
+@@ -34,6 +34,8 @@
+ 
+ Run `make integration-test` after the circuit and proving stages. The runner compiles the contracts with native solc and creates a fresh Cancun Hardhat network for each backend. It checks the WASM, proving key and generated verifier source against the proving manifest, deploys the corresponding adapter and Poseidon contracts, and generates fresh proofs against the deployed pool address and actual deposit roots. Test cases and transaction hashes appear in each backend's raw log. A passing stage requires both backend suites to complete.
+ 
++Each backend logs 26 checks. One is a proving check at depth 8. On-chain checks cover depths 8 and 20. The final-slot harness uses a deposit without a proof. The modified-proof case checks rollback and a call exception without requiring a particular selector.
++
+ The tests build Merkle levels independently and compare roots, history, frontier, indices, payout and escrow balances, nullifiers and event arguments. Each expected transaction revert is mined and checked for rollback, an empty receipt log and sender gas accounting. A non-conserving statement is checked at proof generation. Capacity tests fill the smallest tree through deposits. At maximum depth they exercise a real deposit and spend, then use a separate test-only constructor to initialize the final-slot boundary.
+ 
+ The offline diagnostic exercises contract wiring using a test hash and an adapter that always returns false. Its raw log is separate from each backend's acceptance evidence. The diagnostic cannot establish Poseidon compatibility, proof binding or successful shielded settlement.

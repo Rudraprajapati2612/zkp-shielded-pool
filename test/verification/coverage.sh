@@ -1,0 +1,2 @@
+set -eo pipefail
+sed -e 's/^}}});$/}}}, {coverage:true});/' -e '/^const network =/i const hits=new Set(); hre.hooks.registerHandlers("network",{onCoverageData:async(_,data)=>data.forEach(t=>hits.add(t))});' -e '/await network.close()/a\    (await import("node:fs")).writeFileSync(process.env.R+"/"+backend+".hits",JSON.stringify([...hits]));' test/integration.mjs | node --input-type=module - "$PWD" artifacts/build/edr "$1"

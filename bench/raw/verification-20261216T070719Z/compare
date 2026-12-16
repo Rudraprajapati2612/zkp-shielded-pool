@@ -1,0 +1,19 @@
+{ seed: 'zkp-verify-01' }
+file:///tmp/zkp-verification/artifacts/build/counts/Poseidon2_js/witness_calculator.js:1
+module.exports = async function builder(code, options) {
+^
+
+ReferenceError: module is not defined in ES module scope
+This file is being treated as an ES module because it has a '.js' file extension and '/tmp/zkp-verification/package.json' contains "type": "module". To treat it as a CommonJS script, rename it to use the '.cjs' file extension.
+    at file:///tmp/zkp-verification/artifacts/build/counts/Poseidon2_js/witness_calculator.js:1:1
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:454:37)
+    at ModuleLoader.importSyncForRequire (node:internal/modules/esm/loader:435:47)
+    at loadESMFromCJS (node:internal/modules/cjs/loader:1536:24)
+    at Module._compile (node:internal/modules/cjs/loader:1687:5)
+    at Object..js (node:internal/modules/cjs/loader:1838:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+
+Node.js v22.22.2

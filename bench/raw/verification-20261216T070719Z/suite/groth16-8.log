@@ -1,0 +1,1 @@
+/tmp/zkp-verification/.tools/bin/solc --optimize --optimize-runs 200 --evm-version cancun --combined-json abi,bin artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/8/groth16/Verifier.sol

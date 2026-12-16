@@ -1,0 +1,15 @@
+{
+  "depth": 8,
+  "counts": {
+    "Constraints": 11837,
+    "Wires": 11850,
+    "Public Inputs": 7,
+    "Outputs": 0
+  },
+  "sha256": {
+    "main.circom": "6846ce8febd00f6983ef205033d53e1b4db14974d51fc9bced85558e5b6de54c",
+    "main.r1cs": "c227d08ba9d5111af83abd8407a983ee9604a22fefd9451274ba513080e49b9a",
+    "main.sym": "491e82a5b8132a69920d61c0cec239dab1fe4f7fd591b63d6428bbf077e78fc9",
+    "main.wasm": "ed6f6ec83fb37e55113956e0c9ba63f8ccd562b108a8ab33946525d01019729c"
+  }
+}
