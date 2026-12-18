@@ -1,0 +1,4 @@
+node_modules/.bin/snarkjs r1cs export json artifacts/build/circuit-2026-12-16T10-28-01.149718+00-00/12/main.r1cs artifacts/build/circuit-2026-12-16T10-28-01.149718+00-00/12/constraints.json
+[32;22m[INFO]  [39;1msnarkJS[0m: undefined: Loading constraints: 0/10011
+[32;22m[INFO]  [39;1msnarkJS[0m: undefined: Loading map: 0/10029
+[32;22m[INFO]  [39;1msnarkJS[0m: undefined: Loading map: 10000/10029

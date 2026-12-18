@@ -1,0 +1,300 @@
+[
+  {
+    "id": "M1",
+    "file": "contracts/ShieldedPool.sol",
+    "desc": "Omit unused check",
+    "groth16": {
+      "integration_fails": [
+        "double spend"
+      ],
+      "regression_fails": [],
+      "exit": 1
+    },
+    "plonk": {
+      "integration_fails": [
+        "double spend"
+      ],
+      "regression_fails": [],
+      "exit": 1
+    }
+  },
+  {
+    "id": "M2",
+    "file": "contracts/ShieldedPool.sol",
+    "desc": "Omit history membership",
+    "groth16": {
+      "integration_fails": [
+        "unknown root",
+        "expired history root"
+      ],
+      "regression_fails": [],
+      "exit": 1
+    },
+    "plonk": {
+      "integration_fails": [
+        "unknown root",
+        "expired history root"
+      ],
+      "regression_fails": [],
+      "exit": 1
+    }
+  },
+  {
+    "id": "M3",
+    "file": "contracts/ShieldedPool.sol",
+    "desc": "Omit field validation loop",
+    "groth16": {
+      "integration_fails": [
+        "noncanonical word 0",
+        "noncanonical word 1",
+        "noncanonical word 2",
+        "noncanonical word 3",
+        "noncanonical word 4",
+        "noncanonical word 5",
+        "noncanonical word 6"
+      ],
+      "regression_fails": [],
+      "exit": 1
+    },
+    "plonk": {
+      "integration_fails": [
+        "noncanonical word 0",
+        "noncanonical word 1",
+        "noncanonical word 2",
+        "noncanonical word 3",
+        "noncanonical word 4",
+        "noncanonical word 5",
+        "noncanonical word 6"
+      ],
+      "regression_fails": [],
+      "exit": 1
+    }
+  },
+  {
+    "id": "M4",
+    "file": "contracts/ShieldedPool.sol",
+    "desc": "Zero recipient in fixed-width verifier vector",
+    "groth16": {
+      "integration_fails": [
+        "failed ETH payout rolls back effects",
+        "withdrawal to public recipient",
+        "single guarded callback payout",
+        "single guarded callback payout (payouts)"
+      ],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 1
+    },
+    "plonk": {
+      "integration_fails": [
+        "failed ETH payout rolls back effects",
+        "withdrawal to public recipient",
+        "single guarded callback payout",
+        "single guarded callback payout (payouts)"
+      ],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 1
+    }
+  },
+  {
+    "id": "M5",
+    "file": "contracts/ShieldedPool.sol",
+    "desc": "Swap verifier output positions 2 and 3",
+    "groth16": {
+      "integration_fails": [
+        "internal transfer after concurrent deposit",
+        "double spend"
+      ],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 1
+    },
+    "plonk": {
+      "integration_fails": [
+        "internal transfer after concurrent deposit",
+        "double spend"
+      ],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 1
+    }
+  },
+  {
+    "id": "M6",
+    "file": "contracts/ShieldedPool.sol",
+    "desc": "Pay before updating state",
+    "groth16": {
+      "integration_fails": [],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 0
+    },
+    "plonk": {
+      "integration_fails": [],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 0
+    }
+  },
+  {
+    "id": "M7",
+    "file": "contracts/ShieldedPool.sol",
+    "desc": "Remove shared guard logic",
+    "groth16": {
+      "integration_fails": [
+        "single guarded callback payout",
+        "single guarded callback payout (payouts)"
+      ],
+      "regression_fails": [],
+      "exit": 1
+    },
+    "plonk": {
+      "integration_fails": [
+        "single guarded callback payout",
+        "single guarded callback payout (payouts)"
+      ],
+      "regression_fails": [],
+      "exit": 1
+    }
+  },
+  {
+    "id": "M8",
+    "file": "contracts/ShieldedPool.sol",
+    "desc": "Omit first append",
+    "groth16": {
+      "integration_fails": [
+        "internal transfer after concurrent deposit",
+        "swapped withdrawal recipient",
+        "failed ETH payout rolls back effects",
+        "withdrawal to public recipient",
+        "single guarded callback payout",
+        "single guarded callback payout (payouts)"
+      ],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 1
+    },
+    "plonk": {
+      "integration_fails": [
+        "internal transfer after concurrent deposit",
+        "swapped withdrawal recipient",
+        "failed ETH payout rolls back effects",
+        "withdrawal to public recipient",
+        "single guarded callback payout",
+        "single guarded callback payout (payouts)"
+      ],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 1
+    }
+  },
+  {
+    "id": "M9",
+    "file": "contracts/ShieldedPool.sol",
+    "desc": "Omit spent marking",
+    "groth16": {
+      "integration_fails": [
+        "internal transfer after concurrent deposit",
+        "double spend",
+        "withdrawal to public recipient",
+        "single guarded callback payout",
+        "maximum depth membership and settlement"
+      ],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 1
+    },
+    "plonk": {
+      "integration_fails": [
+        "internal transfer after concurrent deposit",
+        "double spend",
+        "withdrawal to public recipient",
+        "single guarded callback payout",
+        "maximum depth membership and settlement"
+      ],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 1
+    }
+  },
+  {
+    "id": "M10",
+    "file": "contracts/IncrementalMerkleTree.sol",
+    "desc": "Inclusive scan bound",
+    "groth16": {
+      "integration_fails": [],
+      "regression_fails": [
+        "regression:history"
+      ],
+      "exit": 0
+    },
+    "plonk": {
+      "integration_fails": [],
+      "regression_fails": [
+        "regression:history"
+      ],
+      "exit": 0
+    }
+  },
+  {
+    "id": "M11",
+    "file": "contracts/ShieldedPool.sol",
+    "desc": "Omit context comparison",
+    "groth16": {
+      "integration_fails": [
+        "foreign pool context",
+        "valid proof replayed at another pool"
+      ],
+      "regression_fails": [],
+      "exit": 1
+    },
+    "plonk": {
+      "integration_fails": [
+        "foreign pool context",
+        "valid proof replayed at another pool"
+      ],
+      "regression_fails": [],
+      "exit": 1
+    }
+  },
+  {
+    "id": "M12",
+    "file": "contracts/ShieldedPool.sol",
+    "desc": "Use first deposit argument as commitment",
+    "groth16": {
+      "integration_fails": [
+        "public deposit",
+        "valid proof replayed at another pool (setup root)",
+        "modified proof",
+        "modified output commitment"
+      ],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 1
+    },
+    "plonk": {
+      "integration_fails": [
+        "public deposit",
+        "valid proof replayed at another pool (setup root)",
+        "modified proof",
+        "modified output commitment"
+      ],
+      "regression_fails": [
+        "regression:payout"
+      ],
+      "exit": 1
+    }
+  }
+]

@@ -1,0 +1,15 @@
+A static analyzer and linter for Circom programs
+
+Usage: circomspect [OPTIONS] [INPUT]...
+
+Arguments:
+  [INPUT]...  Initial input file(s)
+
+Options:
+  -L, --library <LIBRARIES>  Library file paths
+  -l, --level <LEVEL>        Output level (INFO, WARNING, or ERROR) [default: WARNING]
+  -s, --sarif-file <OUTPUT>  Output analysis results to a Sarif file
+  -a, --allow <ID>           Ignore results from given analysis passes
+  -v, --verbose              Enable verbose output
+  -c, --curve <NAME>         Set curve (BN254, BLS12_381, or GOLDILOCKS) [default: BN254]
+  -h, --help                 Print help

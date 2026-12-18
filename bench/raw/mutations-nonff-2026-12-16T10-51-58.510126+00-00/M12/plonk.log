@@ -1,0 +1,56 @@
+{"backend":"plonk","test":"public deposit","result":"FAILED","error":"Expected values to be strictly deep-equal:"}
+{"backend":"plonk","test":"unknown root","tx":"0x2fca05c4dbbf34db83cb1668b05fa0eca400bcd87268306fce37ad30f053eb37","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 0","tx":"0x4982e943e7eefa399c8e54248cefda7e1ce9dd448c3622409b7b9ce81f02bc86","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 1","tx":"0x623ab5348d7101a6c25dfaa80097c194ca689dbc02824e0027f6dfde2ab247e0","checkedNullifiers":["21888242871839275222246405745257275088548364400416034343698204186575808495617"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 2","tx":"0x044fa8d2694c2f66c283c7975309b96fec601c1d0171cdc4a4901b5bec9a403e","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 3","tx":"0xa2573510363a531f57f3761d8a63bc5d0a10062f6135f58a9eab78f411d861d7","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 4","tx":"0xb3af2d5734c5a43f42c02ac6b05df3dc6ace455589adc4c5fed776525be5cfc2","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 5","tx":"0xd11fda41a6829194b175ef55e26cbd2704b1c128a1d0c6be74f76725fe86716d","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 6","tx":"0x880e996a8607ea6b4016bb1788168b3c98b3cfbf4d76b309032f28b45dba91ee","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"foreign pool context","tx":"0x321a7a6c725782b5ef89a3dab2f7a618afd9596d398587e9bb4691d1a7c405c8","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"unexpected transfer recipient","tx":"0x50a49fbd0d57b2e7da1358fea021d5c9a0d46250260d07e40d831e1994a77227","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+{"backend":"plonk","test":"valid proof replayed at another pool (setup root)","result":"FAILED","error":"root mismatch"}
+{"backend":"plonk","test":"valid proof replayed at another pool","tx":"0x494d031ee10bb0647d7943f695b4071cd6d2981b6e2b822f1e9b897cd6a3cacb","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"modified proof","result":"FAILED","error":"The validation function is expected to return \"true\". Received false"}
+{"backend":"plonk","test":"modified output commitment","result":"FAILED","error":"The validation function is expected to return \"true\". Received false"}
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+-   2n,
+-   14814174807834522867501801240227635795241280046829325015885804439914366715698n,
+    1n,
++   15610482451338335384972249120275334785686973273612314053630483931363158080230n,
++   1n,
++   1199226602598815986607665000643308632100205926129436388969822289414093223968n
+-   14087604010926377786923713867692041532612053730025704048380011402309139215987n
+  ]
+
+    at deposit (file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/[eval1]:92:12)
+    at async run (file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/[eval1]:251:5)
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/[eval1]:305:5 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    1n,
+    15610482451338335384972249120275334785686973273612314053630483931363158080230n,
+    1n,
+    1199226602598815986607665000643308632100205926129436388969822289414093223968n
+  ],
+  expected: [
+    2n,
+    14814174807834522867501801240227635795241280046829325015885804439914366715698n,
+    1n,
+    14087604010926377786923713867692041532612053730025704048380011402309139215987n
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.22.2
+
+exit=1

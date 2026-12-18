@@ -1,0 +1,28 @@
+{"backend":"groth16","test":"other proof format","tx":"0xaff2e31b43d0028b54bc7f3b61068bddb481b83bd714ced593eaca6c15dafd46","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+REVERT other proof format 0x6e80130b
+{"backend":"groth16","test":"adjacent swap 0","tx":"0x75cedc7b8c1ac7f5a00cf0a740d08ec172f57bcaf518859d3fe760bbdcb38821","checkedNullifiers":["16891648659827039253758817709867168607995478181209268980572985978890335541210"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+REVERT adjacent swap 0 0x8c520116
+{"backend":"groth16","test":"adjacent swap 1","tx":"0x472bac54491111941c839cac043019ed58316f7942cf8f482353680bac24c1f0","checkedNullifiers":["279286344010298466049753028228500712187779192879417866211888734398349813738"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+REVERT adjacent swap 1 0x09bde339
+{"backend":"groth16","test":"adjacent swap 2","tx":"0x70170811c0641760f5e3bd9fe01b041d33b10f970e0cb1ac4c9d97111e86b008","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+REVERT adjacent swap 2 0x09bde339
+{"backend":"groth16","test":"adjacent swap 3","tx":"0xcdd54bb46cdc192770f86704d013441e9e5f7b371a2be486975670df8498f826","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+REVERT adjacent swap 3 0x2c5211c6
+{"backend":"groth16","test":"adjacent swap 4","tx":"0x7873c1747cc4553f6e55237984597b7859e6906a9ad772db1a1dc5d34fc00d09","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x0000000000000000000000000000000000000014"],"result":"passed"}
+REVERT adjacent swap 4 0x2c5211c6
+{"backend":"groth16","test":"adjacent swap 5","tx":"0xb60e6ef8c993350a3a61568b67cfd9480e35d4f7d73648d80a54dcf524aeabfb","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+REVERT adjacent swap 5 0x9c8d2cd2
+{"backend":"groth16","test":"bit changed at byte 0","tx":"0xa96fdcbd99eaf34027d97a0d22d20b963a3680a78a9af433c12a864e074cbc25","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+REVERT bit changed at byte 0 0x09bde339
+{"backend":"groth16","test":"bit changed at byte 32","tx":"0x77a4d94539b26ffee74e145b926ad0543d18277f10ef740db8fbc9fae6c55d63","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+REVERT bit changed at byte 32 0x09bde339
+{"backend":"groth16","test":"bit changed at byte 128","tx":"0xe0bc1a6f635a7c0b92cea026a7227597a1da681fe47c83edfd4e3d7fd4942c23","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+REVERT bit changed at byte 128 0x09bde339
+{"backend":"groth16","test":"bit changed at byte 224","tx":"0xbc8bb5c4069677ddd22aa1bb46c3c6cc6591a9f0db1b59688f9d80b12331c59a","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+REVERT bit changed at byte 224 0x09bde339
+{"backend":"groth16","test":"bit changed at byte 255","tx":"0xfb0b5c756ffff31c3f9aa6fc2ace167e3bd40d20aa0a5c9b50ddf6118d3a949c","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+REVERT bit changed at byte 255 0x09bde339
+{"backend":"groth16","test":"zero proof","tx":"0xe099330e8770719c759645281e26aae912106b4e9dc458bf385f44c8f6f5958f","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+REVERT zero proof 0x09bde339
+InvalidProof selector 0x09bde339
+{"backend":"groth16","test":"valid control after rejected inputs","tx":"0x272149af0622a2c5d50d5d6c9cca566304817be08a0b47b36c4b9b528086e4f4","firstIndex":1,"root":"1936748123789425211648919594214017523412781654826258134404250719511968385597","publicOut":"20","result":"passed"}

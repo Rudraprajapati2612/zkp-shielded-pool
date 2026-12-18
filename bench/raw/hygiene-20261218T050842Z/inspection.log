@@ -1,0 +1,110 @@
+ Makefile                             |   5 +-
+ README.md                            |   4 +-
+ artifacts/MANIFEST.json              | 428 +++++++++++++++++------------------
+ scripts/circuit_stage.py             |   2 +-
+ test/integration.mjs                 |   2 +-
+ test/transact.mjs                    |  90 +++++++-
+ test/verification/run-regressions.sh |   2 +-
+ 7 files changed, 312 insertions(+), 221 deletions(-)
+diff --git i/Makefile w/Makefile
+index 378111e..48130cf 100644
+--- i/Makefile
++++ w/Makefile
+@@ -28,13 +28,16 @@ prove:
+ contracts:
+ 	PYTHONDONTWRITEBYTECODE=1 python3 scripts/contracts_stage.py
+ 
+-.PHONY: integration-test binding-test
++.PHONY: integration-test binding-test regressions
+ binding-test:
+ 	node test/verification/bindings.mjs
+ 
+ integration-test: binding-test
+ 	PYTHONDONTWRITEBYTECODE=1 python3 scripts/integration_stage.py
+ 
++regressions:
++	bash test/verification/run-regressions.sh
++
+ .PHONY: bench analyze reproduce native-solc
+ bench:
+ 	PYTHONDONTWRITEBYTECODE=1 python3 scripts/benchmark.py
+diff --git i/test/verification/run-regressions.sh w/test/verification/run-regressions.sh
+index 79ca34b..6d3938b 100644
+--- i/test/verification/run-regressions.sh
++++ w/test/verification/run-regressions.sh
+@@ -31,7 +31,7 @@ pragma circom 2.2.2;
+ include "transact.circom";
+ component main {public [root,nullifier,outCommitment1,outCommitment2,publicOut,recipient,poolContext]} = Transact(8);
+ CIRCOM
+-.tools/bin/circom "$build/main.circom" -l circuits -l node_modules --O2 --r1cs --sym -o "$build"
++.tools/bin/circom "$build/main.circom" -l circuits -l node_modules --O1 --r1cs --sym -o "$build"
+ node_modules/.bin/snarkjs r1cs export json "$build/main.r1cs" "$build/constraints.json"
+ for check in bits owner; do
+     python3 test/verification/relation_checks.py "$build" "$check"
+docs/VERIFICATION_REPORT.md
+docs/proposed-fixes/inventory.diff
+test/verification/PayoutObserver.sol
+test/verification/audit.py
+test/verification/bindings.mjs
+test/verification/compare.mjs
+test/verification/count.py
+test/verification/coverage.mjs
+test/verification/coverage.sh
+test/verification/fixed.py
+test/verification/relation_checks.py
+test/verification/report.py
+test/verification/run-regressions.sh
+test/verification/settlement-order.mjs
+test/verification/state.mjs
+test/verification/state.sh
+test/verification/tree.ts
+test/verification/zero.mjs
+0	6
+ancestor
+100644 blob 4ad34a7d4fb4b78905e47abbd6d5211c9920d76a  548969	bench/raw/verification-20261216T070719Z/compare2
+100644 blob 17c3933d647e2103dee6063d23506e27d88f11bd  162874	package-lock.json
+100644 blob a4d0072dbfcde6074e45ba06bf0d960b8500ca87   99104	bench/raw/verification-20261216T070719Z/state-groth16
+100644 blob 1ad6c842accbae05958e6e04ab869b044186919c   99100	bench/raw/verification-20261216T070719Z/state-plonk
+100644 blob ba915c933e2cbbb7f5eb35b422c5732ed429955d   84105	scripts/offline-tools/package-lock.json
+100644 blob ee65ba46b6b2c81ddf05696dec2cea3bf84d101f   31282	bench/raw/verification-20261216T075058Z-depth8/O2/constraints.json
+100644 blob 1ae3befb61d032dd62f1d91bf8a0fcd2a81d037c   31042	bench/raw/verification-20261216T081243Z-recovery/previous.md
+100644 blob 1ae3befb61d032dd62f1d91bf8a0fcd2a81d037c   31042	docs/VERIFICATION_REPORT_O0.md
+100644 blob a223746cdff243b2b5ce4c0c492d2bd634b9c4f0   29032	bench/raw/verification-20261216T085444Z-mutations/final-report.md
+100644 blob a223746cdff243b2b5ce4c0c492d2bd634b9c4f0   29032	docs/VERIFICATION_REPORT.md
+sort: write failed: 'standard output': Broken pipe
+sort: write error
+ls: cannot access '/tmp/zkp*': No such file or directory
+total 212
+drwxr-xr-x 1 rudra2612 rudra2612    392 Dec 16 15:47 .
+drwxr-xr-x 1 rudra2612 rudra2612    278 Dec 18 10:38 ..
+drwxr-xr-x 1 rudra2612 rudra2612      0 Dec  7 10:54 .agents
+drwxr-xr-x 1 rudra2612 rudra2612      0 Dec  7 10:54 .aws
+drwxr-xr-x 1 rudra2612 rudra2612    298 Dec  7 00:33 .cache
+drwxr-xr-x 1 rudra2612 rudra2612      0 Dec  7 10:54 .codex
+drwxr-xr-x 1 rudra2612 rudra2612    196 Dec 18 10:38 .git
+-rw-r--r-- 1 rudra2612 rudra2612    115 Dec  7 00:00 .gitignore
+-rw-r--r-- 1 rudra2612 rudra2612      8 Dec  6 23:53 .nvmrc
+-rw-r--r-- 1 rudra2612 rudra2612     95 Dec  7 00:12 .solhint.json
+drwxr-xr-x 1 rudra2612 rudra2612     56 Dec  7 00:33 .tools
+drwxr-xr-x 1 rudra2612 rudra2612    100 Dec 16 15:22 .venv
+-rw-r--r-- 1 rudra2612 rudra2612   2125 Dec 16 15:55 Makefile
+-rw-r--r-- 1 rudra2612 rudra2612   7814 Dec 16 15:58 README.md
+-rw-r--r-- 1 rudra2612 rudra2612   2171 Dec  7 00:24 RESULTS.md
+-rw-r--r-- 1 rudra2612 rudra2612  18252 Dec  7 00:13 SPEC.md
+drwxr-xr-x 1 rudra2612 rudra2612     52 Dec 16 16:18 artifacts
+drwxr-xr-x 1 rudra2612 rudra2612     22 Dec  7 00:22 bench
+drwxr-xr-x 1 rudra2612 rudra2612     46 Dec  6 23:59 circuits
+drwxr-xr-x 1 rudra2612 rudra2612    228 Dec  7 00:11 contracts
+drwxr-xr-x 1 rudra2612 rudra2612    234 Dec 16 15:47 docs
+drwxr-xr-x 1 rudra2612 rudra2612     16 Dec  6 23:52 fixtures
+drwxr-xr-x 1 rudra2612 rudra2612   3290 Dec  7 00:34 node_modules
+-rw-r--r-- 1 rudra2612 rudra2612 162874 Dec  7 00:34 package-lock.json
+-rw-r--r-- 1 rudra2612 rudra2612    413 Dec  6 23:53 package.json
+drwxr-xr-x 1 rudra2612 rudra2612    476 Dec 16 15:58 scripts
+drwxr-xr-x 1 rudra2612 rudra2612    262 Dec 16 15:47 test
+!! .cache/
+!! .tools/
+!! .venv/
+!! artifacts/build/
+!! node_modules/
+!! scripts/__pycache__/

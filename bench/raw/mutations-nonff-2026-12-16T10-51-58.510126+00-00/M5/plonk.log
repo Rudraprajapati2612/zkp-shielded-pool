@@ -1,0 +1,29 @@
+{"backend":"plonk","test":"public deposit","result":"passed"}
+{"backend":"plonk","test":"unknown root","tx":"0x268f5c64b651c61ef88d9f80db27e8a69ff7574cf1adb94f3a0968fe32cd127c","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 0","tx":"0x637e8e0c3096719ecaec1ebbdd653b3b85993bf4a146768e6e5b60067810de52","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 1","tx":"0x0a41588a71df0f724fcd4bdc3e44f8b2977a96e70bd5f2013333ee37ffcce0c6","checkedNullifiers":["21888242871839275222246405745257275088548364400416034343698204186575808495617"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 2","tx":"0xb88c5ae92cb20d095782c643f81000c154d35c01fd560295345664fdf95e71bd","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 3","tx":"0x220f59087d0e0522da9fab311ea983d3d8ee352180e7d9b55bbea4bb2de2194e","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 4","tx":"0x0795d423e74d1ce2c60393b7e86b6411c6fbe0d8b298213a39925d538e843b08","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 5","tx":"0x55c4acd54c73a5e1610edf9f4d0393f0e846bd05ca22c35b951737703f329895","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"noncanonical word 6","tx":"0x2ddde8b8806bd00744c026c317d425db3285337924d809205e61493c699bde1a","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"foreign pool context","tx":"0x8999ec0981edbefd219a8f53740c2d7fcb716b2203a53c24ee8702af56481b08","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"unexpected transfer recipient","tx":"0xe0617e25334b557fb7c821330491575f145d587b691138ede9fbcac7084f8184","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":["0x70997970C51812dc3A010C7d01b50e0d17dc79C8"],"result":"passed"}
+{"backend":"plonk","test":"valid proof replayed at another pool","tx":"0x06bbeceb45780fc82f8fdd3d8dedb7a945670ee35060ea22e640b7990e7604d0","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"modified proof","tx":"0x20803b232dbf5f0087b201c9e9d42b718f6dc0882a984b9214eb7099735af170","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"modified output commitment","tx":"0x1ab81df17c5cfe669a9bef6a04a6841c9de7380d2e394f2fe4802b4aad010133","checkedNullifiers":["10508686131255265339201673221504403571945008930789719459797677895509211618088"],"checkedRecipients":[],"result":"passed"}
+{"backend":"plonk","test":"internal transfer after concurrent deposit","result":"FAILED","error":"tx reverted in settle"}
+{"backend":"plonk","test":"double spend","result":"FAILED","error":"The validation function is expected to return \"true\". Received false"}
+file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/test/integration-tree.mjs:25
+        if (index < 0 || index >= this.count) throw Error('unknown leaf');
+                                                    ^
+
+Error: unknown leaf
+    at ReferenceTree.path (file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/test/integration-tree.mjs:25:53)
+    at statement (file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/[eval1]:103:66)
+    at run (file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/[eval1]:258:29)
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/[eval1]:305:5
+
+Node.js v22.22.2
+
+exit=1

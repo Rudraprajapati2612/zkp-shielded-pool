@@ -11,3 +11,8 @@ node_modules/
 keystore/
 artifacts/build/
 __pycache__/
+
+*.wasm
+*.r1cs
+*.sym
+.venv/

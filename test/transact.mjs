@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFile, writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
+import {buildPoseidon} from 'circomlibjs';
 import {wtns} from 'snarkjs';
 import {fixture, json, publicNames, Q} from '../scripts/fixture.ts';
 
@@ -8,7 +9,21 @@ const [dir, d] = process.argv.slice(2);
 const depth = Number(d);
 const r1cs = join(dir, 'main.r1cs');
 const wasm = join(dir, 'main_js/main.wasm');
+const symFile = join(dir, 'main.sym');
 const witnessFile = join(dir, 'test.wtns');
+const poseidon = await buildPoseidon();
+const h = (...xs) => poseidon.F.toObject(poseidon(xs));
+const mod = x => ((x % Q) + Q) % Q;
+function modInv(a) {
+    let [t, newT] = [0n, 1n], [r, newR] = [Q, mod(a)];
+    while (newR !== 0n) {
+        const q = r / newR;
+        [t, newT] = [newT, t - q * newT];
+        [r, newR] = [newR, r - q * newR];
+    }
+    assert.equal(r, 1n);
+    return mod(t);
+}
 async function calculate(input) {
     // Field canonicality is an encoding rule. WASM may reduce integers modulo q.
     for (const x of Object.values(input).flat()) {
@@ -66,8 +81,81 @@ await calculate(await balanced(max, max, 0n, 0n));
 assert.equal(await wtns.check(r1cs, witnessFile), true);
 ok('uint64 maximum');
 
+const wrongSk = transfer.sk + 1n;
+const wrongNullifier = h(3n, wrongSk, transfer.rho);
+const realPk = h(1n, transfer.sk);
+const realLeaf = h(2n, transfer.inValue, realPk, transfer.rho);
+const fakeSk = 999999n, fakeRho = 888888n, fakeValue = 123456n;
+const fakePk = h(1n, fakeSk);
+const fakeLeaf = h(2n, fakeValue, fakePk, fakeRho);
+const forgedSib0 = mod(transfer.merklePathElements[0] + realLeaf - fakeLeaf);
+const forgedIdx0 = mod((transfer.merklePathElements[0] - fakeLeaf) * modInv(forgedSib0 - fakeLeaf));
+assert.ok(forgedIdx0 !== 0n && forgedIdx0 !== 1n);
+
+// C6 behavioral check: splice a valid witness for wrongSk/wrongNullifier into
+// the key/nullifier wires of transfer's witness while keeping spent/path wires.
+const wrongKeyNote = await fixture(depth, 'transfer', 'stage-two-c6', {
+    inValue: transfer.inValue, out1Value: transfer.out1Value,
+    out2Value: transfer.out2Value, publicOut: 0n
+});
+const wrongKeyInput = {
+    ...wrongKeyNote,
+    sk: wrongSk,
+    rho: transfer.rho,
+    nullifier: wrongNullifier,
+    root: (() => {
+        const wrongPk = h(1n, wrongSk);
+        let node = h(2n, wrongKeyNote.inValue, wrongPk, transfer.rho);
+        for (let i = 0; i < depth; i++) {
+            const sib = wrongKeyNote.merklePathElements[i];
+            node = wrongKeyNote.merklePathIndices[i] ? h(sib, node) : h(node, sib);
+        }
+        return node;
+    })()
+};
+await calculate(transfer);
+const transferWtns = await readFile(witnessFile);
+await calculate(wrongKeyInput);
+const wrongKeyWtns = await readFile(witnessFile);
+const symWires = new Map();
+for (const line of (await readFile(symFile, 'utf8')).trim().split('\n')) {
+    const [, wire, , name] = line.split(',', 4);
+    if (wire !== '-1') symWires.set(name, Number(wire));
+}
+const spliced = Buffer.from(transferWtns);
+const keptWires = new Set();
+for (const [name, wire] of symWires.entries()) {
+    if (name.startsWith('main.spent.') || name.startsWith('main.path.')) keptWires.add(wire);
+}
+for (const [name, wire] of symWires.entries()) {
+    const isKeyWire = name === 'main.sk' || name === 'main.nullifier' ||
+        name.startsWith('main.zeroSk.') || name.startsWith('main.pk.') || name.startsWith('main.nf.');
+    if (isKeyWire && !keptWires.has(wire)) {
+        const off = sections.get(2) + width * wire;
+        wrongKeyWtns.copy(spliced, off, off, off + width);
+    }
+}
+const splicedFile = join(dir, 'c6-forged.wtns');
+await writeFile(splicedFile, spliced);
+assert.equal(await wtns.check(r1cs, splicedFile, console), false);
+ok('forged owner key splice rejected');
+
 const negatives = {
-    'wrong sk': {...transfer, sk: transfer.sk + 1n},
+    'wrong sk': {...transfer, sk: wrongSk},
+    'wrong sk with matching nullifier': {...transfer, sk: wrongSk, nullifier: wrongNullifier},
+    'forged non-boolean path index': {
+        ...transfer,
+        inValue: fakeValue,
+        sk: fakeSk,
+        rho: fakeRho,
+        nullifier: h(3n, fakeSk, fakeRho),
+        out1Value: fakeValue,
+        out2Value: 0n,
+        outCommitment1: h(2n, fakeValue, transfer.out1Pk, transfer.out1Rho),
+        outCommitment2: h(2n, 0n, transfer.out2Pk, transfer.out2Rho),
+        merklePathElements: [forgedSib0, ...transfer.merklePathElements.slice(1)],
+        merklePathIndices: [forgedIdx0, ...transfer.merklePathIndices.slice(1)]
+    },
     'wrong path': {...transfer, merklePathElements: transfer.merklePathElements.map((x,i) => i ? x : x+1n)},
     'reversed branch': {...transfer, merklePathIndices: transfer.merklePathIndices.map((x,i) => i ? x : 1-x)},
     'nonbit branch': {...transfer, merklePathIndices: transfer.merklePathIndices.map((x,i) => i ? x : 2)},

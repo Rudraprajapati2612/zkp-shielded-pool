@@ -1,0 +1,28 @@
+Initial size and staged count are in main.log. The 100644 missing lines came from passing the mode column to git cat-file. Corrected object sizes are in checks.log.
+Pre-existing edits and nonignored logs retained. Legacy comparison excludes caches, dependencies and tool installations. Archive paths in legacy.tsv are relative to main.
+git remote -v (main)
+origin	https://github.com/Rudraprajapati2612/zkp-shielded-pool.git (fetch)
+origin	https://github.com/Rudraprajapati2612/zkp-shielded-pool.git (push)
+git diff --name-only prior to edits (from short.log)
+7
+legacy commits absent from main repository refs
+0
+git status --short prior to source changes, excluding new capture directory
+ M Makefile
+ M README.md
+ M artifacts/MANIFEST.json
+ M scripts/circuit_stage.py
+ M test/integration.mjs
+ M test/transact.mjs
+ M test/verification/run-regressions.sh
+?? bench/raw/c8-mutant-binding-2026-12-16T10-26-45.401177+00-00.log
+?? bench/raw/circomspect-2026-12-16T10-27-24.393050+00-00.log
+?? bench/raw/circuit-2026-12-16T10-03-45.908815+00-00/
+?? bench/raw/circuit-2026-12-16T10-28-01.149718+00-00/
+?? bench/raw/contracts-2026-12-16T09-58-56.513878+00-00/
+?? bench/raw/contracts-2026-12-16T10-48-46.569587+00-00/
+?? bench/raw/integration-2026-12-16T09-58-59.166165+00-00/
+?? bench/raw/integration-2026-12-16T10-49-17.034462+00-00/
+?? bench/raw/mutations-nonff-2026-12-16T10-51-58.510126+00-00/
+?? bench/raw/proving-2026-12-16T10-28-48.990738+00-00/
+?? bench/raw/slither-2026-12-16T10-27-24.393050+00-00.log

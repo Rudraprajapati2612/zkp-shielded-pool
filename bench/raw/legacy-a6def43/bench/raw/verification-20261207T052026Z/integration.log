@@ -1,0 +1,2 @@
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/integration_stage.py
+bench/raw/integration-2026-12-07T05-20-52.595563+00-00 {'diagnostic': 'passed', 'groth16': 'passed', 'plonk': 'passed'}

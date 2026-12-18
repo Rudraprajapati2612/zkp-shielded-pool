@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "node_modules/.bin/snarkjs",
+    "plonk",
+    "prove",
+    "artifacts/build/proving-2026-12-16T10-28-48.990738+00-00/20/plonk/final.zkey",
+    "artifacts/build/proving-2026-12-16T10-28-48.990738+00-00/20/transfer.wtns",
+    "artifacts/build/proving-2026-12-16T10-28-48.990738+00-00/20/plonk/transfer-proof.json",
+    "artifacts/build/proving-2026-12-16T10-28-48.990738+00-00/20/plonk/transfer-public.json"
+  ],
+  "returncode": 0,
+  "wall_ns": 19566783581
+}

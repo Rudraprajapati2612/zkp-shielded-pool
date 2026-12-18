@@ -31,7 +31,7 @@ pragma circom 2.2.2;
 include "transact.circom";
 component main {public [root,nullifier,outCommitment1,outCommitment2,publicOut,recipient,poolContext]} = Transact(8);
 CIRCOM
-.tools/bin/circom "$build/main.circom" -l circuits -l node_modules --O2 --r1cs --sym -o "$build"
+.tools/bin/circom "$build/main.circom" -l circuits -l node_modules --O1 --r1cs --sym -o "$build"
 node_modules/.bin/snarkjs r1cs export json "$build/main.r1cs" "$build/constraints.json"
 for check in bits owner; do
     python3 test/verification/relation_checks.py "$build" "$check"

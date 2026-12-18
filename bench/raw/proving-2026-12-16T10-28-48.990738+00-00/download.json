@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "curl",
+    "--fail",
+    "--location",
+    "--connect-timeout",
+    "10",
+    "--retry",
+    "1",
+    "--output",
+    "artifacts/build/proving-2026-12-16T10-28-48.990738+00-00/download.ptau",
+    "https://storage.googleapis.com/zkevm/ptau/powersOfTau28_hez_final_16.ptau"
+  ],
+  "returncode": 6,
+  "wall_ns": 1012104061
+}

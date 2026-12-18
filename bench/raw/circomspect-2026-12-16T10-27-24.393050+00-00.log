@@ -1,0 +1,30 @@
+$ circomspect -L node_modules circuits/
+circomspect: analyzing template 'NoteCommitment'
+circomspect: analyzing template 'Membership'
+circomspect: analyzing template 'Transact'
+warning: Intermediate signals should typically occur in at least two separate constraints.
+    ┌─ /home/rudra2612/ZKP-Paper/zkp-shielded-pool/circuits/transact.circom:117:5
+    │
+117 │     signal recipientSquare <== recipient * recipient;
+    │     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    │     │
+    │     The intermediate signal `recipientSquare` is declared here.
+    │     The intermediate signal `recipientSquare` is constrained here.
+    │
+    = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#under-constrained-signal.
+
+warning: Intermediate signals should typically occur in at least two separate constraints.
+    ┌─ /home/rudra2612/ZKP-Paper/zkp-shielded-pool/circuits/transact.circom:118:5
+    │
+118 │     signal contextSquare <== poolContext * poolContext;
+    │     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    │     │
+    │     The intermediate signal `contextSquare` is declared here.
+    │     The intermediate signal `contextSquare` is constrained here.
+    │
+    = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#under-constrained-signal.
+
+circomspect: 2 issues found.
+
+
+exit=1

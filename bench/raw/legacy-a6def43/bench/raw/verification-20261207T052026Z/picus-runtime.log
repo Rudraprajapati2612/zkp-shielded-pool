@@ -1,0 +1,29 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0 145.8M   0 912.0k   0      0 807.2k      0   03:05   00:01   03:04 903.9k  7 145.8M   7 10.48M   0      0  4.72M      0   00:30   00:02   00:28  4.99M 13 145.8M  13 19.23M   0      0  5.96M      0   00:24   00:03   00:21  6.20M 16 145.8M  16 23.65M   0      0  5.59M      0   00:26   00:04   00:22  5.76M 21 145.8M  21 31.78M   0      0  6.07M      0   00:23   00:05   00:18  6.22M 29 145.8M  29 43.34M   0      0  6.95M      0   00:20   00:06   00:14  8.32M 37 145.8M  37 54.37M   0      0  7.51M      0   00:19   00:07   00:12  8.75M 45 145.8M  45 65.88M   0      0  7.99M      0   00:18   00:08   00:10  9.28M 52 145.8M  52 77.15M   0      0  8.34M      0   00:17   00:09   00:08 10.64M 60 145.8M  60 88.60M   0      0  8.63M      0   00:16   00:10   00:06 11.29M 68 145.8M  68 99.95M   0      0  8.87M      0   00:16   00:11   00:05 11.25M 76 145.8M  76 111.1M   0      0  9.06M      0   00:16   00:12   00:04 11.29M 83 145.8M  83 121.9M   0      0  9.18M      0   00:15   00:13   00:02 11.14M 87 145.8M  87 127.7M   0      0  8.94M      0   00:16   00:14   00:02 10.03M 95 145.8M  95 138.7M   0      0  9.07M      0   00:16   00:15   00:01  9.96M100 145.8M 100 145.8M   0      0  9.07M      0   00:16   00:16          9.96M100 145.8M 100 145.8M   0      0  9.07M      0   00:16   00:16          9.96M100 145.8M 100 145.8M   0      0  9.07M      0   00:16   00:16          9.96M
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    119 100    119   0      0    160      0                              0100    119 100    119   0      0    160      0                              0100    119 100    119   0      0    160      0                              0
+==> Checking .tools/picus-runtime/racket-minimal.pkg.tar.zst.sig... (detached)
+gpg: Signature made Thu Aug 27 09:33:06 2026 IST
+gpg:                using EDDSA key E75CD4814A77AD943C7AB5A3E0959FEA8B550539
+gpg: Note: trustdb not writable
+gpg: Good signature from "George Rawlinson <george@rawlinson.net.nz>" [unknown]
+gpg:                 aka "George Rawlinson <grawlinson@archlinux.org>" [full]
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 36  9.58M  36  3.48M   0      0  3.29M      0   00:02   00:01   00:01  3.44M 38  9.58M  38  3.73M   0      0  1.80M      0   00:05   00:02   00:03  1.84M 41  9.58M  41  4.01M   0      0  1.30M      0   00:07   00:03   00:04  1.32M 45  9.58M  45  4.31M   0      0  1.05M      0   00:09   00:04   00:05  1.06M 49  9.58M  49  4.78M   0      0 961.4k      0   00:10   00:05   00:05 970.0k 63  9.58M  63  6.09M   0      0  0.99M      0   00:09   00:06   00:03 530.3k100  9.58M 100  9.58M   0      0  1.39M      0   00:06   00:06         530.3k100  9.58M 100  9.58M   0      0  1.39M      0   00:06   00:06         530.3k100  9.58M 100  9.58M   0      0  1.39M      0   00:06   00:06         530.3k
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    566 100    566   0      0   1603      0                              0100    566 100    566   0      0   1602      0                              0100    566 100    566   0      0   1602      0                              0
+==> Checking .tools/picus-runtime/z3.pkg.tar.zst.sig... (detached)
+gpg: Signature made Sat Mar 28 17:13:59 2026 IST
+gpg:                using RSA key E240B57E2C4630BA768E2F26FC1B547C8D8172C8
+gpg: Note: trustdb not writable
+gpg: Good signature from "Levente Polyak (anthraxx) <levente@leventepolyak.net>" [marginal]
+gpg:                 aka "Levente Polyak (Jabber/XMPP only) <anthraxx@jabber.ccc.de>" [undefined]
+gpg:                 aka "Levente Polyak <Z3r0.0x00@gmail.com>" [marginal]
+gpg:                 aka "Levente Polyak <anthraxx@archlinux.org>" [full]
+gpg:                 aka "Levente Polyak <anthraxx@hamburg.ccc.de>" [marginal]
+gpg:                 aka "Levente Polyak <levente@leventepolyak.de>" [marginal]
+/home/rudra2612/ZKP-Paper/verification/.tools/picus-runtime/usr/bin/raco: line 8: /usr/bin/racket: No such file or directory

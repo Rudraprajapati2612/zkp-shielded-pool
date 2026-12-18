@@ -1,0 +1,4 @@
+contracts/MockERC20.sol analyzed (1 contracts with 102 detectors), 0 result(s) found
+Multiple frameworks detected: solc, Solc-json. Using solc (highest priority). Use --compile-force-framework to override.
+'/tmp/zkp-verification-iIr1vM/.tools/bin/solc --version' running
+'/tmp/zkp-verification-iIr1vM/.tools/bin/solc contracts/MockERC20.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --allow-paths .,/tmp/zkp-verification-iIr1vM/contracts' running

@@ -1,0 +1,12 @@
+.tools/bin/circom bench/raw/verification-20261207T052026Z/O0/d20/main.circom -l circuits -l node_modules --O0 --r1cs --wasm -o bench/raw/verification-20261207T052026Z/O0/d20
+[32mtemplate instances[0m: 219
+non-linear constraints: 6731
+linear constraints: 14370
+public inputs: 7
+private inputs: 49
+public outputs: 0
+wires: 21126
+labels: 21126
+[32mWritten successfully:[0m bench/raw/verification-20261207T052026Z/O0/d20/main.r1cs
+[32mWritten successfully:[0m bench/raw/verification-20261207T052026Z/O0/d20/main_js/main.wasm
+[32mEverything went okay[0m

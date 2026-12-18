@@ -1,0 +1,120 @@
+     14 
+     73 O0
+     72 O1
+     72 O2
+     22 baseline-circuit
+     10 baseline-integration
+      1 baseline.log
+      1 build-evidence.log
+      1 circomspect-help.log
+      1 circomspect-install-resumed.log
+      1 circomspect-project.log
+      1 circomspect-project.sarif
+      1 circomspect.log
+      1 circomspect.sarif
+      1 clean-circom-retry.log
+      1 clean-circom.log
+      1 clean-env.log
+      1 clean-install.log
+      1 clean-path.log
+      1 clean-prove.log
+      1 clean-solc-retry.log
+      1 clean-solc.log
+      1 counts.log
+      1 coverage-diagnostic.log
+      1 coverage-equivalent.log
+      1 coverage-first.log
+      1 coverage-groth16.log
+      1 coverage-plonk.log
+      1 encoding-check-groth16.log
+      1 encoding-check-plonk.log
+      1 encoding-generate-groth16.log
+      1 encoding-generate-plonk.log
+      1 encoding-groth16.json
+      1 encoding-plonk.json
+      1 encoding-run.log
+      1 hash-tree-first-attempt.log
+      1 hash-tree.log
+      1 install.log
+     15 instrumented
+      1 integration.log
+      1 inventory.log
+      1 isolation.log
+      1 model-groth16-interrupted.log
+      1 model-groth16.log
+      1 model-plonk.log
+      1 os-release.log
+      1 paste.txt
+      1 picus-install-resumed.log
+      1 picus-packages.log
+      1 picus-runtime.log
+      1 picus.log
+      1 proposed-fixes.log
+      1 readme-install.log
+      1 rebuild-0.log
+      1 rebuild-1.log
+      1 relation-harness-error.log
+      1 relation.log
+      1 resume-groth16.log
+      1 resume-plonk.log
+      1 slither-IncrementalMerkleTree-resumed.log
+      1 slither-IncrementalMerkleTree.json
+      1 slither-IncrementalMerkleTree.log
+      1 slither-MockERC20-resumed.log
+      1 slither-MockERC20.json
+      1 slither-MockERC20.log
+      1 slither-Poseidon-resumed.log
+      1 slither-Poseidon.json
+      1 slither-Poseidon.log
+      1 slither-ShieldedPool-resumed.log
+      1 slither-ShieldedPool.json
+      1 slither-ShieldedPool.log
+      1 slither-VerifierAdapters-resumed.log
+      1 slither-VerifierAdapters.json
+      1 slither-VerifierAdapters.log
+      1 slither-VerifierGasProbe-resumed.log
+      1 slither-VerifierGasProbe.json
+      1 slither-VerifierGasProbe.log
+      1 slither-install-resumed.log
+      1 slither-install.log
+      1 solhint-install.log
+      1 solhint.log
+      1 static-triage.tsv
+      1 tracked.log
+      1 triage-summary.log
+25
+25.2
+25.2.1
+25.9
+25.9.0
+26
+26.13
+26.13.0
+26.13.1
+global
+latest
+lts
+lts-lithium
+24510	bench/raw/proving-2026-12-16T10-28-48.990738+00-00/MANIFEST.json
+8503	bench/raw/mutations-nonff-2026-12-16T10-51-58.510126+00-00/M5/plonk-payout.log
+8503	bench/raw/mutations-nonff-2026-12-16T10-51-58.510126+00-00/M4/plonk-payout.log
+7078	bench/raw/mutations-nonff-2026-12-16T10-51-58.510126+00-00/summary.json
+7043	bench/raw/slither-2026-12-16T10-27-24.393050+00-00.log
+".tools/verify-python/bin/\360\235\234\213thon"
+.git
+worktree /home/rudra2612/ZKP-Paper/zkp-shielded-pool
+HEAD 1dd4d1bbc076fc31e195228e38f084600cabbc90
+branch refs/heads/main
+
+worktree /home/rudra2612/ZKP-Paper/zkp-shielded-verification
+HEAD 464d8f25a2ffccd4dd78f4a455248687b8dda4da
+branch refs/heads/verification
+
+worktree /tmp/zkp-verification
+HEAD cfa372e6693835f2383f6ec062c0d3d6672e07d4
+detached
+prunable gitdir file points to non-existent location
+
+PASS verification is merged
+node test/verification/bindings.mjs
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/integration_stage.py

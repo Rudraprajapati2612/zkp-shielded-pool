@@ -1,0 +1,10 @@
+/home/rudra2612/ZKP-Paper/verification/.tools/picus/run-picus: line 5: racket: command not found
+Client:
+ Version:           29.9.2
+ API version:       1.56
+ Go version:        go1.27.3-X:nodwarf5
+ Git commit:        a82e528901
+ Built:             Tue Oct 20 23:42:57 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+permission denied while trying to connect to the docker API at unix:///var/run/docker.sock

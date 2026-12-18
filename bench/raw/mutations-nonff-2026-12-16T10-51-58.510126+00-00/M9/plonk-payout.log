@@ -1,0 +1,21 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at settle (file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/[eval1]:176:12)
+    at async file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/[eval1]:198:5 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.22.2
+
+exit=1

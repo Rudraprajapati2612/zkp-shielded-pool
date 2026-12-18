@@ -1,0 +1,13 @@
+PASS 8 R1CS c227d08ba9d5111af83abd8407a983ee9604a22fefd9451274ba513080e49b9a WASM ed6f6ec83fb37e55113956e0c9ba63f8ccd562b108a8ab33946525d01019729c
+PASS 12 R1CS 9efc080c021053f27f16757db6f2cd93bb84215ab98631e8300187e0ef2859da WASM 6274e80105fdf10ca463f1d35e9b5acb08964981754c07f72408d6dfd13899cd
+PASS 16 R1CS e2c731cfbf99ed1497af2f006e8bb3dd7eb505e3e09759287eae7976f17df8a1 WASM ceb0f068848bb8d383cba748530ee11775173a9b4bc53c11a04be1522062916f
+PASS 20 R1CS 9d408d1ac2b661867aa8068770dab6147cfae923751f2ade40cd7d3ff4f49216 WASM c05ae3f98cc14bee6c01c6d6f332564dfaa4c6a65fe00ed2c8b4348bdadd607c
+PUBLIC root wire 1 constraint rows (zero-based) [28]
+PUBLIC nullifier wire 2 constraint rows (zero-based) [7]
+PUBLIC outCommitment1 wire 3 constraint rows (zero-based) [32]
+PUBLIC outCommitment2 wire 4 constraint rows (zero-based) [36]
+PUBLIC publicOut wire 5 constraint rows (zero-based) [40, 41, 43]
+PUBLIC recipient wire 6 constraint rows (zero-based) [42, 44, 46]
+PASS square recipient [46]
+PUBLIC poolContext wire 7 constraint rows (zero-based) [47]
+PASS square poolContext [47]

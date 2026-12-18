@@ -1,0 +1,4 @@
+{"backend":"plonk","test":"observer withdrawal","tx":"0x4b9ad3121e0353a2187055fec17e5dd36a6ef25d989c66a758b7da5323cad308","firstIndex":1,"root":"7461963421450963227789811704582034071468584489665412626144749404765027322430","publicOut":"20","result":"passed"}
+OK callback observes committed outputs
+
+exit=0

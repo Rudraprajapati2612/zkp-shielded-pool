@@ -1,0 +1,28 @@
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   Makefile
+	modified:   README.md
+	modified:   artifacts/MANIFEST.json
+	modified:   scripts/circuit_stage.py
+	modified:   test/integration.mjs
+	modified:   test/transact.mjs
+	modified:   test/verification/run-regressions.sh
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	bench/raw/c8-mutant-binding-2026-12-16T10-26-45.401177+00-00.log
+	bench/raw/circomspect-2026-12-16T10-27-24.393050+00-00.log
+	bench/raw/circuit-2026-12-16T10-03-45.908815+00-00/
+	bench/raw/circuit-2026-12-16T10-28-01.149718+00-00/
+	bench/raw/contracts-2026-12-16T09-58-56.513878+00-00/
+	bench/raw/contracts-2026-12-16T10-48-46.569587+00-00/
+	bench/raw/hygiene-20261218T050842Z/
+	bench/raw/integration-2026-12-16T09-58-59.166165+00-00/
+	bench/raw/integration-2026-12-16T10-49-17.034462+00-00/
+	bench/raw/mutations-nonff-2026-12-16T10-51-58.510126+00-00/
+	bench/raw/proving-2026-12-16T10-28-48.990738+00-00/
+	bench/raw/slither-2026-12-16T10-27-24.393050+00-00.log
+
+no changes added to commit (use "git add" and/or "git commit -a")

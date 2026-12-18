@@ -12,7 +12,7 @@ The full npm dependency graph is pinned in `package-lock.json`. With that file p
 
 ## Circuit stage
 
-With the pinned Node environment and dependencies installed, run `make circuit-test`. This command compiles the parameterized relation for each specified depth with optimization disabled, inspects the compiled interface and binding constraints, and exercises witness generation plus independent snarkjs R1CS checks. Run directories under `bench/raw/` retain status, commands, compiler output and test logs. Generated circuit binaries and synthetic witness files stay under `artifacts/build/`.
+With the pinned Node environment and dependencies installed, run `make circuit-test`. This command compiles the parameterized relation for each specified depth with `--O1` optimization, inspects the compiled interface and binding constraints, and exercises witness generation plus independent snarkjs R1CS checks. Run directories under `bench/raw/` retain status, commands, compiler output and test logs. Generated circuit binaries and synthetic witness files stay under `artifacts/build/`.
 
 To emit a deterministic fixture independently, run `node --experimental-strip-types scripts/fixture.ts 8 withdrawal review-seed`. The generator uses a synthetic context and a populated tree for path-direction tests. The one-deposit settlement benchmark uses the deployment-specific context and tree defined in SPEC.md.
 
@@ -32,7 +32,7 @@ The Poseidon contracts use the EVM bytecode generator shipped in circomlibjs 0.1
 
 ## Settlement integration tests
 
-Run `make integration-test` after the circuit and proving stages. The runner compiles the contracts with native solc and creates a fresh Cancun Hardhat network for each backend. It checks the WASM, proving key and generated verifier source against the proving manifest, deploys the corresponding adapter and Poseidon contracts, and generates fresh proofs against the deployed pool address and actual deposit roots. Test cases and transaction hashes appear in each backend's raw log. A passing stage requires both backend suites to complete.
+Run `make integration-test` after the circuit and proving stages. The runner compiles the contracts with native solc and creates a fresh Cancun Hardhat network for each backend. It checks the WASM, proving key and generated verifier source against the proving manifest, deploys the corresponding adapter and Poseidon contracts, and generates fresh proofs against the deployed pool address and actual deposit roots. Test cases and transaction hashes appear in each backend's raw log. A passing stage requires both backend suites to complete. On-chain integration checks cover depths 8 and 20 (with `LastSlotPool` exercising the constructed depth-20 final-slot boundary without a proof), while circuit, proving, verifier ABI, and public-signal binding checks cover all four depths (8, 12, 16, 20).
 
 The tests build Merkle levels independently and compare roots, history, frontier, indices, payout and escrow balances, nullifiers and event arguments. Each expected transaction revert is mined and checked for rollback, an empty receipt log and sender gas accounting. A non-conserving statement is checked at proof generation. Capacity tests fill the smallest tree through deposits. At maximum depth they exercise a real deposit and spend, then use a separate test-only constructor to initialize the final-slot boundary.
 

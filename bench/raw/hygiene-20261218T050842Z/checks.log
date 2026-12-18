@@ -1,0 +1,16 @@
+PASS no production paths staged
+548969 bench/raw/verification-20261216T070719Z/compare2
+162874 package-lock.json
+128375 bench/raw/legacy-a6def43/bench/raw/verification-20261207T052026Z/model-groth16.log
+127462 bench/raw/legacy-a6def43/bench/raw/verification-20261207T052026Z/model-plonk.log
+106131 bench/raw/hygiene-20261218T050842Z/legacy.tsv
+0
+PASS no tracked dependency or proving binaries
+269
+PASS source whitespace
+PASS regression shell syntax
+PASS verification report, proposed fixes and production match verification
+test/verification/run-regressions.sh
+22.22.2
+PASS binding cases 16 rejected single-signal mutations 112
+bench/raw/hygiene-20261218T050842Z/checks.log

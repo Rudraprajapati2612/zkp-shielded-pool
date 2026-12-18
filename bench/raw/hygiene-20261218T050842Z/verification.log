@@ -1,0 +1,22 @@
+/home/rudra2612/ZKP-Paper/verification
+/home/rudra2612/ZKP-Paper/verification a6def43 [verification]
+* verification
+  remotes/origin/HEAD -> origin/verification
+  remotes/origin/main
+  remotes/origin/verification
+origin	/tmp/zkp-verification-iIr1vM (fetch)
+origin	/tmp/zkp-verification-iIr1vM (push)
+a6def43 Record successful circuit acceptance at each depth and refresh toolchain evidence
+1ebdfda Pass snarkjs a logger for invalid witnesses and lock the installed toolchain
+0cee567 Document experimental limitations and link claim ledger to recorded evidence
+On branch verification
+Your branch is up to date with 'origin/verification'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	bench/raw/verification-20261207T052026Z/
+	docs/VERIFICATION_REPORT.md
+	docs/proposed-fixes/
+	test/verification/
+
+nothing added to commit but untracked files present (use "git add" to track)

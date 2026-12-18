@@ -1,0 +1,36 @@
+seed verification-relation-v1
+PASS control accepted
+PASS nonbit index 2 rejected during witness generation
+PASS nonbit index -1 rejected during witness generation
+PASS nonbit index 21888242871839275222246405745257275088548364400416034343698204186575808495616 rejected during witness generation
+PASS wrong sibling 0 rejected during witness generation
+PASS wrong sibling 7 rejected during witness generation
+PASS unrelated path rejected during witness generation
+PASS changed root rejected during witness generation
+PASS empty root rejected during witness generation
+PASS different depth rejected during witness generation
+PASS different key rejected during witness generation
+PASS wrong rho in nullifier rejected during witness generation
+PASS wrong nullifier domain rejected during witness generation
+PASS inValue offset -1 rejected during witness generation
+PASS inValue offset 1 rejected during witness generation
+PASS out1 off by one rejected during witness generation
+PASS inValue boundary 18446744073709551616 rejected during witness generation
+PASS inValue boundary 18446744073709551617 rejected during witness generation
+PASS inValue boundary 21888242871839275222246405745257275088548364400416034343698204186575808495616 rejected during witness generation
+PASS out1Value boundary 18446744073709551616 rejected during witness generation
+PASS out1Value boundary 18446744073709551617 rejected during witness generation
+PASS out1Value boundary 21888242871839275222246405745257275088548364400416034343698204186575808495616 rejected during witness generation
+PASS out2Value boundary 18446744073709551616 rejected during witness generation
+PASS out2Value boundary 18446744073709551617 rejected during witness generation
+PASS out2Value boundary 21888242871839275222246405745257275088548364400416034343698204186575808495616 rejected during witness generation
+PASS publicOut boundary 18446744073709551616 rejected during witness generation
+PASS publicOut boundary 18446744073709551617 rejected during witness generation
+PASS publicOut boundary 21888242871839275222246405745257275088548364400416034343698204186575808495616 rejected during witness generation
+PASS wrapped output sum rejected during witness generation
+PASS all zero amounts accepted
+PASS empty tree with ordinary note rejected during witness generation
+PASS groth16 modified public word 5 verification false
+PASS groth16 modified public word 6 verification false
+PASS plonk modified public word 5 verification false
+PASS plonk modified public word 6 verification false

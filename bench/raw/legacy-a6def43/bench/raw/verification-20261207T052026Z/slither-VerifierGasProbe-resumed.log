@@ -1,0 +1,24 @@
+contracts/VerifierGasProbe.sol analyzed (7 contracts with 102 detectors), 0 result(s) found
+Multiple frameworks detected: solc, Solc-json. Using solc (highest priority). Use --compile-force-framework to override.
+'/tmp/zkp-verification-iIr1vM/.tools/bin/solc --version' running
+'/tmp/zkp-verification-iIr1vM/.tools/bin/solc contracts/VerifierGasProbe.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --allow-paths .,/tmp/zkp-verification-iIr1vM/contracts' running
+Compilation warnings/errors on contracts/VerifierGasProbe.sol:
+Warning: Function state mutability can be restricted to view
+  --> contracts/VerifierGasProbe.sol:11:5:
+   |
+11 |     function groth16(IGroth16Verifier verifier, uint256[2] calldata a, uint256[2][2] calldata b,
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning: Function state mutability can be restricted to view
+  --> contracts/VerifierGasProbe.sol:16:5:
+   |
+16 |     function plonk(IPlonkVerifier verifier, uint256[24] calldata proof, uint256[7] calldata inputs) external {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning: Function state mutability can be restricted to view
+  --> contracts/VerifierGasProbe.sol:20:5:
+   |
+20 |     function throughAdapter(IVerifierAdapter adapter, bytes calldata proof, uint256[7] calldata inputs) external {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+

@@ -1,0 +1,9 @@
+.gitignore:6:*.zkey	probe.zkey
+.gitignore:7:*.ptau	probe.ptau
+.gitignore:15:*.wasm	probe.wasm
+.gitignore:3:node_modules/	node_modules/probe
+PASS production unchanged
+0
+8
+ls: cannot access '/tmp/zkp-verification-clean': No such file or directory
+72

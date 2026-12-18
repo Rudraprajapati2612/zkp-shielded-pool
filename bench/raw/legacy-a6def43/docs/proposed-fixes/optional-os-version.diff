@@ -1,0 +1,11 @@
+--- a/scripts/environment.py
++++ b/scripts/environment.py
+@@ -35,7 +35,7 @@
+         "UTC": datetime.now(timezone.utc).isoformat(),
+         "Git revision at observation": observe("git", "rev-parse", "--verify", "HEAD"),
+         "OS": platform.freedesktop_os_release()["PRETTY_NAME"],
+-        "OS version": platform.freedesktop_os_release()["VERSION_ID"],
++        "OS version": platform.freedesktop_os_release().get("VERSION_ID", "unspecified"),
+         "Kernel": platform.release(), "CPU": cpu["Model name"],
+         "Physical cores": int(cpu["Socket(s)"]) * int(cpu["Core(s) per socket"]),
+         "Logical CPUs": cpu["CPU(s)"], "Affinity CPUs": len(os.sched_getaffinity(0)),

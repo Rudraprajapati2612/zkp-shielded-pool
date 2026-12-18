@@ -34,7 +34,7 @@ def compile_depth(depth, compiler):
     main = directory / "main.circom"
     main.write_text('pragma circom 2.2.2;\ninclude "transact.circom";\n'
                     f'component main {{public [{public}]}} = Transact({depth});\n')
-    run([compiler, main, "-l", "circuits", "-l", "node_modules", "--O0", "--r1cs",
+    run([compiler, main, "-l", "circuits", "-l", "node_modules", "--O1", "--r1cs",
          "--wasm", "--sym", "-o", directory], f"compile-{depth}")
     r1cs = directory / "main.r1cs"
     # R1CS info has separate linear and nonlinear counts in some compiler logs.

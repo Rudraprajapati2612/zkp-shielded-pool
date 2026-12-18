@@ -1,0 +1,31 @@
+seed verification-relation-v1
+PASS control accepted
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Assert Failed|assert|constraint/i. Input:
+
+'Error: Types are not the same in the the key merklePathIndices'
+
+    at async check (file:///tmp/zkp-verification-iIr1vM/test/verification/relation.mjs:16:29)
+    at async file:///tmp/zkp-verification-iIr1vM/test/verification/relation.mjs:21:30 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: Error: Types are not the same in the the key merklePathIndices
+      at qualify_input (/tmp/zkp-verification-iIr1vM/bench/raw/verification-20261207T052026Z/O0/d8/main_js/witness_calculator.js:299:13)
+      at /tmp/zkp-verification-iIr1vM/bench/raw/verification-20261207T052026Z/O0/d8/main_js/witness_calculator.js:314:6
+      at Array.forEach (<anonymous>)
+      at qualify_input (/tmp/zkp-verification-iIr1vM/bench/raw/verification-20261207T052026Z/O0/d8/main_js/witness_calculator.js:312:7)
+      at WitnessCalculator._doCalculateWitness (/tmp/zkp-verification-iIr1vM/bench/raw/verification-20261207T052026Z/O0/d8/main_js/witness_calculator.js:137:2)
+      at WitnessCalculator.calculateWitness (/tmp/zkp-verification-iIr1vM/bench/raw/verification-20261207T052026Z/O0/d8/main_js/witness_calculator.js:179:20)
+      at make (file:///tmp/zkp-verification-iIr1vM/test/verification/relation.mjs:15:22)
+      at waitForActual (node:assert:630:21)
+      at Function.rejects (node:assert:767:31)
+      at check (file:///tmp/zkp-verification-iIr1vM/test/verification/relation.mjs:16:42),
+  expected: /Assert Failed|assert|constraint/i,
+  operator: 'rejects',
+  diff: 'simple'
+}
+
+Node.js v22.22.2

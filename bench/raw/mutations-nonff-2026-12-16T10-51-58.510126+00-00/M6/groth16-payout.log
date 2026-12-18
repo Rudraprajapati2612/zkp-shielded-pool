@@ -1,0 +1,21 @@
+{"backend":"groth16","test":"observer withdrawal","tx":"0xe612dd2082c202aa0e29a031f14061e961a740451653c2e8418b71d3d730616f","firstIndex":1,"root":"7461963421450963227789811704582034071468584489665412626144749404765027322430","publicOut":"20","result":"passed"}
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: callback observes committed outputs
+
+1n !== 3n
+
+    at file:///home/rudra2612/ZKP-Paper/zkp-shielded-pool/[eval1]:201:12 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 1n,
+  expected: 3n,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.22.2
+
+exit=1

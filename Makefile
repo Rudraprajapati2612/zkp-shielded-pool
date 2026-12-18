@@ -28,12 +28,15 @@ prove:
 contracts:
 	PYTHONDONTWRITEBYTECODE=1 python3 scripts/contracts_stage.py
 
-.PHONY: integration-test binding-test
+.PHONY: integration-test binding-test regressions
 binding-test:
 	node test/verification/bindings.mjs
 
 integration-test: binding-test
 	PYTHONDONTWRITEBYTECODE=1 python3 scripts/integration_stage.py
+
+regressions:
+	bash test/verification/run-regressions.sh
 
 .PHONY: bench analyze reproduce native-solc
 bench:

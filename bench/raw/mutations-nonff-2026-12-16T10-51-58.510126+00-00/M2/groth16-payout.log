@@ -1,0 +1,4 @@
+{"backend":"groth16","test":"observer withdrawal","tx":"0x1133cfda7ee4e9a448a52af2314e1e617375a96c2deceb85458661d4a37ae994","firstIndex":1,"root":"7461963421450963227789811704582034071468584489665412626144749404765027322430","publicOut":"20","result":"passed"}
+OK callback observes committed outputs
+
+exit=0

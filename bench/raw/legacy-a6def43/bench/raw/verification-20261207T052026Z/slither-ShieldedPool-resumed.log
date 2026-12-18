@@ -1,0 +1,42 @@
+
+Detector: arbitrary-send-eth
+ShieldedPool.transact(bytes,uint256[7]) (contracts/ShieldedPool.sol#62-87) sends eth to arbitrary user
+	Dangerous calls:
+	- (paid,None) = address(recipient).call{value: amount}() (contracts/ShieldedPool.sol#84)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations
+
+Detector: uninitialized-local
+IncrementalMerkleTree.constructor(uint256,IPoseidonT3).empty (contracts/IncrementalMerkleTree.sol#31) is a local variable never initialized
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#uninitialized-local-variables
+
+Detector: missing-zero-check
+ShieldedPool.transact(bytes,uint256[7]).recipient (contracts/ShieldedPool.sol#69) lacks a zero-check on :
+		- (paid,None) = address(recipient).call{value: amount}() (contracts/ShieldedPool.sol#84)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: calls-loop
+IncrementalMerkleTree.constructor(uint256,IPoseidonT3) (contracts/IncrementalMerkleTree.sol#23-38) has external calls inside a loop: empty = hasher.poseidon((empty,empty)) (contracts/IncrementalMerkleTree.sol#34)
+	Calls stack containing the loop:
+		ShieldedPool.constructor(uint256,IPoseidonT3,IPoseidonT5,IVerifierAdapter)
+IncrementalMerkleTree._append(uint256) (contracts/IncrementalMerkleTree.sol#61-73) has external calls inside a loop: node = nodeHasher.poseidon((node,emptySubtrees[level])) (contracts/IncrementalMerkleTree.sol#67)
+	Calls stack containing the loop:
+		ShieldedPool.deposit(uint256,uint256)
+IncrementalMerkleTree._append(uint256) (contracts/IncrementalMerkleTree.sol#61-73) has external calls inside a loop: node = nodeHasher.poseidon((frontier[level],node)) (contracts/IncrementalMerkleTree.sol#69)
+	Calls stack containing the loop:
+		ShieldedPool.deposit(uint256,uint256)
+IncrementalMerkleTree._append(uint256) (contracts/IncrementalMerkleTree.sol#61-73) has external calls inside a loop: node = nodeHasher.poseidon((node,emptySubtrees[level])) (contracts/IncrementalMerkleTree.sol#67)
+	Calls stack containing the loop:
+		ShieldedPool.transact(bytes,uint256[7])
+IncrementalMerkleTree._append(uint256) (contracts/IncrementalMerkleTree.sol#61-73) has external calls inside a loop: node = nodeHasher.poseidon((frontier[level],node)) (contracts/IncrementalMerkleTree.sol#69)
+	Calls stack containing the loop:
+		ShieldedPool.transact(bytes,uint256[7])
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation/#calls-inside-a-loop
+
+Detector: low-level-calls
+Low level call in ShieldedPool.transact(bytes,uint256[7]) (contracts/ShieldedPool.sol#62-87):
+	- (paid,None) = address(recipient).call{value: amount}() (contracts/ShieldedPool.sol#84)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+contracts/ShieldedPool.sol analyzed (10 contracts with 102 detectors), 9 result(s) found
+Multiple frameworks detected: solc, Solc-json. Using solc (highest priority). Use --compile-force-framework to override.
+'/tmp/zkp-verification-iIr1vM/.tools/bin/solc --version' running
+'/tmp/zkp-verification-iIr1vM/.tools/bin/solc contracts/ShieldedPool.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --allow-paths .,/tmp/zkp-verification-iIr1vM/contracts' running

@@ -1,0 +1,19 @@
+/home/rudra2612/ZKP-Paper/zkp-shielded-pool/.tools/bin/solc --optimize --optimize-runs 200 --evm-version cancun --combined-json abi,bin,hashes contracts/IncrementalMerkleTree.sol contracts/MockERC20.sol contracts/Poseidon.sol contracts/ShieldedPool.sol contracts/VerifierAdapters.sol contracts/VerifierGasProbe.sol
+Warning: Function state mutability can be restricted to view
+  --> contracts/VerifierGasProbe.sol:11:5:
+   |
+11 |     function groth16(IGroth16Verifier verifier, uint256[2] calldata a, uint256[2][2] calldata b,
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning: Function state mutability can be restricted to view
+  --> contracts/VerifierGasProbe.sol:16:5:
+   |
+16 |     function plonk(IPlonkVerifier verifier, uint256[24] calldata proof, uint256[7] calldata inputs) external {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning: Function state mutability can be restricted to view
+  --> contracts/VerifierGasProbe.sol:20:5:
+   |
+20 |     function throughAdapter(IVerifierAdapter adapter, bytes calldata proof, uint256[7] calldata inputs) external {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+

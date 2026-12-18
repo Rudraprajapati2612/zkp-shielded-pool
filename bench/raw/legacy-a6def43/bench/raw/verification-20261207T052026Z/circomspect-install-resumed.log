@@ -1,0 +1,230 @@
+    Updating git repository `https://github.com/trailofbits/circomspect`
+  Installing circomspect v0.9.0 (https://github.com/trailofbits/circomspect#50010b62)
+warning: default toolchain implicitly overridden with `1.100.0-x86_64-unknown-linux-gnu` by environment variable
+  |
+  = help: use `cargo +stable install` if you meant to use the stable toolchain
+  = note: rustup selects the toolchain based on the parent environment and not the environment of the package being installed
+    Updating crates.io index
+warning: package `spin v0.9.8` in Cargo.lock is yanked in registry `crates-io`
+ Downloading crates ...
+  Downloaded bit-vec v0.6.3
+  Downloaded anstream v0.6.14
+  Downloaded anstyle v1.0.7
+  Downloaded anstyle-query v1.1.0
+  Downloaded clap_lex v0.7.1
+  Downloaded bit-set v0.5.3
+  Downloaded cfg-if v1.0.0
+  Downloaded ascii-canvas v3.0.0
+  Downloaded codespan v0.11.1
+  Downloaded crunchy v0.2.2
+  Downloaded darling_macro v0.14.4
+  Downloaded autocfg v1.3.0
+  Downloaded dirs-next v2.0.0
+  Downloaded itoa v1.0.11
+  Downloaded lalrpop-util v0.20.2
+  Downloaded heck v0.4.1
+  Downloaded is-terminal v0.4.12
+  Downloaded precomputed-hash v0.1.1
+  Downloaded dirs-sys-next v0.1.2
+  Downloaded is_terminal_polyfill v1.70.0
+  Downloaded thiserror-impl v1.0.61
+  Downloaded phf_shared v0.10.0
+  Downloaded rustc-hex v2.1.0
+  Downloaded schemafy_core v0.6.0
+  Downloaded utf8parse v0.2.2
+  Downloaded new_debug_unreachable v1.0.6
+  Downloaded pretty_env_logger v0.5.0
+  Downloaded same-file v1.0.6
+  Downloaded strsim v0.10.0
+  Downloaded strum v0.25.0
+  Downloaded pico-args v0.5.0
+  Downloaded schemafy_lib v0.6.0
+  Downloaded colorchoice v1.0.1
+  Downloaded equivalent v1.0.1
+  Downloaded derive_builder_macro v0.12.0
+  Downloaded anstyle-parse v0.2.4
+  Downloaded darling v0.14.4
+  Downloaded derive_builder_core v0.12.0
+  Downloaded ena v0.14.3
+  Downloaded unicode-xid v0.2.4
+  Downloaded ppv-lite86 v0.2.17
+  Downloaded rustversion v1.0.17
+  Downloaded string_cache v0.8.7
+  Downloaded walkdir v2.5.0
+  Downloaded thiserror v1.0.61
+  Downloaded strum_macros v0.24.3
+  Downloaded quote v1.0.36
+  Downloaded tiny-keccak v2.0.2
+  Downloaded parking_lot_core v0.9.10
+  Downloaded clap_derive v4.5.5
+  Downloaded humantime v2.1.0
+  Downloaded lock_api v0.4.12
+  Downloaded anyhow v1.0.86
+  Downloaded derive_builder v0.12.0
+  Downloaded log v0.4.21
+  Downloaded parking_lot v0.12.3
+  Downloaded smallvec v1.13.2
+  Downloaded unicode-ident v1.0.12
+  Downloaded serde-sarif v0.4.2
+  Downloaded ryu v1.0.18
+  Downloaded term v0.7.0
+  Downloaded codespan-reporting v0.11.1
+  Downloaded getrandom v0.2.15
+  Downloaded either v1.12.0
+  Downloaded env_logger v0.10.2
+  Downloaded darling_core v0.14.4
+  Downloaded once_cell v1.19.0
+  Downloaded proc-macro2 v1.0.86
+  Downloaded serde_derive v1.0.203
+  Downloaded prettyplease v0.2.20
+  Downloaded clap v4.5.7
+  Downloaded indexmap v2.2.6
+  Downloaded serde v1.0.203
+  Downloaded memchr v2.7.4
+  Downloaded libm v0.2.8
+  Downloaded itertools v0.11.0
+  Downloaded num-bigint-dig v0.8.4
+  Downloaded clap_builder v4.5.7
+  Downloaded serde_json v1.0.117
+  Downloaded aho-corasick v1.1.3
+  Downloaded lalrpop v0.20.2
+  Downloaded regex v1.10.5
+  Downloaded syn v2.0.67
+  Downloaded regex-syntax v0.8.4
+  Downloaded unicode-width v0.1.13
+  Downloaded regex-automata v0.4.7
+  Downloaded libc v0.2.155
+   Compiling libc v0.2.155
+   Compiling proc-macro2 v1.0.86
+   Compiling unicode-ident v1.0.12
+   Compiling autocfg v1.3.0
+   Compiling serde v1.0.203
+   Compiling cfg-if v1.0.0
+   Compiling syn v1.0.109
+   Compiling memchr v2.7.4
+   Compiling regex-syntax v0.8.4
+   Compiling parking_lot_core v0.9.10
+   Compiling fnv v1.0.7
+   Compiling spin v0.9.8
+   Compiling crunchy v0.2.2
+   Compiling num-traits v0.2.19
+   Compiling lock_api v0.4.12
+   Compiling lazy_static v1.5.0
+   Compiling libm v0.2.8
+   Compiling serde_json v1.0.117
+   Compiling num-bigint-dig v0.8.4
+   Compiling tiny-keccak v2.0.2
+   Compiling strsim v0.10.0
+   Compiling ident_case v1.0.1
+   Compiling anyhow v1.0.86
+   Compiling quote v1.0.36
+   Compiling smallvec v1.13.2
+   Compiling ryu v1.0.18
+   Compiling itoa v1.0.11
+   Compiling syn v2.0.67
+   Compiling aho-corasick v1.1.3
+   Compiling getrandom v0.2.15
+   Compiling dirs-sys-next v0.1.2
+   Compiling scopeguard v1.2.0
+   Compiling prettyplease v0.2.20
+   Compiling regex-automata v0.4.7
+   Compiling rand_core v0.6.4
+   Compiling dirs-next v2.0.0
+   Compiling uriparse v0.6.4
+   Compiling equivalent v1.0.1
+   Compiling termcolor v1.4.1
+   Compiling rustversion v1.0.17
+   Compiling siphasher v0.3.11
+   Compiling log v0.4.21
+   Compiling hashbrown v0.14.5
+   Compiling ppv-lite86 v0.2.17
+   Compiling indexmap v2.2.6
+   Compiling rand_chacha v0.3.1
+   Compiling regex v1.10.5
+   Compiling serde_derive v1.0.203
+   Compiling darling_core v0.14.4
+   Compiling Inflector v0.11.4
+   Compiling phf_shared v0.10.0
+   Compiling num-integer v0.1.46
+   Compiling term v0.7.0
+   Compiling parking_lot v0.12.3
+   Compiling once_cell v1.19.0
+   Compiling precomputed-hash v0.1.1
+   Compiling new_debug_unreachable v1.0.6
+   Compiling same-file v1.0.6
+   Compiling thiserror v1.0.61
+   Compiling either v1.12.0
+   Compiling bit-vec v0.6.3
+   Compiling fixedbitset v0.4.2
+   Compiling darling_macro v0.14.4
+   Compiling petgraph v0.6.5
+   Compiling bit-set v0.5.3
+   Compiling ena v0.14.3
+   Compiling darling v0.14.4
+   Compiling derive_builder_core v0.12.0
+   Compiling itertools v0.11.0
+   Compiling derive_builder_macro v0.12.0
+   Compiling walkdir v2.5.0
+   Compiling string_cache v0.8.7
+   Compiling ascii-canvas v3.0.0
+   Compiling num-iter v0.1.45
+   Compiling thiserror-impl v1.0.61
+   Compiling rand v0.8.5
+   Compiling lalrpop-util v0.20.2
+   Compiling unicode-xid v0.2.4
+   Compiling byteorder v1.5.0
+   Compiling heck v0.4.1
+   Compiling unicode-width v0.1.13
+   Compiling pico-args v0.5.0
+   Compiling lalrpop v0.20.2
+   Compiling strum_macros v0.24.3
+   Compiling codespan-reporting v0.11.1
+   Compiling schemafy_core v0.6.0
+   Compiling schemafy_lib v0.6.0
+   Compiling derive_builder v0.12.0
+   Compiling rustc-hex v2.1.0
+   Compiling strum v0.25.0
+   Compiling utf8parse v0.2.2
+   Compiling serde-sarif v0.4.2
+   Compiling anstyle-parse v0.2.4
+   Compiling circomspect-circom-algebra v2.0.2 (/home/rudra2612/.cargo/git/checkouts/circomspect-16594e7667000191/50010b6/circom_algebra)
+   Compiling codespan v0.11.1
+   Compiling atty v0.2.14
+   Compiling colorchoice v1.0.1
+   Compiling is_terminal_polyfill v1.70.0
+   Compiling anstyle v1.0.7
+   Compiling anstyle-query v1.1.0
+   Compiling is-terminal v0.4.12
+   Compiling humantime v2.1.0
+   Compiling anstream v0.6.14
+   Compiling clap_lex v0.7.1
+   Compiling strsim v0.11.1
+   Compiling heck v0.5.0
+   Compiling clap_derive v4.5.5
+   Compiling clap_builder v4.5.7
+   Compiling env_logger v0.10.2
+   Compiling pretty_env_logger v0.5.0
+   Compiling circomspect-program-structure v2.1.4 (/home/rudra2612/.cargo/git/checkouts/circomspect-16594e7667000191/50010b6/program_structure)
+   Compiling clap v4.5.7
+   Compiling circomspect-parser v2.2.0 (/home/rudra2612/.cargo/git/checkouts/circomspect-16594e7667000191/50010b6/parser)
+warning: unused return value of `finish` that must be used
+   --> program_structure/src/intermediate_representation/ir.rs:106:9
+    |
+106 |         state.finish();
+    |         ^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_must_use)]` (part of `#[warn(unused)]`) on by default
+help: use `let _ = ...` to ignore the resulting value
+    |
+106 |         let _ = state.finish();
+    |         +++++++
+
+warning: `circomspect-program-structure` (lib) generated 1 warning
+   Compiling circomspect-program-analysis v0.8.2 (/home/rudra2612/.cargo/git/checkouts/circomspect-16594e7667000191/50010b6/program_analysis)
+   Compiling circomspect v0.9.0 (/home/rudra2612/.cargo/git/checkouts/circomspect-16594e7667000191/50010b6/cli)
+    Finished `release` profile [optimized] target(s) in 4m 00s
+warning: the following packages contain code that will be rejected by a future version of Rust: num-bigint-dig v0.8.4
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+  Installing /home/rudra2612/ZKP-Paper/verification/.tools/static/bin/circomspect
+   Installed package `circomspect v0.9.0 (https://github.com/trailofbits/circomspect#50010b62)` (executable `circomspect`)
+warning: be sure to add `/home/rudra2612/ZKP-Paper/verification/.tools/static/bin` to your PATH to be able to run the installed binaries

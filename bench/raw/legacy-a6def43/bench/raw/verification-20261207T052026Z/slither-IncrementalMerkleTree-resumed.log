@@ -1,0 +1,14 @@
+
+Detector: uninitialized-local
+IncrementalMerkleTree.constructor(uint256,IPoseidonT3).empty (contracts/IncrementalMerkleTree.sol#31) is a local variable never initialized
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#uninitialized-local-variables
+
+Detector: dead-code
+IncrementalMerkleTree._append(uint256) (contracts/IncrementalMerkleTree.sol#61-73) is never used and should be removed
+IncrementalMerkleTree._publish(uint256) (contracts/IncrementalMerkleTree.sol#75-79) is never used and should be removed
+IncrementalMerkleTree._requireSpace(uint256) (contracts/IncrementalMerkleTree.sol#55-57) is never used and should be removed
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dead-code
+contracts/IncrementalMerkleTree.sol analyzed (3 contracts with 102 detectors), 4 result(s) found
+Multiple frameworks detected: solc, Solc-json. Using solc (highest priority). Use --compile-force-framework to override.
+'/tmp/zkp-verification-iIr1vM/.tools/bin/solc --version' running
+'/tmp/zkp-verification-iIr1vM/.tools/bin/solc contracts/IncrementalMerkleTree.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --allow-paths .,/tmp/zkp-verification-iIr1vM/contracts' running

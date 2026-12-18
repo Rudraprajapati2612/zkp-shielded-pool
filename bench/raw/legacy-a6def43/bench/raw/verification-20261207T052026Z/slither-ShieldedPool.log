@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 1011, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rudra2612/.solc-select/artifacts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/rudra2612/ZKP-Paper/verification/.tools/verify-python/bin/slither", line 3, in <module>
+    from slither.__main__ import main
+  File "/home/rudra2612/ZKP-Paper/verification/.tools/verify-python/lib/python3.14/site-packages/slither/__init__.py", line 5, in <module>
+    from .slither import Slither
+  File "/home/rudra2612/ZKP-Paper/verification/.tools/verify-python/lib/python3.14/site-packages/slither/slither.py", line 3, in <module>
+    from crytic_compile import CryticCompile, InvalidCompilation
+  File "/home/rudra2612/ZKP-Paper/verification/.tools/verify-python/lib/python3.14/site-packages/crytic_compile/__init__.py", line 15, in <module>
+    from .compilation_unit import CompilationUnit
+  File "/home/rudra2612/ZKP-Paper/verification/.tools/verify-python/lib/python3.14/site-packages/crytic_compile/compilation_unit.py", line 14, in <module>
+    from crytic_compile.compiler.compiler import CompilerVersion
+  File "/home/rudra2612/ZKP-Paper/verification/.tools/verify-python/lib/python3.14/site-packages/crytic_compile/compiler/compiler.py", line 5, in <module>
+    from solc_select.solc_select import install_artifacts, installed_versions
+  File "/home/rudra2612/ZKP-Paper/verification/.tools/verify-python/lib/python3.14/site-packages/solc_select/solc_select.py", line 38, in <module>
+    Path.mkdir(ARTIFACTS_DIR, parents=True, exist_ok=True)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 1015, in mkdir
+    self.parent.mkdir(parents=True, exist_ok=True)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 1011, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system: '/home/rudra2612/.solc-select'

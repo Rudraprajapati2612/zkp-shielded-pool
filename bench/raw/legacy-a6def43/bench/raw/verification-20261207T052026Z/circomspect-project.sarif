@@ -1,0 +1,516 @@
+{
+  "runs": [
+    {
+      "results": [
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element arithmetic here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 23,
+                  "endLine": 25,
+                  "startColumn": 18,
+                  "startLine": 25
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Field element arithmetic could overflow, which may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0004"
+          },
+          "ruleId": "CS0004"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element arithmetic here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 38,
+                  "endLine": 30,
+                  "startColumn": 9,
+                  "startLine": 30
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Field element arithmetic could overflow, which may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0004"
+          },
+          "ruleId": "CS0004"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element arithmetic here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 60,
+                  "endLine": 32,
+                  "startColumn": 23,
+                  "startLine": 32
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Field element arithmetic could overflow, which may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0004"
+          },
+          "ruleId": "CS0004"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element arithmetic here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 53,
+                  "endLine": 34,
+                  "startColumn": 33,
+                  "startLine": 34
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Field element arithmetic could overflow, which may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0004"
+          },
+          "ruleId": "CS0004"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element arithmetic here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 56,
+                  "endLine": 35,
+                  "startColumn": 33,
+                  "startLine": 35
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Field element arithmetic could overflow, which may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0004"
+          },
+          "ruleId": "CS0004"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element arithmetic here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 20,
+                  "endLine": 36,
+                  "startColumn": 15,
+                  "startLine": 36
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Field element arithmetic could overflow, which may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0004"
+          },
+          "ruleId": "CS0004"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element arithmetic here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 31,
+                  "endLine": 29,
+                  "startColumn": 28,
+                  "startLine": 29
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Field element arithmetic could overflow, which may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0004"
+          },
+          "ruleId": "CS0004"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element comparison here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 26,
+                  "endLine": 29,
+                  "startColumn": 21,
+                  "startLine": 29
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Comparisons with field elements greater than `p/2` may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0003"
+          },
+          "ruleId": "CS0003"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element arithmetic here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 31,
+                  "endLine": 80,
+                  "startColumn": 28,
+                  "startLine": 80
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Field element arithmetic could overflow, which may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0004"
+          },
+          "ruleId": "CS0004"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element arithmetic here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 50,
+                  "endLine": 105,
+                  "startColumn": 17,
+                  "startLine": 105
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Field element arithmetic could overflow, which may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0004"
+          },
+          "ruleId": "CS0004"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element arithmetic here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 53,
+                  "endLine": 117,
+                  "startColumn": 32,
+                  "startLine": 117
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Field element arithmetic could overflow, which may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0004"
+          },
+          "ruleId": "CS0004"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element arithmetic here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 55,
+                  "endLine": 118,
+                  "startColumn": 30,
+                  "startLine": 118
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Field element arithmetic could overflow, which may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0004"
+          },
+          "ruleId": "CS0004"
+        },
+        {
+          "level": "note",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "Field element comparison here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 26,
+                  "endLine": 80,
+                  "startColumn": 21,
+                  "startLine": 80
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Comparisons with field elements greater than `p/2` may produce unexpected results."
+          },
+          "relatedLocations": [],
+          "rule": {
+            "id": "CS0003"
+          },
+          "ruleId": "CS0003"
+        },
+        {
+          "level": "warning",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "The intermediate signal `recipientSquare` is declared here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 53,
+                  "endLine": 117,
+                  "startColumn": 5,
+                  "startLine": 117
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Intermediate signals should typically occur in at least two separate constraints."
+          },
+          "relatedLocations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "The intermediate signal `recipientSquare` is constrained here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 53,
+                  "endLine": 117,
+                  "startColumn": 5,
+                  "startLine": 117
+                }
+              }
+            }
+          ],
+          "rule": {
+            "id": "CS0017"
+          },
+          "ruleId": "CS0017"
+        },
+        {
+          "level": "warning",
+          "locations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "The intermediate signal `contextSquare` is declared here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 55,
+                  "endLine": 118,
+                  "startColumn": 5,
+                  "startLine": 118
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Intermediate signals should typically occur in at least two separate constraints."
+          },
+          "relatedLocations": [
+            {
+              "id": 0,
+              "message": {
+                "text": "The intermediate signal `contextSquare` is constrained here."
+              },
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///tmp/zkp-verification-iIr1vM/circuits/transact.circom"
+                },
+                "region": {
+                  "endColumn": 55,
+                  "endLine": 118,
+                  "startColumn": 5,
+                  "startLine": 118
+                }
+              }
+            }
+          ],
+          "rule": {
+            "id": "CS0017"
+          },
+          "ruleId": "CS0017"
+        }
+      ],
+      "tool": {
+        "driver": {
+          "downloadUri": "https://github.com/trailofbits/circomspect",
+          "name": "Circomspect",
+          "organization": "Trail of Bits",
+          "rules": [
+            {
+              "id": "CS0004",
+              "name": "field-element-arithmetic"
+            },
+            {
+              "id": "CS0017",
+              "name": "under-constrained-signal"
+            },
+            {
+              "id": "CS0003",
+              "name": "field-element-comparison"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "version": "2.1.0"
+}

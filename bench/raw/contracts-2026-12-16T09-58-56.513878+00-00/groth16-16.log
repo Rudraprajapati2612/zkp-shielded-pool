@@ -1,0 +1,1 @@
+/home/rudra2612/ZKP-Paper/zkp-shielded-pool/.tools/bin/solc --optimize --optimize-runs 200 --evm-version cancun --combined-json abi,bin,hashes artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/16/groth16/Verifier.sol

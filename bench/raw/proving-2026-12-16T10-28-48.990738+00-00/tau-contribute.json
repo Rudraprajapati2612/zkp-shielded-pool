@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "node_modules/.bin/snarkjs",
+    "powersoftau",
+    "contribute",
+    "artifacts/build/proving-2026-12-16T10-28-48.990738+00-00/dev-initial.ptau",
+    "artifacts/build/proving-2026-12-16T10-28-48.990738+00-00/dev-contributed.ptau",
+    "--name=DEV-ONLY",
+    "-e=public-synthetic-benchmark"
+  ],
+  "returncode": 0,
+  "wall_ns": 44527996233
+}

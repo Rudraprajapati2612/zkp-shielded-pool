@@ -1,0 +1,96 @@
+$ .tools/bin/circom /tmp/c8-mutant/main.circom -l circuits -l node_modules --O1 --r1cs --wasm --sym -o /tmp/c8-mutant
+[32mtemplate instances[0m: 219
+non-linear constraints: 3789
+linear constraints: 4137
+public inputs: 7
+private inputs: 25
+public outputs: 0
+wires: 7940
+labels: 11849
+[32mWritten successfully:[0m /tmp/c8-mutant/main.r1cs
+[32mWritten successfully:[0m /tmp/c8-mutant/main.sym
+[32mWritten successfully:[0m /tmp/c8-mutant/main_js/main.wasm
+[32mEverything went okay[0m
+exit=0
+
+$ node_modules/.bin/snarkjs wtns calculate /tmp/c8-mutant/main_js/main.wasm /tmp/c8-mutant/withdrawal.json /tmp/c8-mutant/withdrawal.wtns
+exit=0
+
+$ node_modules/.bin/snarkjs wtns check /tmp/c8-mutant/main.r1cs /tmp/c8-mutant/withdrawal.wtns
+[32;22m[INFO]  [39;1msnarkJS[0m: WITNESS CHECKING STARTED
+[32;22m[INFO]  [39;1msnarkJS[0m: > Reading r1cs file
+[32;22m[INFO]  [39;1msnarkJS[0m: > Reading witness file
+[32;22m[INFO]  [39;1msnarkJS[0m: ----------------------------
+[32;22m[INFO]  [39;1msnarkJS[0m:   WITNESS CHECK
+[32;22m[INFO]  [39;1msnarkJS[0m:   Curve:          bn128
+[32;22m[INFO]  [39;1msnarkJS[0m:   Vars (wires):   7940
+[32;22m[INFO]  [39;1msnarkJS[0m:   Outputs:        0
+[32;22m[INFO]  [39;1msnarkJS[0m:   Public Inputs:  7
+[32;22m[INFO]  [39;1msnarkJS[0m:   Private Inputs: 25
+[32;22m[INFO]  [39;1msnarkJS[0m:   Labels:         11849
+[32;22m[INFO]  [39;1msnarkJS[0m:   Constraints:    7926
+[32;22m[INFO]  [39;1msnarkJS[0m:   Custom Gates:   false
+[32;22m[INFO]  [39;1msnarkJS[0m: ----------------------------
+[32;22m[INFO]  [39;1msnarkJS[0m: > Checking witness correctness
+[32;22m[INFO]  [39;1msnarkJS[0m: WITNESS IS CORRECT
+[32;22m[INFO]  [39;1msnarkJS[0m: WITNESS CHECKING FINISHED SUCCESSFULLY
+exit=0
+
+$ node_modules/.bin/snarkjs groth16 setup /tmp/c8-mutant/main.r1cs artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/shared.ptau /tmp/c8-mutant/g_init.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading tauG2
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading alphatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading betatauG1
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit hash: 
+		2bf85bc8 0b54c03c 0498af9e 72d1f99e
+		ff82f727 c543ad34 61fbc37f f3480f1b
+		65ea58bf 1c9a60c2 07e338ff 2d4e0d86
+		807cd8d2 34c4d2f2 f98fc3fc 4fe2e4e1
+exit=0
+
+$ node_modules/.bin/snarkjs zkey contribute /tmp/c8-mutant/g_init.zkey /tmp/c8-mutant/g_final.zkey --name=DEV-ONLY -e=c8-test
+[32;22m[INFO]  [39;1msnarkJS[0m: Circuit Hash: 
+		2bf85bc8 0b54c03c 0498af9e 72d1f99e
+		ff82f727 c543ad34 61fbc37f f3480f1b
+		65ea58bf 1c9a60c2 07e338ff 2d4e0d86
+		807cd8d2 34c4d2f2 f98fc3fc 4fe2e4e1
+[32;22m[INFO]  [39;1msnarkJS[0m: Contribution Hash: 
+		39fd57b5 7953a1b2 f942b84d 726b0af3
+		6e5fbb3a 79beb352 82ef563c 2811d555
+		60a0ff34 bb0f26f6 2876c2b1 a34aa385
+		e41db26e 91747e9f 68ea1d4f 07e6bbe8
+exit=0
+
+$ node_modules/.bin/snarkjs zkey export verificationkey /tmp/c8-mutant/g_final.zkey /tmp/c8-mutant/g_vk.json
+[32;22m[INFO]  [39;1msnarkJS[0m: EXPORT VERIFICATION KEY STARTED
+[32;22m[INFO]  [39;1msnarkJS[0m: > Detected protocol: groth16
+[32;22m[INFO]  [39;1msnarkJS[0m: EXPORT VERIFICATION KEY FINISHED
+exit=0
+
+$ node_modules/.bin/snarkjs groth16 prove /tmp/c8-mutant/g_final.zkey /tmp/c8-mutant/withdrawal.wtns /tmp/c8-mutant/g_proof.json /tmp/c8-mutant/g_pub.json
+exit=0
+
+$ node test/proof-signals.mjs groth16 /tmp/c8-mutant/withdrawal.json /tmp/c8-mutant/g_pub.json /tmp/c8-mutant/g_vk.json /tmp/c8-mutant/g_proof.json
+{"backend":"groth16","verified":true,"order":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"],"rejectedMutations":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"],"finiteIC":7}
+exit=0
+
+$ node_modules/.bin/snarkjs plonk setup /tmp/c8-mutant/main.r1cs artifacts/build/proving-2026-12-07T04-12-05.744902+00-00/shared.ptau /tmp/c8-mutant/p_final.zkey
+[32;22m[INFO]  [39;1msnarkJS[0m: Reading r1cs
+[32;22m[INFO]  [39;1msnarkJS[0m: Plonk constraints: 10093
+[32;22m[INFO]  [39;1msnarkJS[0m: Setup Finished
+exit=0
+
+$ node_modules/.bin/snarkjs zkey export verificationkey /tmp/c8-mutant/p_final.zkey /tmp/c8-mutant/p_vk.json
+[32;22m[INFO]  [39;1msnarkJS[0m: EXPORT VERIFICATION KEY STARTED
+[32;22m[INFO]  [39;1msnarkJS[0m: > Detected protocol: plonk
+[32;22m[INFO]  [39;1msnarkJS[0m: EXPORT VERIFICATION KEY FINISHED
+exit=0
+
+$ node_modules/.bin/snarkjs plonk prove /tmp/c8-mutant/p_final.zkey /tmp/c8-mutant/withdrawal.wtns /tmp/c8-mutant/p_proof.json /tmp/c8-mutant/p_pub.json
+exit=0
+
+$ node test/proof-signals.mjs plonk /tmp/c8-mutant/withdrawal.json /tmp/c8-mutant/p_pub.json /tmp/c8-mutant/p_vk.json /tmp/c8-mutant/p_proof.json
+{"backend":"plonk","verified":true,"order":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"],"rejectedMutations":["root","nullifier","outCommitment1","outCommitment2","publicOut","recipient","poolContext"]}
+exit=0
+

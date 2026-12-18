@@ -1,0 +1,59 @@
+3451096	bench/raw/verification-20261207T052026Z/O2/d20/main.r1cs
+2929003	bench/raw/verification-20261207T052026Z/O0/d20/main_js/main.wasm
+2880093	bench/raw/verification-20261207T052026Z/O1/d20/main_js/main.wasm
+2826411	bench/raw/verification-20261207T052026Z/O2/d20/main_js/main.wasm
+2804868	bench/raw/verification-20261207T052026Z/O0/d8/main_js/main.wasm
+2788840	bench/raw/verification-20261207T052026Z/O1/d8/main_js/main.wasm
+2772006	bench/raw/verification-20261207T052026Z/O0/fixed/main_js/main.wasm
+2771656	bench/raw/verification-20261207T052026Z/O2/d8/main_js/main.wasm
+2764211	bench/raw/verification-20261207T052026Z/O1/fixed/main_js/main.wasm
+2756179	bench/raw/verification-20261207T052026Z/O2/fixed/main_js/main.wasm
+2563468	bench/raw/verification-20261207T052026Z/O0/d20/main.r1cs
+2074024	bench/raw/verification-20261207T052026Z/O2/d8/main.r1cs
+2003317	bench/raw/verification-20261207T052026Z/O0/note/main_js/main.wasm
+2002450	bench/raw/verification-20261207T052026Z/O0/hash4/main_js/main.wasm
+2001545	bench/raw/verification-20261207T052026Z/O1/note/main_js/main.wasm
+2000699	bench/raw/verification-20261207T052026Z/O1/hash4/main_js/main.wasm
+1999729	bench/raw/verification-20261207T052026Z/O2/note/main_js/main.wasm
+1998895	bench/raw/verification-20261207T052026Z/O2/hash4/main_js/main.wasm
+1926472	bench/raw/verification-20261207T052026Z/O1/d20/main.r1cs
+1836556	bench/raw/verification-20261207T052026Z/O0/hash3/main_js/main.wasm
+docs/VERIFICATION_REPORT.md
+docs/proposed-fixes/modified-proof-reason.diff
+docs/proposed-fixes/optional-os-version.diff
+test/verification/build-evidence.py
+test/verification/counts.py
+test/verification/coverage.mjs
+test/verification/encoding-body.js
+test/verification/encoding.py
+test/verification/hash-tree.mjs
+test/verification/relation.mjs
+test/verification/report.py
+test/verification/run-extra.py
+test/verification/stateful-body.js
+test/verification/triage.py
+.cache
+.cache/circomspect-target
+.cache/circomspect-target/release
+.cache/clean-target
+.cache/clean-target/release
+.cache/independent-build
+.cache/independent-build/build
+.tools
+.tools/verify-python
+.tools/verify-python/include
+.tools/verify-python/lib
+.tools/verify-python/bin
+.tools/picus
+.tools/picus/.git
+.tools/picus/.github
+.tools/picus/benchmarks
+.tools/picus/changelogs
+.tools/picus/circom-parser
+.tools/picus/logs
+.tools/picus/picus
+.tools/picus/resources
+.tools/picus/scripts
+.tools/picus/solvers
+.tools/picus/tests
+.tools/static

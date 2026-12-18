@@ -1,0 +1,11 @@
+--- a/test/integration.mjs
++++ b/test/integration.mjs
+@@ -215,7 +215,7 @@
+     assert.notEqual(await pool.poolContext(),input.poolContext);
+     await rejectSpend('valid proof replayed at another pool',transfer,'WrongContext');
+     pool = originalPool;
+-    await rejectSpend('modified proof',{...transfer,bytes:'0x'+'00'.repeat((transfer.bytes.length-2)/2)});
++    await rejectSpend('modified proof',{...transfer,bytes:'0x'+'00'.repeat((transfer.bytes.length-2)/2)},'InvalidProof');
+     await rejectSpend('modified output commitment',change(transfer,2,(transfer.signals[2]+1n)%Q),'InvalidProof');
+     // The proof is complete before this unrelated deposit advances the tree.
+     await deposit(note(1n));

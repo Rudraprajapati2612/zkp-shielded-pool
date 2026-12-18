@@ -1,0 +1,100 @@
+| Section | Items checked (counting unit) | PASS | FAIL | UNVERIFIED |
+|---|---|---|---|---|
+| A | Named suite observations, both backends | 52 | 0 | 0 |
+| B | Template and optimization compile combinations | 36 | 0 | 0 |
+| C | Three static analyzers, instrumented coverage, uniqueness analyzer | 3 | 0 | 2 |
+| D | Concrete assertions plus two universal claims | 35 | 0 | 2 |
+| E | Three hash arities × 206 vectors | 618 | 0 | 0 |
+| F | Distinct completed model sequences, both backends | 267 | 0 | 133 |
+| G | Requested mutant executions | 0 | 0 | 21 |
+| H | Eight file comparisons, inventory screen, clean proof pipeline, portability fixture | 9 | 1 | 1 |
+| I | Limits and assumptions | — | — | — |
+
+Findings
+
+- **Low V-01 — Environment capture can stop every stage on an OS without VERSION_ID.** In `scripts/environment.py:38` the optional key is indexed directly. Calling `metadata()` with OS metadata containing only PRETTY_NAME and ID produced `KeyError: 'VERSION_ID'`. See `os-release.log`. Proposed fix: [optional-os-version.diff](proposed-fixes/optional-os-version.diff).
+- **Low V-02 — The modified-proof integration check accepts any CALL_EXCEPTION.** At `test/integration.mjs:218` the expected selector is omitted. Line 150 permits any selector in that case. The mined transaction still checks receipt status, empty logs and rollback. The test alone cannot identify which component rejected the proof. See `inventory.log`; proposed test change in [modified-proof-reason.diff](proposed-fixes/modified-proof-reason.diff).
+- **Info V-03 — Depth coverage differs between circuit and EVM tests.** `test/integration.mjs:190,257,262` selects 8 and 20. The suite recorded 24 named observations at 8 and two at 20 per backend. Report 12 and 16 as circuit/proving depths. No code change proposed.
+- **Info V-04 — Withdrawals require two free tree slots.** `contracts/ShieldedPool.sol:74` reserves two slots before proof verification even for a payout. The depth-8 suite reported `one free slot rejects two outputs` and `full tree rejects deposit`. This limits liveness as the tree fills. Documented in the project's limitations. No contract change proposed.
+
+Mutation matrix
+
+| ID | File and line | Requested change | Observed failing tests | Result |
+|---|---|---|---|---|
+| M1 | ShieldedPool.sol:73 | Remove nullifier reuse check | — | UNVERIFIED |
+| M2 | ShieldedPool.sol:71 | Remove root membership check | — | UNVERIFIED |
+| M3 | ShieldedPool.sol:64 | Remove public field bound | — | UNVERIFIED |
+| M4 | ShieldedPool.sol:75 | Omit recipient at verifier boundary | — | UNVERIFIED |
+| M5 | ShieldedPool.sol:75 | Reorder public signals | — | UNVERIFIED |
+| M6 | ShieldedPool.sol:77–85 | Move payout before effects | — | UNVERIFIED |
+| M7 | ShieldedPool.sol:40,51,62 | Remove shared guard | — | UNVERIFIED |
+| M8 | ShieldedPool.sol:79–80 | Omit one output | — | UNVERIFIED |
+| M9 | ShieldedPool.sol:77 | Omit spent write | — | UNVERIFIED |
+| M10 | IncrementalMerkleTree.sol:48 | Alter ring search boundary | — | UNVERIFIED |
+| M11 | ShieldedPool.sol:70 | Omit context check | — | UNVERIFIED |
+| M12 | ShieldedPool.sol:51–55 | Accept caller commitment | — | UNVERIFIED |
+| C1 | transact.circom:105 | Remove value conservation | — | UNVERIFIED |
+| C2 | transact.circom:98,102 | Drop first output range | — | UNVERIFIED |
+| C3 | transact.circom:97,101 | Drop input range | — | UNVERIFIED |
+| C4 | transact.circom:30 | Drop branch booleanity | — | UNVERIFIED |
+| C5 | transact.circom:72 | Drop nullifier equality | — | UNVERIFIED |
+| C6 | transact.circom:65–67,76 | Drop owner key derivation | — | UNVERIFIED |
+| C7 | transact.circom:66 | Change domain | — | UNVERIFIED |
+| C8 | transact.circom:117 | Drop recipient square | — | UNVERIFIED |
+| C9 | transact.circom:84 | Drop root equality | — | UNVERIFIED |
+
+Integration inventory (make integration-test)
+
+| Integration test | Depth | Groth16 | PLONK |
+|---|---|---|---|
+| public deposit | 8 | passed | passed |
+| unknown root | 8 | passed | passed |
+| noncanonical word 0 | 8 | passed | passed |
+| noncanonical word 1 | 8 | passed | passed |
+| noncanonical word 2 | 8 | passed | passed |
+| noncanonical word 3 | 8 | passed | passed |
+| noncanonical word 4 | 8 | passed | passed |
+| noncanonical word 5 | 8 | passed | passed |
+| noncanonical word 6 | 8 | passed | passed |
+| foreign pool context | 8 | passed | passed |
+| unexpected transfer recipient | 8 | passed | passed |
+| valid proof replayed at another pool | 8 | passed | passed |
+| modified proof | 8 | passed | passed |
+| modified output commitment | 8 | passed | passed |
+| internal transfer after concurrent deposit | 8 | passed | passed |
+| double spend | 8 | passed | passed |
+| swapped withdrawal recipient | 8 | passed | passed |
+| excess payout rejected during proving | 8 | passed | passed |
+| failed ETH payout rolls back effects | 8 | passed | passed |
+| withdrawal to public recipient | 8 | passed | passed |
+| single guarded callback payout | 8 | passed | passed |
+| expired history root | 8 | passed | passed |
+| one free slot rejects two outputs | 8 | passed | passed |
+| full tree rejects deposit | 8 | passed | passed |
+| maximum depth membership and settlement | 20 | passed | passed |
+| constructed maximum-depth final slot | 20 | passed | passed |
+
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/integration_stage.py
+bench/raw/integration-2026-12-07T05-20-52.595563+00-00 {'diagnostic': 'passed', 'groth16': 'passed', 'plonk': 'passed'}
+
+
+Unverified items and why
+
+Mutation outcomes, universal security claims and the additional adversarial scenarios identified in F have no execution evidence. See C and H for the actual coverage, solver and independent-setup outcomes.
+
+Commands to reproduce this report
+
+From the isolated checkout on the pinned Node version, build the project with `make install`, `make native-solc`, `make circom`, `make circuit-test`, `make prove`, then `make integration-test`. Use a new raw directory per run.
+
+```bash
+export RAW=bench/raw/verification-$(date -u +%Y%m%dT%H%M%SZ)
+mkdir -p "$RAW"
+export SUITE=$(ls -t artifacts/build/integration-*/suite.json | head -1)
+python3 test/verification/counts.py > "$RAW/counts.log"
+printf '%s\n' '{"type":"commonjs"}' > "$RAW/O0/package.json"
+node --experimental-strip-types test/verification/relation.mjs > "$RAW/relation.log"
+node test/verification/hash-tree.mjs > "$RAW/hash-tree.log"
+python3 test/verification/run-extra.py groth16 plonk
+node test/verification/coverage.mjs > "$RAW/coverage-equivalent.log" 2>&1
+```
+To rerender this evidence set, retain its raw directory layout and run `RAW=bench/raw/verification-20261207T052026Z python3 test/verification/report.py`.

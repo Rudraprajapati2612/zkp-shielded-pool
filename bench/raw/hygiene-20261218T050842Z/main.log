@@ -1,0 +1,52 @@
+ M Makefile
+ M README.md
+ M artifacts/MANIFEST.json
+ M scripts/circuit_stage.py
+ M test/integration.mjs
+ M test/transact.mjs
+ M test/verification/run-regressions.sh
+?? bench/raw/c8-mutant-binding-2026-12-16T10-26-45.401177+00-00.log
+?? bench/raw/circomspect-2026-12-16T10-27-24.393050+00-00.log
+?? bench/raw/circuit-2026-12-16T10-03-45.908815+00-00/
+?? bench/raw/circuit-2026-12-16T10-28-01.149718+00-00/
+?? bench/raw/contracts-2026-12-16T09-58-56.513878+00-00/
+?? bench/raw/contracts-2026-12-16T10-48-46.569587+00-00/
+?? bench/raw/hygiene-20261218T050842Z/
+?? bench/raw/integration-2026-12-16T09-58-59.166165+00-00/
+?? bench/raw/integration-2026-12-16T10-49-17.034462+00-00/
+?? bench/raw/mutations-nonff-2026-12-16T10-51-58.510126+00-00/
+?? bench/raw/proving-2026-12-16T10-28-48.990738+00-00/
+?? bench/raw/slither-2026-12-16T10-27-24.393050+00-00.log
+0
+1.1G	artifacts/
+7.3M	bench/
+.env
+.env.*
+node_modules/
+.cache/
+.tools/
+*.zkey
+*.ptau
+*.wtns
+*.pem
+*.key
+keystore/
+artifacts/build/
+__pycache__/
+Makefile
+README.md
+artifacts/MANIFEST.json
+scripts/circuit_stage.py
+test/integration.mjs
+test/transact.mjs
+test/verification/run-regressions.sh
+100644 missing
+100644 missing
+100644 missing
+100644 missing
+100644 missing
+100644 missing
+100644 missing
+100644 missing
+100644 missing
+100644 missing

@@ -1,0 +1,38 @@
+Repository      : extra
+Name            : racket-minimal
+Version         : 9.3-1
+Description     : Minimal Racket installation, without DrRacket/docs
+Architecture    : x86_64
+URL             : https://racket-lang.org/
+Licenses        : MIT  Apache-2.0  Apache-2.0 WITH LLVM-exception  GPL-3.0-only  LGPL-3.0-only  Zlib  BSD-3-Clause
+Groups          : None
+Provides        : racket
+Depends On      : glibc  libgcc  ncurses  lz4  zlib  sh  libffi
+Optional Deps   : None
+Conflicts With  : racket
+Replaces        : None
+Download Size   : 145.90 MiB
+Installed Size  : 450.07 MiB
+Packager        : George Rawlinson <grawlinson@archlinux.org>
+Build Date      : Thu Aug 27 08:37:40 2026
+Validated By    : SHA-256 Sum  Signature
+
+Repository      : extra
+Name            : z3
+Version         : 4.16.0-1
+Description     : High-performance theorem prover
+Architecture    : x86_64
+URL             : https://github.com/Z3Prover/z3
+Licenses        : MIT
+Groups          : None
+Provides        : libz3  libz3.so=4.16-64
+Depends On      : libgcc  libstdc++  glibc
+Optional Deps   : None
+Conflicts With  : None
+Replaces        : None
+Download Size   : 9.58 MiB
+Installed Size  : 37.90 MiB
+Packager        : Levente Polyak <anthraxx@archlinux.org>
+Build Date      : Sat Mar 28 05:45:56 2026
+Validated By    : SHA-256 Sum  Signature
+

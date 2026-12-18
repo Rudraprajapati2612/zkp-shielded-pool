@@ -1,0 +1,7 @@
+find: ‘/tmp/codex-daemon-1000’: Permission denied
+find: ‘/tmp/systemd-private-862fbcb8466c472fb64493097ae0580d-power-profiles-daemon.service-fd7rIT’: Permission denied
+find: ‘/tmp/systemd-private-862fbcb8466c472fb64493097ae0580d-polkit.service-V92kBS’: Permission denied
+find: ‘/tmp/systemd-private-862fbcb8466c472fb64493097ae0580d-upower.service-kzsB6v’: Permission denied
+find: ‘/tmp/systemd-private-862fbcb8466c472fb64493097ae0580d-NetworkManager.service-CAPODE’: Permission denied
+find: ‘/tmp/systemd-private-862fbcb8466c472fb64493097ae0580d-systemd-logind.service-yiT5KK’: Permission denied
+find: ‘/tmp/systemd-private-862fbcb8466c472fb64493097ae0580d-bluetooth.service-1xkFBF’: Permission denied

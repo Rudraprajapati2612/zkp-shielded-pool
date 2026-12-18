@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+  File "/tmp/zkp-verification-iIr1vM/scripts/environment.py", line 38, in metadata
+    "OS version": platform.freedesktop_os_release()["VERSION_ID"],
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'VERSION_ID'

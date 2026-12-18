@@ -1,0 +1,14 @@
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification
+/home/rudra2612/ZKP-Paper/zkp-shielded-pool         1dd4d1b [main]
+/home/rudra2612/ZKP-Paper/zkp-shielded-verification 464d8f2 [verification]
+/tmp/zkp-verification                               cfa372e (detached HEAD) prunable
++ main
+* verification
+  remotes/origin/main
+origin	https://github.com/Rudraprajapati2612/zkp-shielded-pool.git (fetch)
+origin	https://github.com/Rudraprajapati2612/zkp-shielded-pool.git (push)
+464d8f2 Record 21 local O2 mutation outcomes and add four regression checks
+ff86da4 Require public-signal binding checks and archive recovered O2 verification evidence
+b93b589 Record depth-8 optimization and public-signal verification results
+On branch verification
+nothing to commit, working tree clean

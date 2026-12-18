@@ -1,0 +1,26 @@
+mkdir -p .cache .tools
+test -d .cache/circom/.git || git clone --depth 1 --branch v2.2.2 https://github.com/iden3/circom.git .cache/circom
+Cloning into '.cache/circom'...
+Note: switching to 'e410b0d5cd2948a15931df0bc50d79ce56fa8c32'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+git -C .cache/circom describe --tags --exact-match | grep -Fx v2.2.2
+v2.2.2
+CARGO_HOME=/tmp/zkp-readme-Bv16Iv/.cache/cargo cargo install --locked --path .cache/circom/circom --root /tmp/zkp-readme-Bv16Iv/.tools
+error: binary `circom` already exists in destination
+Add --force to overwrite
+make: *** [Makefile:13: circom] Error 101

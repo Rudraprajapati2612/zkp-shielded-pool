@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "node_modules/.bin/snarkjs",
+    "powersoftau",
+    "prepare",
+    "phase2",
+    "artifacts/build/proving-2026-12-16T10-28-48.990738+00-00/dev-contributed.ptau",
+    "artifacts/build/proving-2026-12-16T10-28-48.990738+00-00/shared.ptau"
+  ],
+  "returncode": 0,
+  "wall_ns": 896268350112
+}
